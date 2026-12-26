@@ -1,4 +1,10 @@
 # Handoff
+## Milestone 5A · reviewed Nexus expectations
+
+Saved TESLA and SCOUT scenarios support eleven developer-approved outcome checks. Open NEXUS.md for the ticket demo, field requirements and evaluation. The browser stores one rule per scenario. No inference changes, new database schema or cloud dependencies. Desktop only. Explicit IDs and complete data are required. Direct SCOUT reruns do not carry rules. Use Nexus to rerun a business check.
+
+Linux verification used Python 3.12, Node 24 and Chromium 158 headless with system FFmpeg for video. Passed 40 unit and integration tests, three frozen-score checks, Ruff, mypy, production build and TypeScript. Tested rule saving, reload, approval, moving-button result and the dashboard at widths 1366 and 390. Windows and external projects remain unverified. The published 4C baseline was reproduced in a separate copy. See NEXUS.md for the separate paired tests. Next is 5B.
+
 ## Milestone 4C complete — independent application validation
 
 The [4C research report](EVALUATION.md) supersedes the 4B demo as the current cross-application evaluation. All 13 SCOUT and TESLA source files remained frozen. Three new local applications provided 30 seeded defects and 30 healthy counterparts. No authorized AFTERFRAME or DocuMind target was available. External generalization remains unverified.

@@ -4,6 +4,7 @@ import History from "./history";
 import Pipelines from "./pipelines";
 import Scout from "./scout";
 import Tesla from "./tesla";
+import Nexus from "./nexus";
 import {
   Layers,
   Folder,
@@ -141,11 +142,19 @@ export default function Home() {
             <Workflow size={16} />
             Pipelines
           </button>
+          <button
+            aria-pressed={tab === "nexus"}
+            onClick={() => setTab("nexus")}
+          >
+            <CheckCircle size={16} />
+            Nexus
+          </button>
         </nav>
         <small>● &nbsp; LOCAL WORKSPACE</small>
       </header>
       {tab === "pipelines" && <Pipelines />}
       {tab === "auto" && <Tesla />}
+      {tab === "nexus" && <Nexus />}
       {(tab === "live" || tab === "library") && (
         <Scout
           projects={projects}

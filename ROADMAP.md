@@ -8,7 +8,13 @@
 
 4C. Independent application validation (done). Freeze detection, score paired cases on three new applications and separate automatic findings from developer-assisted evidence. Allow manual review and export for authorized local applications.
 
-5. Pixel, Bolt and Nexus. Detect a seeded mobile overflow, a performance budget violation and a persistence failure independently.
+5A. Nexus. Approved outcomes on saved workflows implemented. See NEXUS.md for the measured limits.
+
+5B. Pixel. Verify responsive layout and accessible interactions with evidence.
+
+5C. Bolt. Measure loading and resource budgets.
+
+5D. Evaluate against separate fixtures and authorized applications.
 6. Atlas planning and Watson diagnosis. Correlate recorded evidence to one cause. Support optional Ollama and explicitly selected cloud inference with a single inference slot. Measure against deterministic results.
 7. Forge and Judge. Propose a diff in isolation, reproduce the fault and rerun unchanged tests. Reject weakened assertions. Require human approval for changes.
 8. Echo and integrations. Export redacted reports, add Git change selection, CI integration and later MCP and editor support. Verify against a clean installation.

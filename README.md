@@ -1,6 +1,8 @@
 # AfterCode
 Inspect project setup and source markers, investigate exported pipeline logs and verify browser workflows against authorized running apps. AfterCode runs locally without an AI key.
 
+[Try Nexus on a local ticket demo](NEXUS.md) to verify business outcomes on saved workflows.
+
 ## Windows quick start
 1. Extract the entire ZIP. Install Python 3.12 with the Python launcher. Internet access is needed on first launch for Python packages.
 2. Double-click Start-AfterCode.cmd from the extracted folder. Leave the console open.
