@@ -1,0 +1,292 @@
+{
+  "1": [
+    {
+      "id": "f9475e975a8b45408a937c4dfbaa7101",
+      "status": "failed",
+      "ms": 6500,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text Subtotal $24.00",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    },
+    {
+      "id": "a562cb8f3d074d74b65c55a23bd39009",
+      "status": "failed",
+      "ms": 5469,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text Subtotal $24.00",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    }
+  ],
+  "2": [
+    {
+      "id": "a3af1c653a144b2c898ded528028cdb3",
+      "status": "failed",
+      "ms": 5250,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state checked",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text Stoneware mug / Tea bowl",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    },
+    {
+      "id": "09d90f67437d408d9efa4614ca799b18",
+      "status": "failed",
+      "ms": 5484,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state checked",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text Stoneware mug / Tea bowl",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    }
+  ],
+  "3": [
+    {
+      "id": "72382d117791448a98de66c45a008e82",
+      "status": "passed",
+      "ms": 2983,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "passed",
+          "assert text Saucer / Tea bowl / Stoneware mug",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "5": [
+    {
+      "id": "678acdecc9de4ea7aecb17c7cb9c7df6",
+      "status": "passed",
+      "ms": 2766,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "passed",
+          "assert text 10% applied",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "6": [
+    {
+      "id": "fbd64485fb074dd7ac2da1ec428ec8af",
+      "status": "failed",
+      "ms": 5280,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill unmatched-4831",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "press",
+          "passed",
+          "press Enter",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text No pieces found",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    },
+    {
+      "id": "2a39e75a81454ddcb516d0ca5984493a",
+      "status": "failed",
+      "ms": 5297,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill unmatched-4831",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "press",
+          "passed",
+          "press Enter",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text No pieces found",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    }
+  ],
+  "7": [
+    {
+      "id": "1d396b559e1a4f4fbfae3a45778d5e2c",
+      "status": "failed",
+      "ms": 5342,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "double",
+          "passed",
+          "double",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text 1 saved piece",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    },
+    {
+      "id": "3fb2914a969c4ea7a85eed912d7d157c",
+      "status": "failed",
+      "ms": 5157,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "double",
+          "passed",
+          "double",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text 1 saved piece",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    }
+  ]
+}

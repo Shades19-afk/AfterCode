@@ -1,0 +1,10 @@
+{
+  "name": "Inventory loads",
+  "url": "http://127.0.0.1:4177/broken/",
+  "steps": [
+    {
+      "action": "assert_text",
+      "value": "Stock ready"
+    }
+  ]
+}

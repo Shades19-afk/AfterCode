@@ -1,0 +1,27 @@
+{
+  "name": "Profile survives reload",
+  "url": "http://127.0.0.1:4177/broken/",
+  "steps": [
+    {
+      "action": "fill",
+      "by": "label",
+      "target": "Display name",
+      "value": "Demo Robin"
+    },
+    {
+      "action": "click",
+      "target": "Save profile"
+    },
+    {
+      "action": "assert_text",
+      "value": "Profile saved"
+    },
+    {
+      "action": "refresh"
+    },
+    {
+      "action": "assert_text",
+      "value": "Demo Robin"
+    }
+  ]
+}

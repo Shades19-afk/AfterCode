@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Field notes · SCOUT fixture</title>
+<link rel="icon" href="data:,">
+<style>
+body{font:16px system-ui;background:#f5f3ec;color:#142f32;margin:auto;max-width:660px;padding:5%}
+article{background:white;padding:22px;border-radius:14px;margin:14px 0}
+button,input,select{padding:10px;border:1px solid #8ca29a;border-radius:7px;font:inherit;max-width:100%;box-sizing:border-box}
+button{background:#165846;color:white;cursor:pointer} img{float:right}
+label{display:block;margin:8px 0} small{letter-spacing:2px}
+</style>
+<main><img alt="Inventory badge" width="32" height="32" src="badge.svg">
+<small>AFTERCODE / SYNTHETIC FIXTURE</small>
+<h1>Field notes</h1>
+<article><button id="add">Add note</button> <span id="count">0 notes</span>
+<p id="inventory">Checking stock</p></article>
+<article><form><label for="name">Display name</label>
+<input id="name" autocomplete="off"> <button>Save profile</button>
+<p id="status" role="status"></p></form><p id="saved"></p></article>
+<article><label for="book">Notebook</label><select id="book"><option>Work</option><option>Travel</option></select>
+<label><input type="checkbox" id="favorite"> Favorite</label>
+<label>Attach sample <input type="file" id="attach"></label>
+<button id="open">Open notebook</button><p id="result"></p></article></main>
+<script>
+const fixed=FIXED_MODE, el=id=>document.getElementById(id)
+if(!fixed)document.querySelector("main").style.minWidth="520px"
+el("add").onclick=()=>{if(fixed)el("count").textContent="1 note"}
+el("saved").textContent=localStorage.getItem("demo-name")||"No saved profile"
+document.querySelector("form").onsubmit=e=>{
+ e.preventDefault()
+ if(fixed)localStorage.setItem("demo-name",el("name").value)
+ el("status").textContent="Profile saved"
+}
+el("open").onclick=()=>el("result").textContent=el("book").value+" notebook open"
+fetch("inventory").then(r=>el("inventory").textContent=r.ok?"Stock ready":"Stock unavailable")
+if(!fixed)throw new Error("Fixture inventory widget failed")
+</script></html>

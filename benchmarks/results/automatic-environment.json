@@ -1,0 +1,11 @@
+{
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "playwright": "1.66.1",
+  "psutil": "7.2.2",
+  "logical_cpus": 16,
+  "ram_bytes": 25439199232,
+  "peak_tree_rss": 1228369920,
+  "samples": 647,
+  "seconds": 185.05
+}

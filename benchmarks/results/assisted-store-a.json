@@ -1,0 +1,228 @@
+{
+  "1": [
+    {
+      "id": "39471d60fc44433eb1753ca6e0ac8e93",
+      "status": "passed",
+      "ms": 2953,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "passed",
+          "assert text Subtotal $24.00",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "2": [
+    {
+      "id": "4541c0645cd447b2be56778831d33b8d",
+      "status": "passed",
+      "ms": 2750,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state checked",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "passed",
+          "assert text Stoneware mug / Tea bowl",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "3": [
+    {
+      "id": "71f0ed68fe914037abea8bb6b1770587",
+      "status": "failed",
+      "ms": 5625,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text Saucer / Tea bowl / Stoneware mug",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    },
+    {
+      "id": "e06c18323bbc4bf2bb966ba11efbd63f",
+      "status": "failed",
+      "ms": 6016,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text Saucer / Tea bowl / Stoneware mug",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    }
+  ],
+  "5": [
+    {
+      "id": "b01f23d252cd472b85595fb3c6090c91",
+      "status": "failed",
+      "ms": 5422,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text 10% applied",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    },
+    {
+      "id": "86367f9f5716478f8f9f4ea550404d30",
+      "status": "failed",
+      "ms": 5422,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "failed",
+          "assert text 10% applied",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-2"
+    }
+  ],
+  "6": [
+    {
+      "id": "afa26b05b9b14457a45223731144959c",
+      "status": "passed",
+      "ms": 3717,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill unmatched-4831",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "press",
+          "passed",
+          "press Enter",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "passed",
+          "assert text No pieces found",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "7": [
+    {
+      "id": "df6eb92031054708a53046e62e8d26e8",
+      "status": "passed",
+      "ms": 4344,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "double",
+          "passed",
+          "double",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "passed",
+          "assert text 1 saved piece",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ]
+}

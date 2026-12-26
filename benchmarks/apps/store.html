@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Clay & Loom · catalogue</title><link rel=icon href="data:,">
+<style>
+body{max-width:950px;margin:4% auto;padding:1rem;font:17px system-ui;color:#34342c;background:#faf8ef}
+nav,header,.shelf{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+article,aside{background:#fff;border:1px solid #e8e3d4;border-radius:14px;padding:18px;margin:18px 0}
+article{flex:1}button,input{padding:10px;border-radius:8px;border:1px solid #746343}button{background:#405640;color:white}
+figure{font-size:50px;margin:0;color:#ad5b35}a{color:#35462e}
+</style>
+<header><h1>Clay & Loom</h1><span>Local sample shop · USD</span></header>
+<nav><input aria-label="Find pottery" type=search placeholder="Find pottery"><label><input type=checkbox> In stock only</label>
+<button id=sort>Price low first</button><a href="/next">Next collection</a></nav>
+<main><section class=shelf></section><p id=summary></p>
+<button id=pin>Keep for later</button> <output id=pinned></output>
+<aside><h2>Your bag</h2><p id=items>Empty</p>
+<label>Units <input id=qty type=number value=1></label> <button id=add>Add stoneware mug</button>
+<h3 id=total>Subtotal $0</h3><button id=coupon>Apply welcome discount</button> <output id=promo></output></aside></main>
+<footer><progress aria-label="Loading recommendations"></progress> <span id=recs>Finding more pieces…</span></footer>
+<script>
+const switches=__SWITCHES__, by=id=>document.getElementById(id);
+const goods=[['Stoneware mug',24,true],['Saucer',9,false],['Tea bowl',16,true]];
+const query=document.querySelector('[type=search]'),stock=document.querySelector('[type=checkbox]');
+let ordered=false,units=0,marked=0,discount=0;
+function shelf(){
+ let shown=goods.filter(g=>(!stock.checked||switches[1]||g[2])&&g[0].toLowerCase().includes(query.value.toLowerCase()));
+ if(ordered)shown.sort((a,b)=> (a[1]-b[1])*(switches[2]?-1:1));
+ document.querySelector('.shelf').replaceChildren(...shown.map(([name,cost,ok])=>{
+  let card=document.createElement('article');card.innerHTML='<figure>◒</figure><h2>'+name+'</h2>$'+cost+' · '+(ok?'Available':'Sold out');return card
+ }));
+ by('summary').textContent=shown.length?shown.map(g=>g[0]).join(' / '):switches[5]?'Fetching pieces':'No pieces found';
+}
+function bag(){
+ by('items').textContent=units+' × Stoneware mug';
+ by('total').textContent='Subtotal $'+(units*(switches[0]?26:24)*(1-discount)).toFixed(2);
+}
+if(!switches[9])by('qty').min=1;
+by('sort').onclick=()=>{ordered=true;shelf()};
+stock.onchange=shelf;query.oninput=shelf;
+by('add').onclick=()=>{if(by('qty').reportValidity()){units+=Number(by('qty').value);bag()}};
+by('pin').onclick=()=>{marked=switches[6]?marked+1:1;by('pinned').textContent=marked+' saved piece'+(marked===1?'':'s')};
+by('coupon').onclick=()=>{if(!switches[4]){discount=.1;by('promo').textContent='10% applied';bag()}};
+if(!switches[7])setTimeout(()=>{document.querySelector('progress').remove();by('recs').textContent='Try hand-thrown plates'},1000);
+if(switches[8])document.querySelector('nav').style.minWidth='600px';
+shelf()
+</script></html>

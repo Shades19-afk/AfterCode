@@ -1,0 +1,1076 @@
+{
+  "discovery_ms": 4296,
+  "baseline": {
+    "id": "84f4e6de653a453bace4e8319d6fd89e",
+    "status": "passed",
+    "ms": 4217,
+    "message": "",
+    "steps": [
+      [
+        "desktop-1",
+        "exceptions",
+        "passed",
+        "No uncaught JavaScript exceptions",
+        "0 detected"
+      ],
+      [
+        "desktop-2",
+        "requests",
+        "passed",
+        "No failed resources or HTTP errors",
+        "0 detected"
+      ],
+      [
+        "desktop-3",
+        "images",
+        "passed",
+        "All loaded images decode",
+        "0 detected"
+      ],
+      [
+        "desktop-4",
+        "overflow",
+        "passed",
+        "No visible horizontal overflow",
+        "0 px"
+      ],
+      [
+        "desktop-5",
+        "title",
+        "passed",
+        "Document has a title",
+        "0 detected"
+      ],
+      [
+        "desktop-6",
+        "labels",
+        "passed",
+        "Visible form fields have labels",
+        "0 detected"
+      ],
+      [
+        "desktop-7",
+        "names",
+        "passed",
+        "Visible controls have accessible names",
+        "0 detected"
+      ],
+      [
+        "desktop-8",
+        "error screen",
+        "passed",
+        "No common application error screen",
+        "0 detected"
+      ],
+      [
+        "mobile-1",
+        "exceptions",
+        "passed",
+        "No uncaught JavaScript exceptions",
+        "0 detected"
+      ],
+      [
+        "mobile-2",
+        "requests",
+        "passed",
+        "No failed resources or HTTP errors",
+        "0 detected"
+      ],
+      [
+        "mobile-3",
+        "images",
+        "passed",
+        "All loaded images decode",
+        "0 detected"
+      ],
+      [
+        "mobile-4",
+        "overflow",
+        "passed",
+        "No visible horizontal overflow",
+        "0 px"
+      ],
+      [
+        "mobile-5",
+        "title",
+        "passed",
+        "Document has a title",
+        "0 detected"
+      ],
+      [
+        "mobile-6",
+        "labels",
+        "passed",
+        "Visible form fields have labels",
+        "0 detected"
+      ],
+      [
+        "mobile-7",
+        "names",
+        "passed",
+        "Visible controls have accessible names",
+        "0 detected"
+      ],
+      [
+        "mobile-8",
+        "error screen",
+        "passed",
+        "No common application error screen",
+        "0 detected"
+      ]
+    ],
+    "events": []
+  },
+  "plans": [
+    {
+      "id": "T1",
+      "kind": "navigate",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Older activity"
+        },
+        {
+          "action": "assert_url",
+          "value": "/activity"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "kind": "mobile_navigation",
+      "profile": "mobile",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "tap",
+          "role": "link",
+          "target": "Older activity"
+        },
+        {
+          "action": "assert_url",
+          "value": "/activity"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        },
+        {
+          "action": "rotate"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "kind": "interrupted_navigation",
+      "profile": "impatient",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Older activity"
+        },
+        {
+          "action": "interrupt"
+        },
+        {
+          "action": "assert_url",
+          "value": "/activity"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "slow_navigation",
+      "profile": "poor network",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "network",
+          "value": "slow"
+        },
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Older activity"
+        },
+        {
+          "action": "assert_url",
+          "value": "/activity"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "keyboard_navigation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "press",
+          "role": "link",
+          "target": "Older activity",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_url",
+          "value": "/activity"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "kind": "filter_reset",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "select",
+          "by": "label",
+          "target": "Region",
+          "value": "Pacific"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Region",
+          "value": "option:Pacific"
+        },
+        {
+          "action": "select",
+          "by": "label",
+          "target": "Region",
+          "value": "Global"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Region",
+          "value": "option:Global"
+        }
+      ]
+    },
+    {
+      "id": "T7",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Annual estimate"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T8",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Annual estimate"
+        }
+      ]
+    },
+    {
+      "id": "T9",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Annual estimate",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "kind": "required",
+      "profile": "non-technical",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Team name"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Team name",
+          "value": "invalid"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "submit",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Team name",
+          "value": "Test River"
+        },
+        {
+          "action": "click",
+          "target": "Save team"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "repeat_submit",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Team name",
+          "value": "Test River"
+        },
+        {
+          "action": "double",
+          "target": "Save team"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "kind": "feedback",
+      "profile": "non-technical",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Team name"
+        },
+        {
+          "action": "click",
+          "target": "Save team"
+        },
+        {
+          "action": "assert_page",
+          "value": "feedback"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "kind": "toggle",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "by": "label",
+          "target": "Weekly digest"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Weekly digest",
+          "value": "checked"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "kind": "toggle",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "press",
+          "by": "label",
+          "target": "Weekly digest",
+          "value": "Space"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Weekly digest",
+          "value": "checked"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "kind": "required",
+      "profile": "non-technical",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Billing address"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Billing address",
+          "value": "invalid"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "kind": "invalid",
+      "profile": "non-technical",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Billing address",
+          "value": "mistake"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Billing address",
+          "value": "invalid"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "kind": "submit",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Billing address",
+          "value": "river@example.test"
+        },
+        {
+          "action": "click",
+          "target": "Update address"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "kind": "repeat_submit",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Billing address",
+          "value": "river@example.test"
+        },
+        {
+          "action": "double",
+          "target": "Update address"
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "kind": "feedback",
+      "profile": "non-technical",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Billing address"
+        },
+        {
+          "action": "click",
+          "target": "Update address"
+        },
+        {
+          "action": "assert_page",
+          "value": "feedback"
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "kind": "recovery",
+      "profile": "poor network",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "network",
+          "value": "offline"
+        },
+        {
+          "action": "click",
+          "target": "Retry analytics"
+        },
+        {
+          "action": "network",
+          "value": "online"
+        },
+        {
+          "action": "click",
+          "target": "Retry analytics"
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Retry analytics"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Retry analytics"
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Retry analytics",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "kind": "search",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Member search",
+          "value": "sample"
+        },
+        {
+          "action": "press",
+          "by": "label",
+          "target": "Member search",
+          "value": "Enter"
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "kind": "empty_search",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Member search",
+          "value": "unmatched-4831"
+        },
+        {
+          "action": "press",
+          "by": "label",
+          "target": "Member search",
+          "value": "Enter"
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "kind": "dialog",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Shortcuts"
+        },
+        {
+          "action": "assert_visible",
+          "role": "dialog",
+          "target": "Keys"
+        },
+        {
+          "action": "keyboard",
+          "value": "Escape"
+        },
+        {
+          "action": "assert_state",
+          "role": "dialog",
+          "target": "Keys",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "kind": "mobile_menu",
+      "profile": "mobile",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "tap",
+          "target": "Team menu"
+        },
+        {
+          "action": "assert_state",
+          "target": "Team menu",
+          "value": "expanded"
+        },
+        {
+          "action": "rotate"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "kind": "focus",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "keyboard",
+          "value": "Tab"
+        },
+        {
+          "action": "assert_page",
+          "value": "focus"
+        }
+      ]
+    }
+  ],
+  "outcomes": {
+    "T1": [
+      {
+        "id": "30bce63c8cb0448ead33759a0b680457",
+        "status": "passed",
+        "ms": 3155,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_url",
+            "passed",
+            "assert url /activity",
+            "Expectation met"
+          ],
+          [
+            "desktop-3",
+            "assert_page",
+            "passed",
+            "assert page nonempty",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T6": [
+      {
+        "id": "e1f379e888704460af194266c7c06ed1",
+        "status": "passed",
+        "ms": 3327,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "select",
+            "passed",
+            "select Pacific",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state option:Pacific",
+            "Expectation met"
+          ],
+          [
+            "desktop-3",
+            "select",
+            "passed",
+            "select Global",
+            "Action completed"
+          ],
+          [
+            "desktop-4",
+            "assert_state",
+            "passed",
+            "assert state option:Global",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T7": [
+      {
+        "id": "e79d4f1087eb41ea9e32121cd4391343",
+        "status": "passed",
+        "ms": 3328,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "passed",
+            "assert page changed",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T10": [
+      {
+        "id": "7ac76de1470e49af8bf889ed4f9cb9df",
+        "status": "passed",
+        "ms": 3437,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "fill",
+            "passed",
+            "fill",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state invalid",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T14": [
+      {
+        "id": "d0159e311e744b2db123b8492a297778",
+        "status": "passed",
+        "ms": 3327,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state checked",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T16": [
+      {
+        "id": "969b442626fe46d8be54250d4f844586",
+        "status": "passed",
+        "ms": 3500,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "fill",
+            "passed",
+            "fill",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state invalid",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T17": [
+      {
+        "id": "8d9c00e2fbec4649aeb8717b8a6bf018",
+        "status": "passed",
+        "ms": 3375,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "fill",
+            "passed",
+            "fill mistake",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state invalid",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T22": [
+      {
+        "id": "593ada686f4b4f05a0bb62575b323e3a",
+        "status": "passed",
+        "ms": 3234,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "passed",
+            "assert page changed",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T27": [
+      {
+        "id": "dc3e53540c794ad896fc4a4b783b9fea",
+        "status": "passed",
+        "ms": 3500,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_visible",
+            "passed",
+            "assert visible",
+            "Expectation met"
+          ],
+          [
+            "desktop-3",
+            "keyboard",
+            "passed",
+            "keyboard Escape",
+            "Action completed"
+          ],
+          [
+            "desktop-4",
+            "assert_state",
+            "passed",
+            "assert state hidden",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T28": [
+      {
+        "id": "8deef96fffe14f0ebce32bd604ab3a1f",
+        "status": "passed",
+        "ms": 3297,
+        "message": "",
+        "steps": [
+          [
+            "mobile-1",
+            "tap",
+            "passed",
+            "tap",
+            "Action completed"
+          ],
+          [
+            "mobile-2",
+            "assert_state",
+            "passed",
+            "assert state expanded",
+            "Expectation met"
+          ],
+          [
+            "mobile-3",
+            "rotate",
+            "passed",
+            "rotate",
+            "Action completed"
+          ],
+          [
+            "mobile-4",
+            "assert_page",
+            "passed",
+            "assert page nonempty",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ]
+  },
+  "stop": "",
+  "coverage": {
+    "discovered": 12,
+    "eligible": 12,
+    "tested": 9,
+    "untested": [
+      "P1.10",
+      "P1.5",
+      "P1.8"
+    ],
+    "verified": 10,
+    "confirmed": 0,
+    "review": 9,
+    "skipped": 19,
+    "spent": 37
+  }
+}

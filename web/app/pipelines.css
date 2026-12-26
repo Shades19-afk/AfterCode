@@ -1,0 +1,249 @@
+main[hidden] {
+  display: none;
+}
+nav,
+.orbit .stages,
+.stages div,
+.search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+nav button {
+  background: transparent;
+  border-color: transparent;
+}
+nav button[aria-pressed="true"],
+.archive button[aria-pressed="true"] {
+  background: #272239;
+  color: #cfbfff;
+  border-color: #615089;
+}
+.orbit aside h4 {
+  margin: 30px 0 14px;
+}
+.archive {
+  max-height: 65vh;
+  overflow: auto;
+}
+.archive button {
+  display: grid;
+  justify-content: stretch;
+  gap: 6px;
+  text-align: left;
+  line-height: 1.45;
+}
+.archive time,
+.terminal time {
+  color: #a1a4b7;
+  font-size: 11px;
+}
+.orbit section,
+.stages {
+  flex-wrap: wrap;
+}
+.importBox,
+.verdict,
+.orbit .finding,
+.terminal {
+  background: #14151c;
+  border-radius: 14px;
+  border: 1px solid #292a35;
+  margin-top: 22px;
+  padding: 22px;
+}
+.orbit .drop {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 12px;
+  border: 1px dashed #635584;
+  background: #1b1928;
+  color: #d0beff;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+.orbit .drop:hover,
+.orbit .over {
+  border-color: #c1a6ff;
+  background: #272239;
+}
+.orbit :focus-visible,
+nav :focus-visible {
+  outline: 2px solid #c3aafa;
+  outline-offset: -2px;
+}
+.orbit textarea,
+.orbit select {
+  color: #e0dfea;
+  background: #101117;
+  border: 1px solid #343440;
+  border-radius: 8px;
+  padding: 10px;
+  font: 13px system-ui;
+}
+.orbit textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  min-height: 178px;
+  margin: 10px 0;
+  font: 13px/1.7 monospace;
+  padding: 14px;
+}
+.orbit p {
+  color: #b0b3c4;
+}
+.orbit small {
+  letter-spacing: 0.4px;
+  overflow-wrap: anywhere;
+}
+.orbit section small:first-child,
+.orbit h3 {
+  margin-right: auto;
+}
+.orbit .failed {
+  color: #ffa397;
+}
+.orbit .passed,
+.orbit .success {
+  color: #77dec3;
+}
+.orbit .warning,
+.orbit .inconclusive {
+  color: #fbc175;
+}
+.orbit .verdict {
+  border-left: 3px solid currentColor;
+}
+.verdict b {
+  color: inherit;
+}
+.verdict h2 {
+  font-size: 23px;
+  color: #f4f2ff;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+.orbit .verdict p {
+  margin: 8px 0 20px;
+}
+.stages {
+  margin: 16px 0 24px;
+  color: #a4a8c0;
+}
+.stages span {
+  padding: 7px 10px;
+  border: 1px solid #32323f;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.orbit .finding {
+  margin-top: 10px;
+  padding: 0 18px;
+  border: 1px solid #292a35;
+}
+.orbit summary svg {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.orbit details[open] > summary svg {
+  transform: rotate(90deg);
+}
+.orbit .body {
+  border-top: 1px solid #292a35;
+  padding: 16px 0;
+}
+.orbit .body p {
+  margin: 6px 0 10px;
+  font-size: 14px;
+}
+.orbit code {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font: 12px/1.65 monospace;
+}
+.orbit .proof {
+  background: #0c0d11;
+  border-radius: 8px;
+  padding: 0 14px;
+  margin: 15px 0;
+}
+.orbit .proof summary {
+  font-size: 13px;
+  color: #c1b1fa;
+  padding: 12px 0;
+}
+.proof code {
+  padding-bottom: 14px;
+  color: #e0dcea;
+}
+.orbit .solution {
+  padding: 14px 18px;
+  background: #1d1b2b;
+  border-radius: 9px;
+}
+.orbit h3 {
+  font-size: 14px;
+  color: #d0c0ff;
+  margin-block: 8px;
+}
+.viewer {
+  margin-top: 25px;
+}
+.search {
+  padding: 0 12px;
+  background: #101117;
+  border-radius: 8px;
+  border: 1px solid #32323f;
+}
+.search input {
+  margin: 0;
+  border: 0;
+}
+.terminal {
+  max-height: 360px;
+  overflow: auto;
+  padding: 12px;
+  margin: 10px 0;
+  background: #090a0e;
+}
+.terminal code {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  margin: 0;
+  padding: 3px;
+  color: #d4d5e4;
+}
+.terminal code span:first-child {
+  color: #aa99da;
+}
+@media (max-width: 760px) {
+  header {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+  }
+  nav button {
+    flex: 1;
+  }
+  .archive {
+    max-height: 135px;
+  }
+  .importBox,
+  .verdict,
+  .orbit .finding {
+    padding-inline: 12px;
+  }
+  .orbit .tools h2 {
+    width: 100%;
+    margin-bottom: 0;
+  }
+  .terminal code {
+    grid-template-columns: 64px minmax(0, 1fr);
+    font-size: 11px;
+  }
+}

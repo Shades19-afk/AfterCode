@@ -1,0 +1,44 @@
+{
+  "name": "Open a notebook",
+  "url": "http://127.0.0.1:4177/broken/",
+  "steps": [
+    {
+      "action": "select",
+      "by": "label",
+      "target": "Notebook",
+      "value": "Travel"
+    },
+    {
+      "action": "click",
+      "by": "label",
+      "target": "Favorite"
+    },
+    {
+      "action": "assert_state",
+      "by": "label",
+      "target": "Favorite",
+      "value": "checked"
+    },
+    {
+      "action": "upload",
+      "by": "label",
+      "target": "Attach sample"
+    },
+    {
+      "action": "hover",
+      "target": "Open notebook"
+    },
+    {
+      "action": "press",
+      "target": "Open notebook",
+      "value": "Enter"
+    },
+    {
+      "action": "assert_text",
+      "value": "Travel notebook open"
+    },
+    {
+      "action": "screenshot"
+    }
+  ]
+}

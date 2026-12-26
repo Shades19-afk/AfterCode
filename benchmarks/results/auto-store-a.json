@@ -1,0 +1,900 @@
+{
+  "discovery_ms": 8828,
+  "baseline": {
+    "id": "3e36532d5d684d69b05d5e2d2eddc823",
+    "status": "passed",
+    "ms": 8764,
+    "message": "",
+    "steps": [
+      [
+        "desktop-1",
+        "exceptions",
+        "passed",
+        "No uncaught JavaScript exceptions",
+        "0 detected"
+      ],
+      [
+        "desktop-2",
+        "requests",
+        "passed",
+        "No failed resources or HTTP errors",
+        "0 detected"
+      ],
+      [
+        "desktop-3",
+        "images",
+        "passed",
+        "All loaded images decode",
+        "0 detected"
+      ],
+      [
+        "desktop-4",
+        "overflow",
+        "passed",
+        "No visible horizontal overflow",
+        "0 px"
+      ],
+      [
+        "desktop-5",
+        "title",
+        "passed",
+        "Document has a title",
+        "0 detected"
+      ],
+      [
+        "desktop-6",
+        "labels",
+        "passed",
+        "Visible form fields have labels",
+        "0 detected"
+      ],
+      [
+        "desktop-7",
+        "names",
+        "passed",
+        "Visible controls have accessible names",
+        "0 detected"
+      ],
+      [
+        "desktop-8",
+        "error screen",
+        "passed",
+        "No common application error screen",
+        "0 detected"
+      ],
+      [
+        "mobile-1",
+        "exceptions",
+        "passed",
+        "No uncaught JavaScript exceptions",
+        "0 detected"
+      ],
+      [
+        "mobile-2",
+        "requests",
+        "passed",
+        "No failed resources or HTTP errors",
+        "0 detected"
+      ],
+      [
+        "mobile-3",
+        "images",
+        "passed",
+        "All loaded images decode",
+        "0 detected"
+      ],
+      [
+        "mobile-4",
+        "overflow",
+        "warning",
+        "No visible horizontal overflow",
+        "226 px"
+      ],
+      [
+        "mobile-5",
+        "title",
+        "passed",
+        "Document has a title",
+        "0 detected"
+      ],
+      [
+        "mobile-6",
+        "labels",
+        "passed",
+        "Visible form fields have labels",
+        "0 detected"
+      ],
+      [
+        "mobile-7",
+        "names",
+        "passed",
+        "Visible controls have accessible names",
+        "0 detected"
+      ],
+      [
+        "mobile-8",
+        "error screen",
+        "passed",
+        "No common application error screen",
+        "0 detected"
+      ]
+    ],
+    "events": []
+  },
+  "plans": [
+    {
+      "id": "T1",
+      "kind": "search",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Find pottery",
+          "value": "sample"
+        },
+        {
+          "action": "press",
+          "by": "label",
+          "target": "Find pottery",
+          "value": "Enter"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "kind": "empty_search",
+      "profile": "normal",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Find pottery",
+          "value": "unmatched-4831"
+        },
+        {
+          "action": "press",
+          "by": "label",
+          "target": "Find pottery",
+          "value": "Enter"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "kind": "toggle",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "by": "label",
+          "target": "In stock only"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "In stock only",
+          "value": "checked"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "toggle",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "press",
+          "by": "label",
+          "target": "In stock only",
+          "value": "Space"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "In stock only",
+          "value": "checked"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Price low first"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Price low first"
+        }
+      ]
+    },
+    {
+      "id": "T7",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Price low first",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T8",
+      "kind": "navigate",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Next collection"
+        },
+        {
+          "action": "assert_url",
+          "value": "/next"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T9",
+      "kind": "mobile_navigation",
+      "profile": "mobile",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "tap",
+          "role": "link",
+          "target": "Next collection"
+        },
+        {
+          "action": "assert_url",
+          "value": "/next"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        },
+        {
+          "action": "rotate"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "kind": "interrupted_navigation",
+      "profile": "impatient",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Next collection"
+        },
+        {
+          "action": "interrupt"
+        },
+        {
+          "action": "assert_url",
+          "value": "/next"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "slow_navigation",
+      "profile": "poor network",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "network",
+          "value": "slow"
+        },
+        {
+          "action": "click",
+          "role": "link",
+          "target": "Next collection"
+        },
+        {
+          "action": "assert_url",
+          "value": "/next"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "keyboard_navigation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "press",
+          "role": "link",
+          "target": "Next collection",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_url",
+          "value": "/next"
+        },
+        {
+          "action": "assert_page",
+          "value": "nonempty"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Keep for later"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Keep for later"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Keep for later",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "kind": "range_min",
+      "profile": "normal",
+      "review": false,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "fill",
+          "by": "label",
+          "target": "Units",
+          "value": "0"
+        },
+        {
+          "action": "assert_state",
+          "by": "label",
+          "target": "Units",
+          "value": "invalid"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Add stoneware mug"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Add stoneware mug"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Add stoneware mug",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "kind": "observe",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "click",
+          "target": "Apply welcome discount"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "kind": "repeat",
+      "profile": "impatient",
+      "review": true,
+      "heuristic": false,
+      "steps": [
+        {
+          "action": "double",
+          "target": "Apply welcome discount"
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "kind": "activation",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "press",
+          "target": "Apply welcome discount",
+          "value": "Enter"
+        },
+        {
+          "action": "assert_page",
+          "value": "changed"
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "kind": "focus",
+      "profile": "keyboard",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "keyboard",
+          "value": "Tab"
+        },
+        {
+          "action": "assert_page",
+          "value": "focus"
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "kind": "loading",
+      "profile": "normal",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "assert_page",
+          "value": "ready"
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "kind": "refresh_loading",
+      "profile": "impatient",
+      "review": false,
+      "heuristic": true,
+      "steps": [
+        {
+          "action": "interrupt"
+        },
+        {
+          "action": "assert_page",
+          "value": "ready"
+        }
+      ]
+    }
+  ],
+  "outcomes": {
+    "T3": [
+      {
+        "id": "90f2c708837f499fa9770787ad40cdb4",
+        "status": "passed",
+        "ms": 3625,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state checked",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T5": [
+      {
+        "id": "9cd06fe335ef43e798c5f7d2dfdb1728",
+        "status": "passed",
+        "ms": 3562,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "passed",
+            "assert page changed",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T8": [
+      {
+        "id": "8e2d74c88a60470abdfc2cd1d43635ab",
+        "status": "failed",
+        "ms": 5875,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_url",
+            "passed",
+            "assert url /next",
+            "Expectation met"
+          ],
+          [
+            "desktop-3",
+            "assert_page",
+            "failed",
+            "assert page nonempty",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "confirmed",
+        "step": "desktop-3"
+      },
+      {
+        "id": "e558f908a9f14c1392433272e086765c",
+        "status": "failed",
+        "ms": 5844,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_url",
+            "passed",
+            "assert url /next",
+            "Expectation met"
+          ],
+          [
+            "desktop-3",
+            "assert_page",
+            "failed",
+            "assert page nonempty",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "confirmed",
+        "step": "desktop-3"
+      }
+    ],
+    "T13": [
+      {
+        "id": "d084921cde924dc9aa78e43c3aba3a0f",
+        "status": "passed",
+        "ms": 2937,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "passed",
+            "assert page changed",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T16": [
+      {
+        "id": "fd48bcd33f9842c38137b1319d207b69",
+        "status": "passed",
+        "ms": 3530,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "fill",
+            "passed",
+            "fill 0",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_state",
+            "passed",
+            "assert state invalid",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T17": [
+      {
+        "id": "a16bf4e0b7024c82a05c5369acaa75cd",
+        "status": "passed",
+        "ms": 3858,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "passed",
+            "assert page changed",
+            "Expectation met"
+          ]
+        ],
+        "events": [],
+        "classification": "verified",
+        "step": ""
+      }
+    ],
+    "T20": [
+      {
+        "id": "102b7615ccc242c793a49266326a8899",
+        "status": "failed",
+        "ms": 6235,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "failed",
+            "assert page changed",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "suspicious",
+        "step": "desktop-2"
+      },
+      {
+        "id": "49c097c92aea4e268e82d41eb5b71746",
+        "status": "failed",
+        "ms": 5656,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "click",
+            "passed",
+            "click",
+            "Action completed"
+          ],
+          [
+            "desktop-2",
+            "assert_page",
+            "failed",
+            "assert page changed",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "suspicious",
+        "step": "desktop-2"
+      }
+    ],
+    "T24": [
+      {
+        "id": "2bd9643ee9484b04bf3ffa44e4249543",
+        "status": "failed",
+        "ms": 6640,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "assert_page",
+            "failed",
+            "assert page ready",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "suspicious",
+        "step": "desktop-1"
+      },
+      {
+        "id": "8209939688ab42e6b0c60e6b264edd8c",
+        "status": "failed",
+        "ms": 5655,
+        "message": "",
+        "steps": [
+          [
+            "desktop-1",
+            "assert_page",
+            "failed",
+            "assert page ready",
+            "Expected page condition not observed"
+          ]
+        ],
+        "events": [],
+        "classification": "suspicious",
+        "step": "desktop-1"
+      }
+    ]
+  },
+  "stop": "",
+  "coverage": {
+    "discovered": 8,
+    "eligible": 8,
+    "tested": 7,
+    "untested": [
+      "P1.1"
+    ],
+    "verified": 5,
+    "confirmed": 1,
+    "review": 6,
+    "skipped": 17,
+    "spent": 33
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parcel desk · synthetic test fixture</title><link rel="icon" href="data:,">
+<style>body{max-width:700px;margin:3% auto;font:16px system-ui}button,input,select{padding:.55em}div{margin:16px 0}*:focus-visible{outline:3px solid teal}</style>
+<h1>Parcel desk</h1><a href="destination">Browse parcels</a>
+<div><label>Contact <input required type="email"></label> <label>Count <input type="number" min="1" max="8"></label></div>
+<div><label>Code <input minlength="2" maxlength="5"></label> <label>Fragile <input type="checkbox"></label></div>
+<div><label for="kind">Filter</label> <select id="kind"><option>All</option><option>Ready</option></select></div>
+<label>Find <input id="find" type="search"></label> <span id="matches"></span>
+<div><button aria-controls="help" id="guide">Show guide</button>
+<dialog aria-label="Quick guide" id="help">Press Escape</dialog>
+<button id="panel" aria-expanded="false">Options</button>
+<button role="tab" id="tab" aria-selected="false">Receipts</button></div>
+<button id="again">Retry stock</button><span id="stock"></span>
+<button id="stamp">Stamp</button><span id="count"></span>
+<div><progress aria-label="Loading"></progress></div>
+<script>
+const fixed="FIXTURE_MODE"==="fixed";
+const get=id=>document.getElementById(id)
+get("find").onkeydown=e=>{if(e.key==="Enter")get("matches").textContent=e.target.value==="sample"?"Sample parcel":fixed?"No results":"Sample parcel"}
+get("guide").onclick=()=>get("help").showModal()
+get("help").oncancel=e=>{if(!fixed)e.preventDefault()}
+get("panel").onclick=()=>get("panel").setAttribute("aria-expanded","true")
+get("tab").onclick=()=>{if(fixed)get("tab").setAttribute("aria-selected","true")}
+get("again").onclick=async()=>{try{const response=await fetch("stock");if(fixed)get("stock").textContent=await response.text()}catch{get("stock").textContent="Unavailable"}}
+let stamps=0
+get("stamp").onclick=()=>{stamps++;get("count").textContent=(fixed?1:stamps)+" stamped"}
+if(fixed)document.querySelector("progress").remove()
+</script></html>

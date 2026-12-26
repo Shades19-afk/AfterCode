@@ -1,0 +1,228 @@
+.scout aside,
+.scout article,
+.scout fieldset,
+.scout label {
+  min-width: 0;
+}
+.scout section {
+  flex-wrap: wrap;
+}
+.scout fieldset {
+  padding: 16px;
+  border: 1px solid #30303d;
+  background: #14151c;
+  border-radius: 12px;
+  margin: 0 0 16px;
+}
+.scout legend {
+  color: #c1acff;
+  padding: 0 6px;
+}
+.scout fieldset.setup {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.scout label {
+  display: block;
+  font-size: 13px;
+  color: #babccd;
+  margin-top: 10px;
+}
+.scout input,
+.scout select {
+  width: 100%;
+  display: block;
+  min-width: 0;
+  border-radius: 7px;
+  border: 1px solid #333541;
+  color: #efedf8;
+  background: #14151c;
+  font: 13px system-ui;
+  padding: 10px;
+  margin: 7px 0 12px;
+}
+.scout fieldset section select {
+  width: auto;
+  margin: 0 auto 0 0;
+}
+.scout .fields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(148px, 100%), 1fr));
+}
+.scout .toggle {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.scout input[type="checkbox"] {
+  width: auto;
+  accent-color: #b5a0ff;
+  margin: 0;
+}
+.scout .setup summary {
+  padding: 9px 0;
+  color: #baa6ff;
+}
+.scout .setup summary:after {
+  content: "+";
+  margin-left: auto;
+}
+.scout .setup details[open] summary:after {
+  content: "−";
+}
+.scout aside h4:not(:first-child) {
+  margin: 24px 0 10px;
+}
+.scout :focus-visible {
+  outline: 2px solid #c2acff;
+  outline-offset: -2px;
+}
+.scout .screen {
+  margin-top: 24px;
+  border: 1px solid #343641;
+  border-radius: 14px;
+  background: #08090d;
+  overflow: hidden;
+}
+.screen section {
+  padding: 12px 16px;
+  background: #171820;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.screen section code {
+  flex: 1;
+  min-width: 90px;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+  letter-spacing: 0;
+}
+.screen section small:last-child {
+  margin-left: auto;
+}
+.screen i {
+  display: block;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  border-radius: 100%;
+  color: #737789;
+}
+.screen > img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 34vw, 450px);
+  object-fit: contain;
+}
+.screen .standby {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 320px;
+  text-align: center;
+  padding: 24px;
+  color: #c6b2ff;
+  background: radial-gradient(ellipse at center, #1f1c31, #101116 80%);
+}
+.screen .standby h2 {
+  margin: 15px auto 0;
+  color: #efedfa;
+}
+.screen .standby p {
+  max-width: 340px;
+}
+.scout .counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+.counts div {
+  border: 1px solid #292a35;
+  border-radius: 10px;
+  padding: 12px;
+  text-transform: capitalize;
+  font-size: 12px;
+  color: #b4b5ca;
+}
+.counts strong {
+  font-size: 21px;
+}
+.scout .passed {
+  color: #77dec3;
+}
+.scout .warning,
+.scout .paused,
+.scout .inconclusive {
+  color: #fbc175;
+}
+.scout .failed {
+  color: #ff948b;
+}
+.scout .running {
+  color: #b39cff;
+}
+.scout .log a {
+  margin-bottom: 14px;
+}
+.scout summary span {
+  min-width: 0;
+}
+.scout .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: 12px;
+}
+.scout .gallery a {
+  flex-direction: column;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.scout .gallery img {
+  height: 120px;
+  object-fit: contain;
+  width: 100%;
+}
+@media (max-width: 950px) {
+  header {
+    flex-wrap: wrap;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  nav button {
+    padding: 9px 4px;
+  }
+}
+@media (max-width: 760px) {
+  .scout .counts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .scout .screen .standby {
+    min-height: 210px;
+  }
+  .scout .log summary {
+    flex-wrap: wrap;
+  }
+  .scout .log summary span {
+    flex-basis: 45%;
+  }
+  .scout article h1 {
+    width: 100%;
+  }
+  .scout .archive {
+    max-height: 110px;
+  }
+  .scout aside {
+    margin-bottom: 25px;
+  }
+}

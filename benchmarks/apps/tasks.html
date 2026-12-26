@@ -1,0 +1,52 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Daybook</title><link rel=icon href="data:,">
+<style>
+body{margin:0;background:#edf0f8;color:#192641;font:16px system-ui}
+header{background:#1a2a4a;color:white;padding:18px 5%;letter-spacing:3px}
+main{max-width:720px;margin:auto;padding:5%}form,li,details,.tools{padding:16px;background:white;margin:8px 0;border-radius:6px}
+ol{padding-left:18px}input,button,select{font:inherit;padding:7px;border:1px solid #acb6cd;background:white;color:#142345;border-radius:5px;max-width:90%}
+button{cursor:pointer;background:#4057ba;color:white}nav{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<header>DAYBOOK / PRIVATE LIST</header><main><h1>Today</h1>
+<form id=write><label for=subject>Task title</label> <input id=subject> <button>Create task</button></form>
+<p role=status></p>
+<nav><button role=tab aria-selected=true>Everything</button><button role=tab aria-selected=false>Assigned to me</button>
+<label for=group>Show</label><select id=group><option>All</option><option>Professional</option></select></nav>
+<ol></ol><p id=listing></p>
+<form id=edit><label for=revision>Rename first task</label> <input id=revision required> <button>Update title</button></form>
+<section class=tools><button id=archive>Archive finished</button> <button id=weekly>Add weekly review</button>
+<p id=reports></p><button aria-controls=trends aria-expanded=false>Insights</button> <span id=trends hidden></span></section>
+<p id=sync>Offline copy</p><button id=retry>Retry sync</button>
+</main>
+<script>
+const flags=__SWITCHES__, $=s=>document.querySelector(s);
+const initial=[{title:'Draft budget',pro:true,mine:true},{title:'Pack lunch',pro:false,mine:false},{title:'Call studio',done:true,pro:true,mine:true}];
+let list=JSON.parse(localStorage.getItem('daybook')||'null')||initial, mine=false;
+if(!flags[8])$('#subject').required=true;
+function render(){
+ const rows=list.filter(t=>(!mine||t.mine)&&(flags[5]||!$('#group').selectedIndex||t.pro));
+ $('ol').replaceChildren(...rows.map(item=>{
+  const row=document.createElement('li'), cb=document.createElement('input'),text=document.createElement('span');
+  cb.type='checkbox';cb.checked=!!item.done;cb.setAttribute('aria-label','Complete '+item.title);
+  cb.onchange=()=>{if(!flags[2])item.done=cb.checked;commit()};
+  text.textContent=item.title;row.append(cb,text);return row
+ }));
+ $('#listing').textContent=rows.length+' tasks shown';
+}
+function commit(){localStorage.setItem('daybook',JSON.stringify(list));render()}
+$('#write').onsubmit=e=>{
+ e.preventDefault();list.push({title:$('#subject').value,pro:false,mine:true});
+ $('[role=status]').textContent='Task created';$('#subject').value='';
+ flags[0]?render():commit()
+};
+$('#edit').onsubmit=e=>{e.preventDefault();list[flags[3]?1:0].title=$('#revision').value;$('#reports').textContent='First: '+list[0].title;commit()};
+$('#archive').onclick=()=>{if(!flags[4])list=list.filter(t=>!t.done);$('#reports').textContent=list.length+' remaining';commit()};
+$('#weekly').onclick=()=>{if(flags[1]||!list.some(t=>t.title==='Review week'))list.push({title:'Review week',mine:true});$('#reports').textContent=list.filter(t=>t.title==='Review week').length+' review entries';commit()};
+$('#group').onchange=render;
+document.querySelectorAll('[role=tab]').forEach((tab,i)=>tab.onclick=()=>{
+ if(flags[9])return;mine=!!i;document.querySelectorAll('[role=tab]').forEach(t=>t.ariaSelected=String(t===tab));render();
+});
+$('[aria-controls]').onclick=e=>{if(!flags[7]){e.target.ariaExpanded='true';$('#trends').hidden=false;$('#trends').textContent=list.length+' records'}};
+$('#retry').onclick=async()=>{try{await fetch('/ping');$('#sync').textContent=flags[6]?'Sync unavailable':'Up to date'}catch{$('#sync').textContent='Reconnect to sync'}};
+render()
+</script></html>

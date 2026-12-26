@@ -1,0 +1,3 @@
+Read AGENTS.md, PROGRESS.md, ARCHITECTURE.md and ROADMAP.md. Milestone 4C is complete. Preserve Projects, ORBIT, SCOUT, TESLA, evaluation reports, CLI commands and existing databases. See EVALUATION.md and LIMITATIONS.md before changing detection logic. Preserve the frozen 4C evidence and use separate held-out data to evaluate future improvements.
+
+The next planned milestone is 5. Follow the user's requested scope for Pixel, Bolt and Nexus. Reuse existing browser isolation, evidence handling, approval boundaries and deterministic fixtures. Keep heuristic findings separate from confirmed failures. Run the full regression suite and update the handoff.

@@ -1,0 +1,352 @@
+{
+  "1": [
+    {
+      "id": "1afc1796c75d4fb4921dd25b1ccbd1ab",
+      "status": "passed",
+      "ms": 2983,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "select",
+          "passed",
+          "select Pacific",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state option:Pacific",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "passed",
+          "assert text 6 seats",
+          "Expectation met"
+        ],
+        [
+          "desktop-4",
+          "select",
+          "passed",
+          "select Global",
+          "Action completed"
+        ],
+        [
+          "desktop-5",
+          "assert_state",
+          "passed",
+          "assert state option:Global",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "2": [
+    {
+      "id": "0788bca26744451bba3d9b80188c0e9a",
+      "status": "passed",
+      "ms": 3062,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_text",
+          "passed",
+          "assert text Annual $1008",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "3": [
+    {
+      "id": "9f912cf7367b42218f98ac4f94c397a4",
+      "status": "failed",
+      "ms": 5344,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state checked",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "refresh",
+          "passed",
+          "refresh",
+          "Action completed"
+        ],
+        [
+          "desktop-4",
+          "assert_state",
+          "failed",
+          "assert state checked",
+          "Target did not reach the expected state"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-4"
+    },
+    {
+      "id": "68d4c08a9f954a7d81cc478bc9c30e4c",
+      "status": "failed",
+      "ms": 5280,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_state",
+          "passed",
+          "assert state checked",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "refresh",
+          "passed",
+          "refresh",
+          "Action completed"
+        ],
+        [
+          "desktop-4",
+          "assert_state",
+          "failed",
+          "assert state checked",
+          "Target did not reach the expected state"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-4"
+    }
+  ],
+  "4": [
+    {
+      "id": "a99752d3b4104fc58e67c03d4b4b06ee",
+      "status": "passed",
+      "ms": 2858,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill Test River",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "passed",
+          "assert text Team: Test River",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "7": [
+    {
+      "id": "2e4745420575479b9f413bfb70c3fa68",
+      "status": "passed",
+      "ms": 2875,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "network",
+          "passed",
+          "network offline",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "network",
+          "passed",
+          "network online",
+          "Action completed"
+        ],
+        [
+          "desktop-4",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-5",
+          "assert_text",
+          "passed",
+          "assert text Analytics ready",
+          "Expectation met"
+        ]
+      ],
+      "events": [
+        [
+          "desktop-2",
+          "simulation",
+          "Offline \u00b7 request interrupted"
+        ]
+      ],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "9": [
+    {
+      "id": "d4d33397ef794d6189e6ff8ef05111cf",
+      "status": "passed",
+      "ms": 2703,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "click",
+          "passed",
+          "click",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "assert_url",
+          "passed",
+          "assert url /activity",
+          "Expectation met"
+        ],
+        [
+          "desktop-3",
+          "assert_page",
+          "passed",
+          "assert page nonempty",
+          "Expectation met"
+        ],
+        [
+          "desktop-4",
+          "assert_text",
+          "passed",
+          "assert text Last week",
+          "Expectation met"
+        ]
+      ],
+      "events": [],
+      "classification": "verified",
+      "step": ""
+    }
+  ],
+  "10": [
+    {
+      "id": "0102401ebf9a4f0fbad51f62b040f5b5",
+      "status": "failed",
+      "ms": 5094,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill unmatched-4831",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "press",
+          "passed",
+          "press Enter",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text No team members found",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    },
+    {
+      "id": "e6c3ec305fb642d893ca256d1ad41ec4",
+      "status": "failed",
+      "ms": 5077,
+      "message": "",
+      "steps": [
+        [
+          "desktop-1",
+          "fill",
+          "passed",
+          "fill unmatched-4831",
+          "Action completed"
+        ],
+        [
+          "desktop-2",
+          "press",
+          "passed",
+          "press Enter",
+          "Action completed"
+        ],
+        [
+          "desktop-3",
+          "assert_text",
+          "failed",
+          "assert text No team members found",
+          "Expected text was absent or not visible"
+        ]
+      ],
+      "events": [],
+      "classification": "confirmed",
+      "step": "desktop-3"
+    }
+  ]
+}

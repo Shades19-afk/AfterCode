@@ -1,0 +1,14 @@
+{
+  "name": "Add a note",
+  "url": "http://127.0.0.1:4177/broken/",
+  "steps": [
+    {
+      "action": "click",
+      "target": "Add note"
+    },
+    {
+      "action": "assert_text",
+      "value": "1 note"
+    }
+  ]
+}
