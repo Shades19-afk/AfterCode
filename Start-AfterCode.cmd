@@ -4,9 +4,9 @@ cd /d "%~dp0"
 if not exist .venv\Scripts\python.exe (
   py -3.12 -m venv .venv || python -m venv .venv || goto fail
 )
-if not exist .venv\ready-scout (
+if not exist .venv\ready-pixel (
   .venv\Scripts\python.exe -m pip install -r requirements.txt || goto fail
-  echo installed>.venv\ready-scout
+  echo installed>.venv\ready-pixel
 )
 if not exist web\out\index.html (
   call npm --prefix web ci || goto fail

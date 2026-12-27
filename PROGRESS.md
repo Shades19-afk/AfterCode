@@ -1,4 +1,13 @@
 # Handoff
+
+## Milestone 5B - PIXEL visual testing
+
+Visual Testing now runs configurable viewport matrices in a single SCOUT browser with isolated contexts, the shared worker pool and separate approval for disposable workflow replays. It reuses saved SCOUT and TESLA scenarios and the Nexus text probe. Includes local axe-core, geometry, keyboard, motion and state observations, marked evidence, versioned reference approval, pixel differences, slider comparison and JSON and Markdown exports. See PIXEL.md for setup, storage, interpretation and the paired evaluation.
+
+Windows with Python 3.12.10, Node 26.14 and Chrome 159 headless passed 45 application tests (40 existing and 5 new), three benchmark checks and the frozen 4C verification. Ruff lint and format, mypy, pip check, sample CLI, npm ci, Prettier, production build and TypeScript passed. Browser checks covered sample scans, keyboard use, capture, approval, two reference versions, reload, diff, slider, issue navigation, both exports, repeated saved workflow with Nexus text expectation and the approval controls. Checked dashboard widths 320, 390, 820 and 1366.
+
+16 local synthetic captures covered 28 behaviours. Detected 54/54 seeded viewport cases with 22 confirmed and 32 warnings, zero observed false positives and 10 manual review groups. Including warnings, precision and recall were 100% on this suite. Runtime 42.77 s and sampled peak process tree RSS 674.4 MiB. No external apps or physical devices tested. Manual review is still required for accessibility, intentional layout, dynamic content and transient states. Screenshots retain visible data outside masked elements. The batch launcher was not executed. Next milestone 5C has not started.
+
 ## Milestone 5A · reviewed Nexus expectations
 
 Saved TESLA and SCOUT scenarios support eleven developer-approved outcome checks. Open NEXUS.md for the ticket demo, field requirements and evaluation. The browser stores one rule per scenario. No inference changes, new database schema or cloud dependencies. Desktop only. Explicit IDs and complete data are required. Direct SCOUT reruns do not carry rules. Use Nexus to rerun a business check.

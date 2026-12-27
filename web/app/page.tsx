@@ -5,6 +5,8 @@ import Pipelines from "./pipelines";
 import Scout from "./scout";
 import Tesla from "./tesla";
 import Nexus from "./nexus";
+import Pixel from "./pixel";
+import { ScanEye } from "lucide-react";
 import {
   Layers,
   Folder,
@@ -149,12 +151,20 @@ export default function Home() {
             <CheckCircle size={16} />
             Nexus
           </button>
+          <button
+            aria-pressed={tab === "pixel"}
+            onClick={() => setTab("pixel")}
+          >
+            <ScanEye size={16} />
+            Visual Testing
+          </button>
         </nav>
         <small>● &nbsp; LOCAL WORKSPACE</small>
       </header>
       {tab === "pipelines" && <Pipelines />}
       {tab === "auto" && <Tesla />}
       {tab === "nexus" && <Nexus />}
+      {tab === "pixel" && <Pixel />}
       {(tab === "live" || tab === "library") && (
         <Scout
           projects={projects}

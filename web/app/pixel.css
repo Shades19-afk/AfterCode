@@ -1,0 +1,269 @@
+header nav {
+  flex-wrap: wrap;
+}
+main.pixel {
+  display: block;
+  max-width: 1370px;
+  overflow-wrap: anywhere;
+}
+.pixel * {
+  min-width: 0;
+}
+.pixel h4 {
+  margin: 14px 0 7px;
+}
+.px-head,
+.px-line,
+.px-tools,
+.pixel label:has([type="checkbox"]),
+.px-device div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.px-head {
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.pixel select {
+  max-width: 100%;
+  background: #101117;
+  color: #e1deef;
+  border: 1px solid #343443;
+  padding: 10px;
+  border-radius: 8px;
+  font: 13px system-ui;
+}
+.px-head select {
+  max-width: min(380px, 100%);
+}
+.px-card {
+  background: #14151c;
+  border: 1px solid #2b2c38;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 18px 0;
+}
+.pixel fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.px-line {
+  align-items: end;
+  flex-wrap: wrap;
+}
+.pixel label {
+  display: block;
+  color: #c2c1d3;
+  font-size: 13px;
+  margin: 10px 0;
+}
+.pixel input,
+.pixel label select {
+  display: block;
+  width: 100%;
+  margin: 7px 0 0;
+}
+.pixel input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #bba4ff;
+  margin: 0;
+}
+.px-line label {
+  flex: 1 1 190px;
+}
+.px-line button {
+  margin-bottom: 10px;
+  min-height: 40px;
+}
+.px-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 16px 0 24px;
+}
+.px-device,
+.px-review,
+.px-grid button {
+  background: #101117;
+  border: 1px solid #30313b;
+  padding: 12px;
+  border-radius: 12px;
+}
+.px-device[data-on="true"],
+.pixel [aria-pressed="true"] {
+  background: #242033;
+  border-color: #8972d7;
+  color: #e1d6ff;
+}
+.px-device label:has([type="checkbox"]) {
+  margin: 0 0 6px;
+  color: inherit;
+}
+.px-device input[type="checkbox"] {
+  margin-left: auto;
+}
+.px-device input[type="number"] {
+  padding: 7px;
+}
+.px-grid button {
+  display: grid;
+  justify-content: stretch;
+  text-align: left;
+  gap: 6px;
+}
+.px-grid img {
+  width: 100%;
+  height: 128px;
+  object-fit: contain;
+  background: #0c0d12;
+  border-radius: 6px;
+}
+.pixel details {
+  border-block: 1px solid #2b2c38;
+  margin: 14px 0;
+  padding: 14px 0;
+}
+.pixel summary {
+  display: list-item;
+  cursor: pointer;
+  color: #ccbafc;
+  font-size: 13px;
+}
+.px-tools {
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  gap: 7px;
+}
+.px-tools button {
+  padding: 9px 11px;
+}
+.px-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+.px-view {
+  padding: 14px;
+  background: #0d0e13;
+  border-radius: 12px;
+}
+.px-shot {
+  display: block;
+  padding: 0;
+  border: none;
+  background: none;
+}
+.px-shot img,
+.px-split img,
+.px-pair img {
+  display: block;
+  width: 100%;
+  max-height: 620px;
+  object-fit: contain;
+}
+.px-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.px-pair img {
+  margin-top: 10px;
+}
+.px-split {
+  position: relative;
+  overflow: hidden;
+}
+.px-split img + img,
+.pixel .px-split input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.pixel .px-split input {
+  opacity: 0;
+  cursor: ew-resize;
+  padding: 0;
+  border: 0;
+}
+.px-split span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #ba97ff;
+  box-shadow: 0 0 3px #111;
+}
+.px-split span:after {
+  content: "↔";
+  position: absolute;
+  top: 48%;
+  left: -16px;
+  border-radius: 50%;
+  padding: 7px;
+  background: #ba97ff;
+  color: #111;
+}
+.pixel :focus-visible,
+.px-split:focus-within {
+  outline: 2px solid #7bdfc2;
+  outline-offset: 3px;
+}
+.px-detail .px-tools select {
+  flex: 1;
+}
+.px-detail select {
+  width: 100%;
+}
+.pixel p {
+  line-height: 1.55;
+}
+.pixel p[role="alert"] {
+  color: #ffafac;
+}
+.pixel .px-measure {
+  padding: 12px;
+  color: #a4f4dc;
+  background: #132826;
+  border-radius: 8px;
+}
+.pixel form p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 920px) {
+  .px-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .px-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .px-card {
+    padding: 14px;
+  }
+  .px-device div {
+    gap: 4px;
+  }
+}
+@media (max-width: 440px) {
+  .px-grid {
+    gap: 6px;
+  }
+  .px-device {
+    padding: 8px;
+  }
+  .px-device input[type="number"] {
+    padding: 6px 2px;
+  }
+  .px-view {
+    padding: 9px;
+  }
+  .px-detail .px-tools select {
+    flex-basis: 100%;
+  }
+}

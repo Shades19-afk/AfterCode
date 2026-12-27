@@ -16,6 +16,7 @@ from .engine import audit, discover, root_for
 from .ingest import MAX_BYTES
 from .nexus import router as nexus_router
 from .orbit import Report, analyze
+from .pixel.routes import router as pixel_router
 from .scout.routes import router
 from .tesla.routes import router as tesla_router
 
@@ -24,6 +25,7 @@ app = FastAPI(title="AfterCode")
 app.include_router(router)
 app.include_router(tesla_router)
 app.include_router(nexus_router)
+app.include_router(pixel_router)
 app.add_middleware(
     TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"]
 )

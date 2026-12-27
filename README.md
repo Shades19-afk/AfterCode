@@ -1,6 +1,8 @@
 # AfterCode
 Inspect project setup and source markers, investigate exported pipeline logs and verify browser workflows against authorized running apps. AfterCode runs locally without an AI key.
 
+[Use PIXEL Visual Testing](PIXEL.md) to compare approved screenshots and inspect responsive, interaction and accessibility findings on authorised disposable pages.
+
 [Try Nexus on a local ticket demo](NEXUS.md) to verify business outcomes on saved workflows.
 
 ## Windows quick start
