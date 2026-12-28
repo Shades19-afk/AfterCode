@@ -6,8 +6,15 @@ import Scout from "./scout";
 import Tesla from "./tesla";
 import Nexus from "./nexus";
 import Pixel from "./pixel";
+import Bolt from "./bolt";
+import AuditCentre from "./audit";
+import Intelligence from "./intelligence";
+import Forge from "./forge";
 import { ScanEye } from "lucide-react";
 import {
+  CodeXml,
+  ClipboardCheck,
+  Zap,
   Layers,
   Folder,
   Play,
@@ -21,6 +28,7 @@ import {
   MonitorPlay,
   Waypoints,
   Library,
+  GitPullRequest,
 } from "lucide-react";
 type Finding = {
   at: string;
@@ -122,6 +130,24 @@ export default function Home() {
             <Folder size={15} />
             Projects
           </button>
+          <button
+            aria-pressed={tab === "audit"}
+            onClick={() => setTab("audit")}
+          >
+            <ClipboardCheck size={16} />
+            Audit Centre
+          </button>
+          <button aria-pressed={tab === "code"} onClick={() => setTab("code")}>
+            <CodeXml size={16} />
+            Code Intelligence
+          </button>
+          <button
+            aria-pressed={tab === "forge"}
+            onClick={() => setTab("forge")}
+          >
+            <GitPullRequest size={16} />
+            Repair Proposals
+          </button>
           <button aria-pressed={tab === "auto"} onClick={() => setTab("auto")}>
             <Waypoints size={16} />
             Auto Test
@@ -158,6 +184,10 @@ export default function Home() {
             <ScanEye size={16} />
             Visual Testing
           </button>
+          <button aria-pressed={tab === "bolt"} onClick={() => setTab("bolt")}>
+            <Zap size={16} />
+            Performance
+          </button>
         </nav>
         <small>● &nbsp; LOCAL WORKSPACE</small>
       </header>
@@ -165,6 +195,10 @@ export default function Home() {
       {tab === "auto" && <Tesla />}
       {tab === "nexus" && <Nexus />}
       {tab === "pixel" && <Pixel />}
+      {tab === "bolt" && <Bolt />}
+      {tab === "code" && <Intelligence projects={projects} current={id} />}
+      {tab === "forge" && <Forge projects={projects} current={id} />}
+      {tab === "audit" && <AuditCentre projects={projects} />}
       {(tab === "live" || tab === "library") && (
         <Scout
           projects={projects}

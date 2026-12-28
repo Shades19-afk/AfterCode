@@ -1,0 +1,277 @@
+{
+ "app": "documents",
+ "side": 1,
+ "arm": "A",
+ "attempt": 1,
+ "jobs": {
+  "0": {
+   "status": "complete",
+   "ms": 20157,
+   "areas": [
+    {
+     "module": "Atlas",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 16,
+     "evidence": [
+      "Project discovery \u00b7 pass \u00b7 Node.js \u00b7 npm",
+      "Dependency lock \u00b7 pass \u00b7 Lock matches detected manager.",
+      "Build script \u00b7 pass \u00b7 Declared, execution not checked.",
+      "Test script \u00b7 warn \u00b7 Missing or placeholder script."
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "Test script",
+       "level": "warning",
+       "detail": "Missing or placeholder script.",
+       "id": "0f5775a3ffdd596da489dfead22f52b12a582f210df24962e9bda87e69fea8f1"
+      }
+     ]
+    },
+    {
+     "module": "Sherlock",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 15,
+     "evidence": [
+      "Source inventory \u00b7 pass \u00b7 1 source files read. Marker check only."
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    },
+    {
+     "module": "Orbit",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 16,
+     "evidence": [
+      "2 lines \u00b7 success"
+     ],
+     "drafts": 0,
+     "note": "Diagnosis from supplied log only",
+     "signals": []
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3203,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 515 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 passed \u00b7 16 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 warning \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "labels",
+       "level": "warning",
+       "detail": "1 detected",
+       "id": "efbc86154b585aca27657d2db74a8a1a595780b42ce25f87e3bb43f0a21fd77f"
+      }
+     ]
+    },
+    {
+     "module": "TESLA",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3203,
+     "evidence": [
+      "5 controls \u00b7 9 generated drafts \u00b7 0 executed"
+     ],
+     "drafts": 9,
+     "note": "Read-only generation. Use Auto Test for workflow review.",
+     "signals": []
+    },
+    {
+     "module": "PIXEL",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3813,
+     "evidence": [
+      "1366x768 \u00b7 4 tab stops sampled \u00b7 0 manual checks"
+     ],
+     "drafts": 0,
+     "note": "Review PIXEL manual checks. Reference comparison unavailable",
+     "signals": [
+      {
+       "code": "tab",
+       "level": "warning",
+       "detail": "Accessibility \u00b7 Medium \u00b7 Moderate confidence \u00b7 box ",
+       "id": "2f1561ac67aa65b39feb72ae2b5585b2572a14acddd08864dae9f70071b3fb4b"
+      },
+      {
+       "code": "select-name",
+       "level": "confirmed",
+       "detail": "Accessibility \u00b7 High \u00b7 High confidence \u00b7 box ",
+       "id": "789de20e34dad990efc58a3b28c27f79cfa8dbbaeca86bba25e173588276d3f0"
+      }
+     ]
+    },
+    {
+     "module": "BOLT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 2968,
+     "evidence": [
+      "animations \u00b7 1.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "cls \u00b7 0.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "cpu \u00b7 68.206 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "dom \u00b7 97.2 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "dropped \u00b7 25 median \u00b7 n=1 \u00b7 MAD 0",
+      "fcp \u00b7 696.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "frame95 \u00b7 17.2 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "heap \u00b7 1417276 median \u00b7 n=1 \u00b7 MAD 0",
+      "hits \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "javascript \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "layout \u00b7 19.009 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "lcp \u00b7 696.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "load \u00b7 137.8 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "longest \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "nodes \u00b7 33.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "requests \u00b7 3 median \u00b7 n=1 \u00b7 MAD 0",
+      "script \u00b7 1.335 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "tasks \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "transfer \u00b7 618172 median \u00b7 n=1 \u00b7 MAD 0",
+      "ttfb \u00b7 33.8 median \u00b7 n=1 \u00b7 MAD 0.0"
+     ],
+     "drafts": 0,
+     "note": "Laboratory observations",
+     "signals": [
+      {
+       "code": "large",
+       "level": "warning",
+       "detail": "616246 B",
+       "id": "0276bf79b57d919914ce39cb9411f4b473bcab177c55da0f199055b56bafa14d"
+      }
+     ]
+    },
+    {
+     "module": "SCOUT",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3219,
+     "evidence": [
+      "mobile-0 \u00b7 load \u00b7 passed \u00b7 515 ms",
+      "mobile-1 \u00b7 exceptions \u00b7 passed \u00b7 0 ms",
+      "mobile-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "mobile-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "mobile-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "mobile-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "mobile-6 \u00b7 labels \u00b7 warning \u00b7 0 ms",
+      "mobile-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "mobile-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "labels",
+       "level": "warning",
+       "detail": "1 detected",
+       "id": "7a86bf4fab9fe5bb73995d6b6c0c5657daf4608152a421921118f3a070de6600"
+      }
+     ]
+    },
+    {
+     "module": "TESLA",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3219,
+     "evidence": [
+      "5 controls \u00b7 0 generated drafts \u00b7 0 executed"
+     ],
+     "drafts": 0,
+     "note": "Read-only generation. Use Auto Test for workflow review.",
+     "signals": []
+    },
+    {
+     "module": "PIXEL",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3875,
+     "evidence": [
+      "390x844 \u00b7 4 tab stops sampled \u00b7 0 manual checks"
+     ],
+     "drafts": 0,
+     "note": "Review PIXEL manual checks. Reference comparison unavailable",
+     "signals": [
+      {
+       "code": "tab",
+       "level": "warning",
+       "detail": "Accessibility \u00b7 Medium \u00b7 Moderate confidence \u00b7 box ",
+       "id": "20db7c434f2e92c3e68adf1ba5bf6f6aec6034a02fb764e9aa065cfad926687c"
+      },
+      {
+       "code": "select-name",
+       "level": "confirmed",
+       "detail": "Accessibility \u00b7 High \u00b7 High confidence \u00b7 box ",
+       "id": "0e5a6345c1375645b840d98214d04b57455f64cda6ababb08b12651d93718cec"
+      }
+     ]
+    },
+    {
+     "module": "BOLT",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 2969,
+     "evidence": [
+      "animations \u00b7 1.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "cls \u00b7 0.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "cpu \u00b7 62.211 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "dom \u00b7 97.3 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "dropped \u00b7 35 median \u00b7 n=1 \u00b7 MAD 0",
+      "fcp \u00b7 792.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "frame95 \u00b7 16.8 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "heap \u00b7 1528816 median \u00b7 n=1 \u00b7 MAD 0",
+      "hits \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "javascript \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "layout \u00b7 17.479 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "lcp \u00b7 792.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "load \u00b7 137.3 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "longest \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "nodes \u00b7 33.0 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "requests \u00b7 3 median \u00b7 n=1 \u00b7 MAD 0",
+      "script \u00b7 0.768 median \u00b7 n=1 \u00b7 MAD 0.0",
+      "tasks \u00b7 0 median \u00b7 n=1 \u00b7 MAD 0",
+      "transfer \u00b7 618172 median \u00b7 n=1 \u00b7 MAD 0",
+      "ttfb \u00b7 59.6 median \u00b7 n=1 \u00b7 MAD 0.0"
+     ],
+     "drafts": 0,
+     "note": "Laboratory observations",
+     "signals": [
+      {
+       "code": "large",
+       "level": "warning",
+       "detail": "616246 B",
+       "id": "bdf5ba325259d28a3be704c087e20f020d0cfcb79ae4dfb63ccdb121a007f8b2"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "peak_mib": 660.0,
+ "ms": 20172
+}

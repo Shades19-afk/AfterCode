@@ -12,6 +12,8 @@ from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from . import history
+from .audit.routes import router as audit_router
+from .bolt.routes import router as bolt_router
 from .engine import audit, discover, root_for
 from .ingest import MAX_BYTES
 from .nexus import router as nexus_router
@@ -26,6 +28,8 @@ app.include_router(router)
 app.include_router(tesla_router)
 app.include_router(nexus_router)
 app.include_router(pixel_router)
+app.include_router(bolt_router)
+app.include_router(audit_router)
 app.add_middleware(
     TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"]
 )

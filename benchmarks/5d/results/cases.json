@@ -1,0 +1,4628 @@
+{
+ "A": [
+  {
+   "key": "booking-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "UTC conversion",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/overflow": "warning",
+     "PIXEL/width": "warning"
+    }
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/overflow": "warning",
+     "PIXEL/width": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/api": "warning"
+    }
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/api": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Atlas/Build script": "warning",
+     "Orbit/build.script": "warning"
+    }
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Atlas/Build script": "warning",
+     "Orbit/build.script": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {
+     "TESLA/navigation": "warning"
+    }
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {
+     "TESLA/navigation": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "UTC conversion",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/button-name": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/button-name": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/exceptions": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/exceptions": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mileage formula",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning"
+    }
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/bundle": "warning"
+    }
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/bundle": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/typescript.compile": "warning"
+    }
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/typescript.compile": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mileage formula",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/color-contrast": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/color-contrast": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/duplicate": "warning"
+    }
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/duplicate": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "tested"
+    },
+    "matches": {
+     "Sherlock/Possible unfinished work": "warning"
+    }
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "tested"
+    },
+    "matches": {
+     "Sherlock/Possible unfinished work": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Move intended part",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/touch": "warning"
+    }
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/touch": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/scale": "warning"
+    }
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/scale": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/config.environment": "warning"
+    }
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/config.environment": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Move intended part",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/image-alt": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/image-alt": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/task": "warning"
+    }
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/task": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Correct preview file",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/motion": "warning"
+    }
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/motion": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/blocking": "warning"
+    }
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/blocking": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/deps.conflict": "warning"
+    }
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/deps.conflict": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Correct preview file",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/tab": "warning"
+    }
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/tab": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/large": "warning"
+    }
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/large": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Test script": "warning"
+    }
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Test script": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning",
+     "PIXEL/select-name": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning",
+     "PIXEL/select-name": "confirmed"
+    }
+   }
+  }
+ ],
+ "B": [
+  {
+   "key": "booking-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/count_delta": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/count_delta": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Capacity latency",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Notice displacement",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Hours destination",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/persist": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/persist": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Capacity latency",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Notice displacement",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Hours destination",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/subtotal": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/subtotal": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/sort": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/sort": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing cost label",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "CI compilation error",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing cost label",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "CI compilation error",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/update": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/update": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/api_ui": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/api_ui": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/filter": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/filter": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_state": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_state": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/create": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/create": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reduced motion",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Missing export format label",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/eventually": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/eventually": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reduced motion",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {},
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Missing export format label",
+    "states": {},
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {},
+    "matches": {}
+   }
+  }
+ ],
+ "C": [
+  {
+   "key": "booking-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/count_delta": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/count_delta": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/overflow": "warning",
+     "PIXEL/width": "warning"
+    }
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/overflow": "warning",
+     "PIXEL/width": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/api": "warning"
+    }
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/api": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Atlas/Build script": "warning",
+     "Orbit/build.script": "warning"
+    }
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Atlas/Build script": "warning",
+     "Orbit/build.script": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {
+     "TESLA/navigation": "warning"
+    }
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {
+     "TESLA/navigation": "warning"
+    }
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reservation increments once",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/persist": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Reschedule survives reload",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/persist": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "UTC conversion",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-4",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Mobile appointment overflow",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-5",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/button-name": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Unnamed help button",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/button-name": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "booking-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Capacity latency",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Notice displacement",
+    "states": {
+     "BOLT": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Build entry point missing",
+    "states": {
+     "Atlas": "tested",
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Hours destination",
+    "states": {
+     "TESLA": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "booking-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/exceptions": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Malformed capacity response",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/exceptions": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/subtotal": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/subtotal": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/sort": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/sort": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning"
+    }
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/bundle": "warning"
+    }
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/bundle": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/typescript.compile": "warning"
+    }
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/typescript.compile": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "inconclusive"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "inconclusive"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Mileage formula",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Numeric expense sort",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Negative claim validation",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/color-contrast": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Receipt contrast",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/color-contrast": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "expenses-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing cost label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/duplicate": "warning"
+    }
+   },
+   "second": {
+    "name": "Duplicate exchange rates",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/duplicate": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Excess ledger script",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-8",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   },
+   "second": {
+    "name": "Absent lockfile",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   }
+  },
+  {
+   "key": "expenses-9",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "CI compilation error",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "expenses-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "tested"
+    },
+    "matches": {
+     "Sherlock/Possible unfinished work": "warning"
+    }
+   },
+   "second": {
+    "name": "Tax calculation stub",
+    "states": {
+     "Sherlock": "tested"
+    },
+    "matches": {
+     "Sherlock/Possible unfinished work": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/update": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/update": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/touch": "warning"
+    }
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/touch": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/scale": "warning"
+    }
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/scale": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/api_ui": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/api_ui": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/config.environment": "warning"
+    }
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/config.environment": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-1",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/filter": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Exact warehouse membership",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/filter": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-2",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Move intended part",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-3",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_state": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Empty bin dispatch disabled",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_state": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/image-alt": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Rack plan alternative",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/image-alt": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "inventory-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Scanner touch size",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-6",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Wasteful plan dimensions",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-7",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/task": "warning"
+    }
+   },
+   "second": {
+    "name": "Startup blocking work",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/task": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Stock service agreement",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "inventory-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   },
+   "second": {
+    "name": "Conflicting package locks",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Dependency lock": "warning"
+    }
+   }
+  },
+  {
+   "key": "inventory-10",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing environment variable",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/create": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/create": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/motion": "warning"
+    }
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/motion": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/blocking": "warning"
+    }
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/blocking": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 0,
+   "defect": true,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/deps.conflict": "warning"
+    }
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {
+     "Orbit/deps.conflict": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 0,
+   "defect": false,
+   "first": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-1",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Queue creates one item",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-2",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/eventually": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Extraction deadline",
+    "states": {
+     "Nexus": "tested"
+    },
+    "matches": {
+     "Nexus/eventually": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-3",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Correct preview file",
+    "states": {
+     "SCOUT": "tested"
+    },
+    "matches": {
+     "SCOUT/assert_text": "confirmed"
+    }
+   }
+  },
+  {
+   "key": "documents-4",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/tab": "warning"
+    }
+   },
+   "second": {
+    "name": "Keyboard reachability",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "PIXEL/tab": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-5",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Reduced motion",
+    "states": {
+     "PIXEL": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-6",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/large": "warning"
+    }
+   },
+   "second": {
+    "name": "Oversized cover transfer",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {
+     "BOLT/large": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-7",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Render-blocking sheet",
+    "states": {
+     "BOLT": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-8",
+   "side": 1,
+   "defect": false,
+   "first": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   },
+   "second": {
+    "name": "Dependency resolution failure",
+    "states": {
+     "Orbit": "tested"
+    },
+    "matches": {}
+   }
+  },
+  {
+   "key": "documents-9",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Test script": "warning"
+    }
+   },
+   "second": {
+    "name": "Placeholder test script",
+    "states": {
+     "Atlas": "tested"
+    },
+    "matches": {
+     "Atlas/Test script": "warning"
+    }
+   }
+  },
+  {
+   "key": "documents-10",
+   "side": 1,
+   "defect": true,
+   "first": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning",
+     "PIXEL/select-name": "confirmed"
+    }
+   },
+   "second": {
+    "name": "Missing export format label",
+    "states": {
+     "SCOUT": "tested",
+     "PIXEL": "tested"
+    },
+    "matches": {
+     "SCOUT/labels": "warning",
+     "PIXEL/select-name": "confirmed"
+    }
+   }
+  }
+ ]
+}

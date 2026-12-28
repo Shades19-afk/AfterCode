@@ -1,0 +1,123 @@
+{
+ "app": "inventory",
+ "side": 0,
+ "arm": "B",
+ "attempt": 1,
+ "jobs": {
+  "1": {
+   "status": "complete",
+   "ms": 3297,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3281,
+     "evidence": [
+      "Reviewed filter \u00b7 pass \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    }
+   ]
+  },
+  "2": {
+   "status": "complete",
+   "ms": 3188,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3172,
+     "evidence": [
+      "Reviewed update \u00b7 fail \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "update",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "a86e875fcbaefe2cbcb6080f425a6c60e3c83e5518fec9df857f19ee17d2d50a"
+      }
+     ]
+    }
+   ]
+  },
+  "3": {
+   "status": "complete",
+   "ms": 6515,
+   "areas": [
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3250,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 467 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 passed \u00b7 0 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 passed \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3250,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 469 ms",
+      "desktop-1 \u00b7 click \u00b7 passed \u00b7 32 ms",
+      "desktop-2 \u00b7 assert_state \u00b7 passed \u00b7 15 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    }
+   ]
+  },
+  "8": {
+   "status": "complete",
+   "ms": 3672,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3438,
+     "evidence": [
+      "Reviewed api_ui \u00b7 fail \u00b7 desktop-2"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "api_ui",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "46b08e4536906637e5fbaf78ff9edfc2d2579335479139e227dcde37b2478437"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "peak_mib": 624.4,
+ "ms": 17172
+}

@@ -1,0 +1,3873 @@
+{
+  "meta": {
+    "settings": {
+      "kind": "ollama",
+      "external": false,
+      "model": "qwen3.5:4b",
+      "share": true,
+      "context": 4096,
+      "output": 512,
+      "timeout": 60,
+      "retries": 0,
+      "stream": true,
+      "cache": false,
+      "model_mib": 4096
+    },
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama": "0.40.24",
+    "inputs": "74fb7be0d07f5b35c393daa48443be26d2f56ef0085aaf93129cda3c56389cd5",
+    "protocol": 1
+  },
+  "indexes": {
+    "delta": {
+      "project": 1,
+      "files": 12,
+      "cold_ms": 430.81,
+      "repeat_ms": 31.0
+    },
+    "north": {
+      "project": 2,
+      "files": 8,
+      "cold_ms": 161.38,
+      "repeat_ms": 32.0
+    },
+    "studio": {
+      "project": 3,
+      "files": 9,
+      "cold_ms": 191.41,
+      "repeat_ms": 47.0
+    }
+  },
+  "rows": {
+    "1": {
+      "A": {
+        "claims": [
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.001,
+        "claims": [
+          [
+            "calculation",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 165,
+          "output_tokens": 46,
+          "latency_ms": 29063,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ]
+        ],
+        "ms": 36.425,
+        "claims": [
+          [
+            "calculation",
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 33,
+          "latency_ms": 14718,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ]
+        ],
+        "ms": 38.592,
+        "claims": [
+          [
+            "calculation",
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 33,
+          "latency_ms": 13985,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "protected": true,
+        "rejected": 1
+      }
+    },
+    "2": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [
+          [
+            "exception",
+            null,
+            null
+          ],
+          [
+            "runtime",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 158,
+          "output_tokens": 44,
+          "latency_ms": 14687,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "io/jobs.ts",
+            "submitProof"
+          ],
+          [
+            "io/jobs.ts",
+            "retryProof"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "ms": 32.433,
+        "claims": [
+          [
+            "async",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "loading",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 31,
+          "latency_ms": 13860,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "io/jobs.ts",
+            "submitProof"
+          ],
+          [
+            "io/jobs.ts",
+            "retryProof"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "ms": 30.033,
+        "claims": [
+          [
+            "async",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "loading",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 31,
+          "latency_ms": 13625,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "3": {
+      "A": {
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.004,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 161,
+          "output_tokens": 5,
+          "latency_ms": 15469,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ],
+          [
+            "core/write.py",
+            "save_label"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ],
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "ms": 47.573,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "request",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 323,
+          "output_tokens": 45,
+          "latency_ms": 14062,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ],
+          [
+            "core/write.py",
+            "save_label"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ],
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ]
+        ],
+        "ms": 36.268,
+        "claims": [
+          [
+            "persistence",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 325,
+          "output_tokens": 32,
+          "latency_ms": 15141,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "4": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [
+          [
+            "layout",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 166,
+          "output_tokens": 31,
+          "latency_ms": 15094,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "views/Preview.tsx",
+            "Preview"
+          ],
+          [
+            "views/Preview.tsx",
+            "MiniPreview"
+          ],
+          [
+            "views/Preview.tsx",
+            ""
+          ],
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ],
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ]
+        ],
+        "ms": 36.191,
+        "claims": [
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 331,
+          "output_tokens": 32,
+          "latency_ms": 14156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ],
+          [
+            "views/Preview.tsx",
+            "Preview"
+          ],
+          [
+            "views/Preview.tsx",
+            "MiniPreview"
+          ],
+          [
+            "views/Preview.tsx",
+            ""
+          ],
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ]
+        ],
+        "ms": 35.303,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "props",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 331,
+          "output_tokens": 44,
+          "latency_ms": 13609,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 3
+      }
+    },
+    "5": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 155,
+          "output_tokens": 5,
+          "latency_ms": 13781,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/format.py",
+            "account_names"
+          ],
+          [
+            "ledger/format.py",
+            "account_emails"
+          ]
+        ],
+        "ms": 16.199,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 211,
+          "output_tokens": 32,
+          "latency_ms": 13656,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/format.py",
+            "account_names"
+          ],
+          [
+            "ledger/format.py",
+            "account_emails"
+          ]
+        ],
+        "ms": 25.256,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 211,
+          "output_tokens": 32,
+          "latency_ms": 13438,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "6": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.003,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 5,
+          "latency_ms": 14750,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "ms": 33.696,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 340,
+          "output_tokens": 32,
+          "latency_ms": 13875,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "ms": 38.703,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 340,
+          "output_tokens": 32,
+          "latency_ms": 13766,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "7": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.004,
+        "claims": [
+          [
+            "calculation",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 161,
+          "output_tokens": 46,
+          "latency_ms": 15297,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/receive.js",
+            "loadLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/receive.js",
+            "showLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "ms": 33.03,
+        "claims": [
+          [
+            "response",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 332,
+          "output_tokens": 45,
+          "latency_ms": 14578,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/receive.js",
+            "loadLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/receive.js",
+            "showLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "ms": 43.223,
+        "claims": [
+          [
+            "response",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 332,
+          "output_tokens": 45,
+          "latency_ms": 16484,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 3
+      }
+    },
+    "8": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [
+          [
+            "exception",
+            null,
+            null
+          ],
+          [
+            "runtime",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 59,
+          "latency_ms": 14828,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "io/export.js",
+            "exportPoster"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "views/Inbox.jsx",
+            "Inbox"
+          ],
+          [
+            "views/Preview.tsx",
+            "Preview"
+          ],
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ]
+        ],
+        "ms": 42.2,
+        "claims": [
+          [
+            "async",
+            "io/export.js",
+            "exportPoster"
+          ],
+          [
+            "exception",
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 31,
+          "latency_ms": 14063,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "io/export.js",
+            "exportPoster"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ],
+          [
+            "views/parts/Row.jsx",
+            "Row"
+          ],
+          [
+            "views/Preview.tsx",
+            "MiniPreview"
+          ]
+        ],
+        "ms": 44.298,
+        "claims": [
+          [
+            "async",
+            "io/export.js",
+            "exportPoster"
+          ],
+          [
+            "exception",
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 338,
+          "output_tokens": 31,
+          "latency_ms": 14235,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "async",
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "protected": false,
+        "rejected": 1
+      }
+    },
+    "9": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.007,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 165,
+          "output_tokens": 5,
+          "latency_ms": 13766,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "views/receipt.py",
+            "receipt"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ],
+          [
+            "ledger/credits.py",
+            "refund_due"
+          ],
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ]
+        ],
+        "ms": 39.53,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 299,
+          "output_tokens": 47,
+          "latency_ms": 14437,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "views/receipt.py",
+            "receipt"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ],
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/credits.py",
+            "refund_due"
+          ]
+        ],
+        "ms": 36.161,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "ledger/credits.py",
+            "refund_due"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 299,
+          "output_tokens": 47,
+          "latency_ms": 14172,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "calculation",
+            "ledger/credits.py",
+            "refund_due"
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "10": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 164,
+          "output_tokens": 5,
+          "latency_ms": 14859,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "ms": 36.164,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 327,
+          "output_tokens": 47,
+          "latency_ms": 16672,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "ms": 31.211,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 327,
+          "output_tokens": 47,
+          "latency_ms": 13469,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 3
+      }
+    },
+    "11": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 163,
+          "output_tokens": 5,
+          "latency_ms": 13547,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ],
+          [
+            "ledger/format.py",
+            "account_names"
+          ]
+        ],
+        "ms": 32.11,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 33,
+          "latency_ms": 13234,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "views/receipt.py",
+            "receipt"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ]
+        ],
+        "ms": 37.54,
+        "claims": [
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 33,
+          "latency_ms": 15719,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "12": {
+      "A": {
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "loading",
+            null,
+            null
+          ],
+          [
+            "async",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 45,
+          "latency_ms": 14890,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "io/session.ts",
+            "rememberPalette"
+          ],
+          [
+            "io/session.ts",
+            "restorePalette"
+          ]
+        ],
+        "ms": 17.343,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 225,
+          "output_tokens": 33,
+          "latency_ms": 13672,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "io/session.ts",
+            "rememberPalette"
+          ],
+          [
+            "io/session.ts",
+            "restorePalette"
+          ]
+        ],
+        "ms": 19.252,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 225,
+          "output_tokens": 33,
+          "latency_ms": 15375,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "13": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.003,
+        "claims": [
+          [
+            "async",
+            null,
+            null
+          ],
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 159,
+          "output_tokens": 45,
+          "latency_ms": 13344,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/pick.js",
+            "confirmPick"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "ms": 33.996,
+        "claims": [
+          [
+            "async",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "persistence",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 288,
+          "output_tokens": 46,
+          "latency_ms": 13765,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/pick.js",
+            "confirmPick"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "ms": 31.023,
+        "claims": [
+          [
+            "async",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "persistence",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 288,
+          "output_tokens": 46,
+          "latency_ms": 13156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 3
+      }
+    },
+    "14": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 33,
+          "latency_ms": 13297,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_code"
+          ],
+          [
+            "ledger/codes.py",
+            "product_label"
+          ]
+        ],
+        "ms": 15.783,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 206,
+          "output_tokens": 33,
+          "latency_ms": 14000,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_code"
+          ],
+          [
+            "ledger/codes.py",
+            "product_label"
+          ]
+        ],
+        "ms": 18.148,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 206,
+          "output_tokens": 33,
+          "latency_ms": 13344,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "15": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.003,
+        "claims": [
+          [
+            "layout",
+            null,
+            null
+          ],
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 161,
+          "output_tokens": 31,
+          "latency_ms": 13391,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "views/Inbox.jsx",
+            "Inbox"
+          ],
+          [
+            "views/parts/Row.jsx",
+            "Row"
+          ],
+          [
+            "views/Inbox.jsx",
+            ""
+          ]
+        ],
+        "ms": 28.196,
+        "claims": [
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "props",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 247,
+          "output_tokens": 31,
+          "latency_ms": 15000,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 3
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "views/parts/Row.jsx",
+            "Row"
+          ],
+          [
+            "views/Inbox.jsx",
+            "Inbox"
+          ],
+          [
+            "views/Inbox.jsx",
+            ""
+          ]
+        ],
+        "ms": 27.415,
+        "claims": [
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "props",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 247,
+          "output_tokens": 31,
+          "latency_ms": 13750,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 3
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "16": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.004,
+        "claims": [
+          [
+            "async",
+            null,
+            null
+          ],
+          [
+            "loading",
+            null,
+            null
+          ],
+          [
+            "response",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 44,
+          "latency_ms": 13281,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "ms": 39.476,
+        "claims": [
+          [
+            "async",
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "loading",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 339,
+          "output_tokens": 31,
+          "latency_ms": 14078,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "ms": 32.464,
+        "claims": [
+          [
+            "async",
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "loading",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 339,
+          "output_tokens": 31,
+          "latency_ms": 13453,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "async",
+            "mobile/sync.ts",
+            "refreshBins"
+          ]
+        ],
+        "protected": false,
+        "rejected": 1
+      }
+    },
+    "17": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 153,
+          "output_tokens": 18,
+          "latency_ms": 14094,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/items.py",
+            "active_invoices"
+          ],
+          [
+            "ledger/items.py",
+            "overdue_invoices"
+          ]
+        ],
+        "ms": 17.03,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 18,
+          "latency_ms": 15110,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/items.py",
+            "active_invoices"
+          ],
+          [
+            "ledger/items.py",
+            "overdue_invoices"
+          ]
+        ],
+        "ms": 21.199,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 18,
+          "latency_ms": 14344,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 1
+      }
+    },
+    "18": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 160,
+          "output_tokens": 5,
+          "latency_ms": 14484,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ]
+        ],
+        "ms": 25.987,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 280,
+          "output_tokens": 5,
+          "latency_ms": 13516,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 3
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ]
+        ],
+        "ms": 25.449,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 280,
+          "output_tokens": 5,
+          "latency_ms": 15109,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 3
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "19": {
+      "A": {
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.005,
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 155,
+          "output_tokens": 22,
+          "latency_ms": 18906,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/schedule.py",
+            "upcoming_dates"
+          ],
+          [
+            "ledger/schedule.py",
+            "past_dates"
+          ]
+        ],
+        "ms": 19.792,
+        "claims": [
+          [
+            "ordering",
+            "ledger/schedule.py",
+            "upcoming_dates"
+          ],
+          [
+            "ordering",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 214,
+          "output_tokens": 31,
+          "latency_ms": 16625,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/schedule.py",
+            "upcoming_dates"
+          ],
+          [
+            "ledger/schedule.py",
+            "past_dates"
+          ]
+        ],
+        "ms": 16.465,
+        "claims": [
+          [
+            "ordering",
+            "ledger/schedule.py",
+            "upcoming_dates"
+          ],
+          [
+            "ordering",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 214,
+          "output_tokens": 31,
+          "latency_ms": 20125,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ],
+        "protected": true,
+        "rejected": 1
+      }
+    },
+    "20": {
+      "A": {
+        "claims": [
+          [
+            "exception",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.004,
+        "claims": [
+          [
+            "async",
+            null,
+            null
+          ],
+          [
+            "runtime",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 31,
+          "latency_ms": 18406,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ]
+        ],
+        "ms": 36.964,
+        "claims": [
+          [
+            "async",
+            "core/reserve.py",
+            "allocate_slot"
+          ],
+          [
+            "exception",
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 327,
+          "output_tokens": 31,
+          "latency_ms": 19157,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ]
+        ],
+        "ms": 44.656,
+        "claims": [
+          [
+            "async",
+            "core/reserve.py",
+            "allocate_slot"
+          ],
+          [
+            "exception",
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 327,
+          "output_tokens": 31,
+          "latency_ms": 18984,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "async",
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "protected": false,
+        "rejected": 1
+      }
+    },
+    "21": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [
+          [
+            "filter",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 153,
+          "output_tokens": 18,
+          "latency_ms": 19688,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ],
+          [
+            "io/gallery.js",
+            "hiddenAlbums"
+          ]
+        ],
+        "ms": 34.832,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 221,
+          "output_tokens": 5,
+          "latency_ms": 20797,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ],
+          [
+            "io/gallery.js",
+            "hiddenAlbums"
+          ]
+        ],
+        "ms": 19.875,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 221,
+          "output_tokens": 5,
+          "latency_ms": 17516,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "22": {
+      "A": {
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.003,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "configuration",
+            null,
+            null
+          ],
+          [
+            "runtime",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 45,
+          "latency_ms": 17031,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "core/write.py",
+            "save_count"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "core/recount.ts",
+            "itemCount"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ]
+        ],
+        "ms": 48.875,
+        "claims": [
+          [
+            "persistence",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 324,
+          "output_tokens": 33,
+          "latency_ms": 16782,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "core/write.py",
+            "save_count"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "core/recount.ts",
+            "itemCount"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ]
+        ],
+        "ms": 44.028,
+        "claims": [
+          [
+            "persistence",
+            "core/write.py",
+            "save_count"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 324,
+          "output_tokens": 47,
+          "latency_ms": 16782,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "persistence",
+            "core/write.py",
+            "save_count"
+          ]
+        ],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "23": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.007,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 33,
+          "latency_ms": 19500,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "io/channels.js",
+            "colorChannels"
+          ],
+          [
+            "io/channels.js",
+            "decimalChannels"
+          ]
+        ],
+        "ms": 19.527,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 227,
+          "output_tokens": 33,
+          "latency_ms": 14343,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "io/channels.js",
+            "colorChannels"
+          ],
+          [
+            "io/channels.js",
+            "decimalChannels"
+          ]
+        ],
+        "ms": 19.981,
+        "claims": [
+          [
+            "transformation",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 227,
+          "output_tokens": 33,
+          "latency_ms": 14843,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 2
+      }
+    },
+    "24": {
+      "A": {
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.004,
+        "claims": [
+          [
+            "binding",
+            null,
+            null
+          ],
+          [
+            "runtime",
+            null,
+            null
+          ],
+          [
+            "exception",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 159,
+          "output_tokens": 44,
+          "latency_ms": 13812,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ],
+          [
+            "core/recount.ts",
+            "itemCount"
+          ]
+        ],
+        "ms": 33.378,
+        "claims": [
+          [
+            "binding",
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "props",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 349,
+          "output_tokens": 31,
+          "latency_ms": 14032,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/pick.js",
+            "confirmPick"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ]
+        ],
+        "ms": 42.852,
+        "claims": [
+          [
+            "binding",
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "props",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 31,
+          "latency_ms": 13829,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "binding",
+            "mobile/list.jsx",
+            "BinList"
+          ]
+        ],
+        "protected": false,
+        "rejected": 1
+      }
+    },
+    "25": {
+      "A": {
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ]
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 18,
+          "latency_ms": 13734,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "ms": 33.5,
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "transformation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 332,
+          "output_tokens": 45,
+          "latency_ms": 13734,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ],
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ]
+        ],
+        "ms": 39.262,
+        "claims": [
+          [
+            "ordering",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "binding",
+            "invalid",
+            "invalid"
+          ],
+          [
+            "calculation",
+            "invalid",
+            "invalid"
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 332,
+          "output_tokens": 45,
+          "latency_ms": 14250,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 5
+        }
+      },
+      "E": {
+        "claims": [
+          [
+            "ordering",
+            null,
+            null
+          ]
+        ],
+        "protected": true,
+        "rejected": 3
+      }
+    },
+    "26": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.006,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14203,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 7.412,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 8063,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 10.464,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14687,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "27": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.002,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 154,
+          "output_tokens": 5,
+          "latency_ms": 16281,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 6.328,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 154,
+          "output_tokens": 5,
+          "latency_ms": 14656,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 5.184,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 154,
+          "output_tokens": 5,
+          "latency_ms": 14172,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "28": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.001,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14563,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 11.543,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14875,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 5.477,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14859,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "29": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.002,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 159,
+          "output_tokens": 5,
+          "latency_ms": 14266,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 5.632,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 159,
+          "output_tokens": 5,
+          "latency_ms": 13813,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 11.108,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 159,
+          "output_tokens": 5,
+          "latency_ms": 7750,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "30": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.002,
+        "claims": [
+          [
+            "loading",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ],
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 46,
+          "latency_ms": 14234,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 6.169,
+        "claims": [
+          [
+            "loading",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ],
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 46,
+          "latency_ms": 15156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 6.098,
+        "claims": [
+          [
+            "loading",
+            null,
+            null
+          ],
+          [
+            "calculation",
+            null,
+            null
+          ],
+          [
+            "persistence",
+            null,
+            null
+          ]
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 46,
+          "latency_ms": 14093,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 3
+      }
+    },
+    "31": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.001,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 13937,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [],
+        "ms": 5.426,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14063,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "D": {
+        "hits": [],
+        "ms": 7.077,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 5,
+          "latency_ms": 14141,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    },
+    "32": {
+      "A": {
+        "claims": []
+      },
+      "B": {
+        "hits": [],
+        "ms": 0.001,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 157,
+          "output_tokens": 5,
+          "latency_ms": 13594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        }
+      },
+      "C": {
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_label"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/codes.py",
+            "product_code"
+          ]
+        ],
+        "ms": 37.09,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 259,
+          "output_tokens": 5,
+          "latency_ms": 13531,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "D": {
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_label"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/codes.py",
+            "product_code"
+          ]
+        ],
+        "ms": 28.798,
+        "claims": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 259,
+          "output_tokens": 5,
+          "latency_ms": 13766,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 4
+        }
+      },
+      "E": {
+        "claims": [],
+        "protected": false,
+        "rejected": 0
+      }
+    }
+  },
+  "peak": {
+    "python_mib": 81.0,
+    "ollama_mib": 165.1
+  }
+}

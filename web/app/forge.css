@@ -1,0 +1,86 @@
+.fg .fg-plan {
+  margin-top: 18px;
+  border-top: 1px solid #363543;
+  padding-top: 18px;
+}
+.fg li {
+  line-height: 1.8;
+  color: #d5d3e4;
+}
+.fg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.fg .ci-split .px-card {
+  margin: 0;
+}
+.fg .ci-hit small {
+  display: block;
+  letter-spacing: 0;
+}
+.fg .ci-hit[aria-pressed="true"] {
+  border-color: #ab90ec;
+  background: #272239;
+}
+.fg [role="alert"] {
+  color: #ffaaaa;
+}
+.fg .fg-code {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+.fg pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #0b0d14;
+  border: 1px solid #303341;
+  border-radius: 10px;
+  padding: 8px 0;
+  font: 13px/1.7 monospace;
+  margin: 0;
+}
+.fg pre span {
+  display: block;
+  padding: 0 6px;
+}
+.fg pre i {
+  color: #a3a8bc;
+  margin-right: 8px;
+  font-style: normal;
+  user-select: none;
+}
+.fg-add {
+  color: #a7f1cb;
+  background: #16302b;
+}
+.fg-remove {
+  color: #ffb5bf;
+  background: #351f2a;
+}
+.fg details pre {
+  padding: 10px;
+}
+@media (max-width: 650px) {
+  .fg .fg-code {
+    display: flex;
+    flex-direction: column;
+  }
+  .fg-code strong:nth-child(2) {
+    order: 2;
+  }
+  .fg-code pre:last-child {
+    order: 3;
+  }
+  .fg .px-card {
+    padding: 14px;
+  }
+  .fg .ci-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

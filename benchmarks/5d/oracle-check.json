@@ -1,0 +1,562 @@
+[
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 1,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 2,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 3,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 4,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 5,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 6,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 7,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 8,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 9,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 0,
+    "case": 10,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 1,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 2,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 3,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 4,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 5,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 6,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 7,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 8,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 9,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "booking",
+    "side": 1,
+    "case": 10,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 1,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 2,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 3,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 4,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 5,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 6,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 7,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 8,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 9,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 0,
+    "case": 10,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 1,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 2,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 3,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 4,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 5,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 6,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 7,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 8,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 9,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "expenses",
+    "side": 1,
+    "case": 10,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 1,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 2,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 3,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 4,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 5,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 6,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 7,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 8,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 9,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 0,
+    "case": 10,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 1,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 2,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 3,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 4,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 5,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 6,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 7,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 8,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 9,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "inventory",
+    "side": 1,
+    "case": 10,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 1,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 2,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 3,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 4,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 5,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 6,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 7,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 8,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 9,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 0,
+    "case": 10,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 1,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 2,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 3,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 4,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 5,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 6,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 7,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 8,
+    "observed": false,
+    "assigned": false
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 9,
+    "observed": true,
+    "assigned": true
+  },
+  {
+    "app": "documents",
+    "side": 1,
+    "case": 10,
+    "observed": true,
+    "assigned": true
+  }
+]

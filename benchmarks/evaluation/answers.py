@@ -1,0 +1,38 @@
+"""Scoring only. Primary source and mechanism, then admissible independent signals."""
+
+TARGETS = [
+    ("baskets/money.py", "net_price", "calculation"),
+    ("baskets/units.py", "pack_count", "calculation"),
+    ("actions/capture.ts", "placeOrder", "async"),
+    ("actions/publish.ts", "notifyBuyer", "async"),
+    ("local/preferences.js", "keepCurrency", "persistence"),
+    ("local/basket.js", "addFruit", "binding"),
+    ("views/Offer.jsx", "Offer", "props"),
+    ("baskets/picks.py", "ripe_only", "filter"),
+    ("network/coupons.js", "coupons", "response"),
+    ("views/checkout.js", "checkout", "loading"),
+    ("baskets/sort.py", "cheapest_first", "ordering"),
+    ("desk/player.ts", "selectTrack", "binding"),
+    ("desk/timer.js", "secondsShown", "calculation"),
+    ("desk/seek.ts", "rememberOffset", "persistence"),
+    ("remote/library.ts", "findArtist", "async"),
+    ("remote/audio.js", "streamSong", "response"),
+    ("desk/gallery.tsx", "Cover", "props"),
+    ("queue/exports.py", "playlist_names", "transformation"),
+    ("queue/feed.py", "free_episodes", "filter"),
+    ("queue/air.py", "broadcast_order", "ordering"),
+    ("desk/buffer.js", "bufferTrack", "loading"),
+    ("queue/art.py", "resize_cover", "async"),
+    ("lib/fees.ts", "levy", "calculation"),
+    ("io/manifest.py", "archive_passenger", "persistence"),
+    ("io/calendar.py", "available_sailings", "filter"),
+    ("lib/zones.js", "deckCodes", "transformation"),
+    ("client/sailing.jsx", "Sailing", "props"),
+    ("io/weather.js", "tide", "response"),
+    ("client/transfer.js", "changePier", "binding"),
+    ("client/confirm.js", "reserveSeat", "async"),
+    ("client/alerts.js", "warningBanner", "binding"),
+    ("lib/travel.py", "trip_minutes", "calculation"),
+] + [None] * 8
+SECONDARY = {31: "dependencies", 32: "runtime"}
+HEALTHY = {38, 39, 40}

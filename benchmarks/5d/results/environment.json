@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "browser": "159.0.8154.113",
+  "cpu": 16,
+  "ram": 25439199232,
+  "packages": {
+    "playwright": "1.66.1",
+    "pydantic": "2.13.4",
+    "fastapi": "0.141.1",
+    "Pillow": "13.0.0",
+    "psutil": "7.2.2"
+  }
+}

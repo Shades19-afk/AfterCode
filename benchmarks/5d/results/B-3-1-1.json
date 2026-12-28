@@ -1,0 +1,111 @@
+{
+ "app": "documents",
+ "side": 1,
+ "arm": "B",
+ "attempt": 1,
+ "jobs": {
+  "1": {
+   "status": "complete",
+   "ms": 2922,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 2922,
+     "evidence": [
+      "Reviewed create \u00b7 pass \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    }
+   ]
+  },
+  "2": {
+   "status": "complete",
+   "ms": 3515,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3515,
+     "evidence": [
+      "Reviewed eventually \u00b7 fail \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "eventually",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "d6c4d5436aa92731d7871d0f89727d22407016c4d678b5968688f6af0e31a635"
+      }
+     ]
+    }
+   ]
+  },
+  "3": {
+   "status": "complete",
+   "ms": 6313,
+   "areas": [
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 2688,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 452 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 passed \u00b7 0 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 warning \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "labels",
+       "level": "warning",
+       "detail": "1 detected",
+       "id": "efbc86154b585aca27657d2db74a8a1a595780b42ce25f87e3bb43f0a21fd77f"
+      }
+     ]
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3609,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 468 ms",
+      "desktop-1 \u00b7 click \u00b7 passed \u00b7 62 ms",
+      "desktop-2 \u00b7 assert_text \u00b7 failed \u00b7 1015 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "assert_text",
+       "level": "confirmed",
+       "detail": "Reviewed condition was not observed",
+       "id": "4e323d281b97d28524f826918578413be4de56edb511666e7dd0e69132c2156a"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "peak_mib": 647.4,
+ "ms": 13172
+}

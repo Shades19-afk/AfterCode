@@ -10,11 +10,22 @@
 
 5A. Nexus. Approved outcomes on saved workflows implemented. See NEXUS.md for the measured limits.
 
-5B. Pixel. Verify responsive layout and accessible interactions with evidence.
+5B. PIXEL (done). Verify responsive layout and accessible interactions with evidence.
 
-5C. Bolt. Measure loading and resource budgets.
+5C. BOLT (done). Local performance diagnostics, approved repeated workflows, project budgets, historical comparisons and 18 paired synthetic behaviors. See [BOLT.md](BOLT.md).
 
-5D. Evaluate against separate fixtures and authorized applications.
-6. Atlas planning and Watson diagnosis. Correlate recorded evidence to one cause. Support optional Ollama and explicitly selected cloud inference with a single inference slot. Measure against deterministic results.
-7. Forge and Judge. Propose a diff in isolation, reproduce the fault and rerun unchanged tests. Reject weakened assertions. Require human approval for changes.
+5D. Integrated evaluation (done). Audit Centre, eight local modules, held-out 40-pair deterministic study and usability review. See [integrated results](INTEGRATED_EVALUATION.md). Authorised local AFTERFRAME validation remains open. No public deployment was tested.
+
+6A. [ATLAS](ATLAS.md) (done). Mission Control, typed agent registry, DAG execution, shared evidence, optional reviewed local and compatible inference, human gates and replay.
+
+6B. [WATSON](WATSON.md) (done). Evidence correlation, opt-in model rankings, independent validation, investigation history and local feedback. [Synthetic comparison](INVESTIGATION_EVALUATION.md) complete. An independent holdout remains open.
+
+6C. [Code Intelligence](CODE_INTELLIGENCE.md) (done). Local syntax index, retrieval, dependency navigation, Git evidence and revision-checked source context for WATSON. See [retrieval results](RETRIEVAL_EVALUATION.md).
+
+6D. [AI Evaluation](AI_EVALUATION.md) (done). Case replay, claim attribution, adaptive investigation and an ineligible [diagnosis handoff](REPAIR_READINESS.md).
+
+7A. [FORGE](FORGE.md) (done). Reviewed local generation, isolated candidate copies, deterministic structural checks, proposal history and a disabled JUDGE handoff. See [generation evaluation](REPAIR_GENERATION_EVALUATION.md).
+
+7B. Independent verification remains pending explicit scope. Reproduce the fault, compare unchanged tests and check for regressions. No execution or application is enabled in 7A.
+
 8. Echo and integrations. Export redacted reports, add Git change selection, CI integration and later MCP and editor support. Verify against a clean installation.

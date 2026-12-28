@@ -1,0 +1,111 @@
+{
+ "app": "expenses",
+ "side": 0,
+ "arm": "B",
+ "attempt": 2,
+ "jobs": {
+  "1": {
+   "status": "complete",
+   "ms": 3140,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3125,
+     "evidence": [
+      "Reviewed subtotal \u00b7 fail \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "subtotal",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "90ddde47e7300ca7427cddabc8ac690645162092427be865af58848b79b52e83"
+      }
+     ]
+    }
+   ]
+  },
+  "2": {
+   "status": "complete",
+   "ms": 2625,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 2625,
+     "evidence": [
+      "Reviewed sort \u00b7 fail \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "sort",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "bdda429b18909a568b627a9025727cfac718f840bcfff40d31ddc1a2728571ac"
+      }
+     ]
+    }
+   ]
+  },
+  "3": {
+   "status": "complete",
+   "ms": 5313,
+   "areas": [
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 2704,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 500 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 passed \u00b7 0 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 warning \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "labels",
+       "level": "warning",
+       "detail": "1 detected",
+       "id": "efbc86154b585aca27657d2db74a8a1a595780b42ce25f87e3bb43f0a21fd77f"
+      }
+     ]
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 2593,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 500 ms",
+      "desktop-1 \u00b7 click \u00b7 passed \u00b7 61 ms",
+      "desktop-2 \u00b7 assert_text \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    }
+   ]
+  }
+ },
+ "peak_mib": 632.6,
+ "ms": 11437
+}

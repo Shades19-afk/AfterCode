@@ -77,3 +77,43 @@ POST /api/tesla/{id}/export returns a resolved SCOUT scenario, Markdown plan and
 The dashboard sends POST /api/nexus/runs with a reviewed SCOUT definition, approved flag and a single typed rule. The server validates the payload before using SCOUT’s bounded worker pool and active registry. NexusJob captures the selected before snapshot at a SCOUT step boundary and evaluates the outcome at the last successful boundary. A split double action is expanded before SCOUT validates the scenario length. Polling, cancellation, storage, retention and reports use SCOUT’s existing endpoints. TESLA hands off through the Test Library. No frozen module or schema change is required.
 
 Only the fixed DOM probe and explicitly scoped response projection supply observations. nexus_core compares snapshots without browser or database access. Missing or invalid evidence yields an inconclusive run. Only approved rules are executed in the dashboard. The pure comparison API reserves inferred results for review. See NEXUS.md for constraints.
+
+## BOLT performance lab
+
+The Performance client queues validated experiments with POST /api/bolt and polls GET /api/bolt/{id}. GET /api/bolt lists stored runs and active IDs. POST /api/bolt/limits reads project or target limits. Adding ?save=true replaces them. GET /api/bolt/{id}?before={earlier} selects compatible prior evidence. Mutations use the local dashboard header and origin checks.
+
+The Lab adapter uses SCOUT's browser launcher, bounded worker pool and fixed action implementation. Its separate route guard enforces loopback and a single document, with an ephemeral static cache per cold/warm pair. A bounded PerformanceObserver probe, CDP counters and a request ledger feed numerical measurements. Diagnostics and comparison operate on redacted observations. SCOUT step status and matching PIXEL summaries provide context without executing Nexus rules.
+
+SQLite stores the latest 30 reports and separate budget settings in bolt_runs and bolt_budgets. A digest identifies matching workloads. The dashboard derives charts and exports from retrieved evidence. No project scripts or external services are invoked. See [BOLT](BOLT.md) for interpretation and constraints.
+
+## ATLAS · 6A
+
+Audit Centre Run delegates scheduling to aftercode/atlas/scheduler.py. The typed registry compiles the same validated groups into a bounded DAG. A worker owns execution and accepts control requests through a finite queue. Existing SQLite checkpoints now include task states, resource counters, typed events, provider status and a small reference index. Mission Control reads the same audit endpoint. The deterministic CLI is unchanged.
+
+The optional planner proposes priorities and time ceilings for eligible tasks. A strict schema, scope validation and an explicit approval gate separate the model from native execution. No model can supply tool arguments. Reusing asyncio, graphlib and the existing report store avoids a second orchestration runtime. See [AI architecture](AI_ARCHITECTURE.md) and the [operator guide](ATLAS.md).
+
+## AI Evaluation and claim review · 6D
+
+Mission Control reads recorded synthetic studies through the fixed local audit evaluation route. Live investigation does not read scoring keys or the studies. WATSON can route from normalized evidence to a local ranking, optional scoped inference and independent claim review. New investigation records include the original findings and a typed, repair-ineligible decision. See [AI architecture](AI_ARCHITECTURE.md), [validation analysis](VALIDATION_ANALYSIS.md) and [evaluation](AI_EVALUATION.md).
+
+## Code Intelligence and WATSON · 6C
+
+The [Code Intelligence workspace](CODE_INTELLIGENCE.md) uses registered project IDs, a bounded local index worker and two additional tables in the existing SQLite database. It records structural ranges and hashed search terms. Live source is rechecked before viewing or making a reviewed model request. [WATSON](WATSON.md) can attach those locations to observations without changing audit outcomes. See [AI architecture](AI_ARCHITECTURE.md) for the source trust boundary and [retrieval evaluation](RETRIEVAL_EVALUATION.md) for measurements.
+
+## Repair Proposals · 7A
+
+The dashboard calls the local `/api/audits/forge` router. POST `/plan` checks the authorized working tree, evidence, category and budget. POST `/generate` rebuilds the approved plan and requires separate sharing and preparation flags. GET `/{project}/progress` and `/{project}/library` expose progress and metadata. Candidate routes support inspection, patch export, rejection and deletion of a private copy. No audit schedules this operation.
+
+The [FORGE boundary](FORGE.md) uses existing project registration, audit evidence and source indexes. SQLite `forge_history` retains metadata and hashes. A separate bounded directory holds the original target, replacement record and sparse working copy. Source-bearing responses bypass browser caches. Live changes block export. The typed JUDGE input conveys no execution authority.
+
+## Audit Centre · 5D
+
+POST /api/audits validates a bounded local request and queues one Run on the existing SCOUT executor. GET /api/audits lists history. GET /api/audits/{id} returns the latest checkpoint and the closest compatible earlier report comparison. The optional before query selects another compatible prior ID. POST /api/audits/{id}/cancel requests a cooperative stop. Local origin and header controls apply. No project commands are launched.
+
+The planner resolves a registered project or optional source folder, validates loopback targets and builds ordered module and viewport areas. Atlas and Sherlock inspect only when selected. Orbit consumes supplied text. SCOUT and TESLA share a single read-only Survey on each requested viewport. TESLA proposes drafts and cannot execute them here. PIXEL needs an isolated focus and motion pass. BOLT needs isolated measurements and snapshots existing budget limits. An approved saved scenario may run once on desktop. A saved Nexus rule is validated against that scenario and evaluated within the same SCOUT action run. Repeated loads, duplicate actions and double clicks require a separate opt-in.
+
+The global 5–300 s deadline starts after queueing. The coordinator checks stop and deadline between groups and during tasks, waits for safe Playwright startup and shutdown, and records skipped later work. SQLite centre_runs stores each redacted checkpoint and normally retains the latest 40 terminal audits. An orphaned queued or running entry is displayed as interrupted. A new run requires fresh consent. No automatic resume or interaction replay occurs.
+
+Findings carry module, phase, viewport, code, source reference and a location-based fingerprint. Correlation uses bounded pairs of explicit signal families. Both original findings survive. Confirmed observations remain distinct from probable log diagnoses, visual heuristics and performance warnings. Comparison matches project, target, selected modules, profiles, performance samples, reviewed steps, rule and saved limits. Missing findings without comparable tested coverage remain unverified. References lead to local native evidence under the original module's retention policy.
+
+The 5D evaluation uses a hash-verified temporary replay tree. [AI_BASELINE.md](AI_BASELINE.md) describes the exact measured coordinator and the later Windows cancellation cleanup. The 6A replay wrapper restores both original coordinator and route files before hash verification.

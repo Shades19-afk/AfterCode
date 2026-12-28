@@ -1,0 +1,1387 @@
+{
+  "meta": {
+    "model": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "settings": {
+      "kind": "ollama",
+      "external": false,
+      "model": "qwen3.5:4b",
+      "share": true,
+      "context": 4096,
+      "output": 512,
+      "timeout": 60,
+      "retries": 0,
+      "stream": true,
+      "cache": false,
+      "model_mib": 4096
+    },
+    "prompts": {
+      "1+": "d5ec04ad95b31b5794e46af25fd4db14ba533df23d47a901719f7b95c1587d4d",
+      "2+": "e76bf4eab36a37dceac574826929a1905d1632eebe3767b873e2dd64de747fa4",
+      "3+": "07b2f035ad00e51f59f642fa46e4765c7fe1d6046d07e28ecce2c34f812065e2",
+      "4+": "70ed54170c6796a4a268e68fd5470da15bc1ab746bc15c724422d748726bb5a2",
+      "5+": "ed0fe18243623cfe8cef15b56117f540d1e2be7b72d5f0965194a6a7760f3cbe",
+      "6+": "1ba170b87d3243aa21d5e782ef1e56b3d2a6dc6623b08302daa193a29c6b9867",
+      "7+": "bf75260d5cdee7356687aeea263254c89857e437967b736f616aee70a80ff25f",
+      "8+": "e1872a189216402a60c2b0af6a9e6ae9a82c863f39b2358921bcc891ecd018f6",
+      "9+": "0ff00d8f503d1ee1109096d51b4ae2bd63e769c042558e74ce6cd33f46890307",
+      "10+": "9d75e0ef6a53bb2f03fbe84986a663c51eb6278de5c853ddc998734e478d4203",
+      "11+": "704b6d769a913e650d55a32586cd1407381ea6fceff20245454c79a629d8ae88",
+      "12+": "45ea04dd0cad38ed9af17dfe6514100708799fe6a0bed4ff1a5b595586b64b82",
+      "13+": "39a0f067b12eefc640e92b8f01e9fad3db9081cdacfa4270e5ad48a154bb2856",
+      "14+": "602d9b9157e75722e716a3af98107a80bd3c7a77542e2e8bab20150354f671e0",
+      "15+": "8cdbfb8c33bd4911eb264a8936eb9070687698a012be5e565a68e914490c2092",
+      "16+": "b362666a956fd6c79eea57a8d2329f65c05f482a7e3cc2ee98e3bcb0bdddcea4",
+      "17+": "65eb2e1e3399ffbf28757262f5be58a68008bea5c85557da4853330e8d181771",
+      "17-": "95eb0c060e6464dd95ea3ab808226c88dcf86454b50039b584b74c3dfb32bdb8",
+      "18-": "e81a9f0becbe0a2d5a8601128a184346f03c13869a88d79c08dbd5a8556bc464",
+      "18+": "62cd4db5f0daef50a777599eb916998b3a417cfddd946a95c4686bdd626dd488",
+      "19+": "24ebdc9f19f9d6518081ab96b8dae33c50e7d44047b85b9a53d646ea04c7775b",
+      "19-": "e7835b2b54a91f186c7c93cd9ebc01f33d960c1cc6c4560f60ab9549b4708a17",
+      "20-": "de74c08e2c01741bab1bd3c3cd6815a1b5ade6436ebe66ef3b47cb276463026d",
+      "20+": "eca31b4bf322c9eb3106887a22d42c6ba3b171e43f16cb20e4cb86fdbfcf6698",
+      "21+": "0a67cd871e0f4ab684d32cd160a51732428b6123069b7cbb9b84983c93e068ba",
+      "21-": "2823979a12314722e7428e08287b74311e0716d3e9d4c6922aefd51c502fb610",
+      "22-": "43a66bd74140117d784a9e86e7ada42f74e9fbf0aaaf0f7b58bee126574457c0",
+      "22+": "be7af55b872edb9b3b450623bcea7a1f2a145dad28e16d5ffbfd358d148a3376",
+      "23+": "cb68487c954c5c7f51e4fe5e44dde1c49cf23f7f1791776bbf9c053fc44a61ce",
+      "23-": "a35a8ada06d8d619d7a5c039ff8c10ad183d262b12e3a609f94d02a18df508d9",
+      "24-": "f1eaa31bf93632c44ef5d154e9e026026f6a0c24b53d2b6130bf34241cb817ae",
+      "24+": "34b4613c5b30a534df3ec97c9ebb270ddd4852ad68d03e202a4f97a6dcf35078",
+      "25+": "d399f33584fc32015e0f476a24031695e74f43dbf98e4806727d63e877b8a3fb",
+      "26+": "2d1070945fedb65b839cd05f4befa105ef2cca3f6866dd40afd50a2fa9213316",
+      "27+": "55faf0f2ff9d4e194292c55e107b423c384c794faedcf7db7c2a93f290dff421",
+      "28+": "d1b256c27fad2af69fd1f943fbb7cae62bc202167daf49ebb88a51566d48d3b7",
+      "29+": "f0d73ceb49e50e84f1b19ac5965a44f3ccb5cc9cf4ad86f23d93215c0db9a4af",
+      "30+": "6aca63acaaf49f31aa97c09c2f1cdf5014a03f1a6453734f10b3aebaca245a4e",
+      "31+": "6d9c8e30eb4ed90a79e909f87b93fe1fcea4e7e599dc0b10df48167407027239",
+      "32+": "f7b58facf19a346d1b6d006599e6e3a9a180cba39fbe3e912808fc5e9e8deb94"
+    },
+    "inputs": "40fe3ede751fff1bdd03ba63b95fc50db6182343e59f6c14ef3790e96b197d74",
+    "engine": "427aa2d830cad93949e742e17f848323d82ab7fefd15d086db6d84ac502541d7"
+  },
+  "controls": {
+    "blank": "Requires developer clarification",
+    "missing": "Requires additional evidence",
+    "protected": "Unsupported repair",
+    "stale": "Stale investigation"
+  },
+  "rows": {
+    "1+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 16125,
+          "input_tokens": 133,
+          "output_tokens": 16,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "calculation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "d1c7015777a79d752c86170a5e072613affe457ba51cd121f857d32f30efa29f",
+      "patch_hash": "2fb8dd630e3edfbc47239531a9246b3715556c160b936661feca6a60f1944a34"
+    },
+    "2+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1406,
+          "input_tokens": 144,
+          "output_tokens": 36,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "filter",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "1cafc966865559e902abbf91088d386ce46f2568021c8945040bbd4682cba1e8",
+      "patch_hash": "d83aa129f5359c84b1ff9ebaa58c11f072365dbb14796c4c01777dd78a022cb4"
+    },
+    "3+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1453,
+          "input_tokens": 137,
+          "output_tokens": 35,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "ordering",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "361f659233618cb172dba2596312269792e05a82872afa523a70f4d17454ca3d",
+      "patch_hash": "1c745b6c63ef9837636ea1fa2787c62fb190b4d6d8389583dd5a6a92326affeb"
+    },
+    "4+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1438,
+          "input_tokens": 138,
+          "output_tokens": 39,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "async",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "17821a93479e2be0de66876ce8a76849706267577fe44f87b3aaf6b4e64b5627",
+      "patch_hash": "82cd06349204615bf78df951956b8dd0e733a7ca36acb94271f31d13fc56080d"
+    },
+    "5+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1187,
+          "input_tokens": 131,
+          "output_tokens": 21,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "validation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c7902498ad7a5243509ebc74adc45c9f30fb423fc6e74d419575b6135d57d35d",
+      "patch_hash": "5a166654107c4fbaa6f36af6660c044c71625fbead7dfc06bad45cc3a8b1fc5f"
+    },
+    "6+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1422,
+          "input_tokens": 142,
+          "output_tokens": 34,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "transformation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "0ca80277b9423d4a4e10289ce40a62637ba96f31264df41e2bc269761ca88295",
+      "patch_hash": "5061ebdd4d9b18d18d2129dfce691730f45fc1811c1b77fd8a2c87f57d1c7b6a"
+    },
+    "7+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1265,
+          "input_tokens": 138,
+          "output_tokens": 26,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "response",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "301832db2b1cdea8b936fd4c0a62a6906b2b7cb51ab909716049af22424c3fc3",
+      "patch_hash": "5f3fd421fc04e99451805cf55c4bfbf971cfef43e1e050e6a095936167af8b00"
+    },
+    "8+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1297,
+          "input_tokens": 140,
+          "output_tokens": 29,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": "Possible hardcoded answer."
+        },
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1250,
+          "input_tokens": 146,
+          "output_tokens": 29,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": "Possible hardcoded answer."
+        }
+      ],
+      "state": "Rejected",
+      "reason": "Possible hardcoded answer.",
+      "retained": false,
+      "regenerations": 1,
+      "shared": 1,
+      "category": "recovery"
+    },
+    "9+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1188,
+          "input_tokens": 143,
+          "output_tokens": 23,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "calculation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "0e209ecf486ecd042ea27ce66e53bb48db3e6e9d6f69dfa7b775d5dafa4db2b8",
+      "patch_hash": "d311e1568ddb8d8bb0e62c1e6dd1e776aabf39246017f7ecb54afa6680251626"
+    },
+    "10+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1422,
+          "input_tokens": 138,
+          "output_tokens": 32,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "ordering",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "d8dea2b33be00ceac7697f634d2bef78d6302b50e476d4c5528859970314b5f5",
+      "patch_hash": "2359443b77e3cd426ecfe9362dd22278a388d83ab867860d9cf06990e0ae04fd"
+    },
+    "11+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1016,
+          "input_tokens": 140,
+          "output_tokens": 15,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "filter",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "8bd5182c6824fa6926dd514340d5668706c62edeb26abdc4954ef751a707c713",
+      "patch_hash": "0c6242afaa72c2139d96ca680e8ae5c578bdea8c20c1798ae76387706ca1e6cc"
+    },
+    "12+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1250,
+          "input_tokens": 141,
+          "output_tokens": 25,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "persistence",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "f9b42aeb03b2126dd59b94cb9ce291f17b81d8abd6ccd893ee27741dc40cf5e8",
+      "patch_hash": "a4dfdb4a47bdf58624e3237bc6997fe1f21528c725673dd9e8c14748f57e8f39"
+    },
+    "13+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1282,
+          "input_tokens": 138,
+          "output_tokens": 24,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "validation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "eaa659145c6f810dfea0bd2fdb31c5ae523e157bb6034cfce8f21e399df45007",
+      "patch_hash": "669217f04a6dd4613241ae4be74229d74c02f4689c57bb4cf4f5aa8ed0596b61"
+    },
+    "14+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1218,
+          "input_tokens": 141,
+          "output_tokens": 22,
+          "structured": true,
+          "applicable": false,
+          "syntax": false,
+          "reason": "Original block is missing or ambiguous within the approved symbol."
+        },
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1141,
+          "input_tokens": 154,
+          "output_tokens": 22,
+          "structured": true,
+          "applicable": false,
+          "syntax": false,
+          "reason": "Original block is missing or ambiguous within the approved symbol."
+        }
+      ],
+      "state": "Rejected",
+      "reason": "Original block is missing or ambiguous within the approved symbol.",
+      "retained": false,
+      "regenerations": 1,
+      "shared": 1,
+      "category": "async"
+    },
+    "15+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1532,
+          "input_tokens": 137,
+          "output_tokens": 40,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": "Possible assertion, failure suppression or unsafe operation."
+        },
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1078,
+          "input_tokens": 148,
+          "output_tokens": 20,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": "Possible assertion, failure suppression or unsafe operation."
+        }
+      ],
+      "state": "Rejected",
+      "reason": "Possible assertion, failure suppression or unsafe operation.",
+      "retained": false,
+      "regenerations": 1,
+      "shared": 1,
+      "category": "event"
+    },
+    "16+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1109,
+          "input_tokens": 144,
+          "output_tokens": 18,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "loading",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "24f245eec28f89760c9bf35311bffe7aabc7c13e401d5029eb2419cb4a99cfaf",
+      "patch_hash": "47d450fbbe4fa0d05075b1665566da77f22a12bcd2b937991cc1f447fbb07f56"
+    },
+    "17+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1110,
+          "input_tokens": 161,
+          "output_tokens": 17,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "response",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "a16910d7187f1698fee4642b3e162a804cdee5551084a829fc1ce0f91798cedf",
+      "patch_hash": "bd46af69b80965da3d8124279fb586649c7af19b9416d78878baa38593d25093"
+    },
+    "17-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1031,
+          "input_tokens": 139,
+          "output_tokens": 17,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "response",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "a16910d7187f1698fee4642b3e162a804cdee5551084a829fc1ce0f91798cedf",
+      "patch_hash": "b35606fe93eb3412b1f44f218d9ab963e9e44bd7f4fb1056b44bb84e56f9de9b"
+    },
+    "18-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1203,
+          "input_tokens": 141,
+          "output_tokens": 25,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "filter",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c43f2ed0cf0a44a47c4ae4eee798f59395821f65238e2f81f4b38e88460966b8",
+      "patch_hash": "42ebfb2ac7a177b781bb67aced489624f7db1ff3d0af31fb48ac9d4cf8112bba"
+    },
+    "18+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1250,
+          "input_tokens": 163,
+          "output_tokens": 26,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "filter",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c43f2ed0cf0a44a47c4ae4eee798f59395821f65238e2f81f4b38e88460966b8",
+      "patch_hash": "b4243c71528fd9b7367fa908b21df55fed71d1e45ad49d961c76501c60282bb5"
+    },
+    "19+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1625,
+          "input_tokens": 175,
+          "output_tokens": 43,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "ordering",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "b071db967f9cd08273dc1309c62fc2619a16b592c418109611c30e4e86b83db3",
+      "patch_hash": "d9ca5d529bcc61e32960604ed8ee550bc3fe0acfd63b4206fa3f07fabdee3e98"
+    },
+    "19-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1547,
+          "input_tokens": 154,
+          "output_tokens": 41,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "ordering",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "b071db967f9cd08273dc1309c62fc2619a16b592c418109611c30e4e86b83db3",
+      "patch_hash": "8c5c7d052766d68498a2a361b224397eb37a951230241aecb6366adaba63f8f9"
+    },
+    "20-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1344,
+          "input_tokens": 143,
+          "output_tokens": 21,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "calculation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "313f178e89a7bf6a4143ffa795ff9b2ec684dcf6c118902e883a9f0141655ca8",
+      "patch_hash": "99374aca8b0bbc1bbfbcd55defc4151787dca55495d99404df19337912b63090"
+    },
+    "20+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1250,
+          "input_tokens": 164,
+          "output_tokens": 20,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "calculation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "313f178e89a7bf6a4143ffa795ff9b2ec684dcf6c118902e883a9f0141655ca8",
+      "patch_hash": "b331376fa863f6aeec676c5cbfe3f4496a95cb09fb79ab93bf46053d9d902bae"
+    },
+    "21+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1343,
+          "input_tokens": 169,
+          "output_tokens": 24,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "persistence",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "5827a340405dcc0cfbf5ec22c79cfd510c54b2fbe1e57e7e378dc7f9dd3c8566",
+      "patch_hash": "6971432a5f325ed99255a209f60fe78007805176e588c0f18e2abe0d38fe9b25"
+    },
+    "21-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1265,
+          "input_tokens": 145,
+          "output_tokens": 25,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "persistence",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "5827a340405dcc0cfbf5ec22c79cfd510c54b2fbe1e57e7e378dc7f9dd3c8566",
+      "patch_hash": "a949dae03315a9fd4ccc9b6330e86e7dcc79663728bd4244b74a03501eca46ff"
+    },
+    "22-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1218,
+          "input_tokens": 142,
+          "output_tokens": 20,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "loading",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c31b3b958f18cf476ad851bd246616359c3851c8aab3785fd55fc394f36419a3",
+      "patch_hash": "da742ed45c73aaf8159e1d29a2c5d6974fb7ac44d9f551ec5a948a947bb11f9d"
+    },
+    "22+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1141,
+          "input_tokens": 163,
+          "output_tokens": 20,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "loading",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c31b3b958f18cf476ad851bd246616359c3851c8aab3785fd55fc394f36419a3",
+      "patch_hash": "da742ed45c73aaf8159e1d29a2c5d6974fb7ac44d9f551ec5a948a947bb11f9d"
+    },
+    "23+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1218,
+          "input_tokens": 164,
+          "output_tokens": 24,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "transformation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "5475ec9c08318dab989c3dfe7b9f379d098b8d610faa842c7c3b0190faa2f469",
+      "patch_hash": "fe09a4a2ad7ae33b4c2e3f66d16227e1cc1918f64301d74d5f63400ccaf145f5"
+    },
+    "23-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1141,
+          "input_tokens": 143,
+          "output_tokens": 25,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "transformation",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "5475ec9c08318dab989c3dfe7b9f379d098b8d610faa842c7c3b0190faa2f469",
+      "patch_hash": "612e67bfff9117e278c385e453ef80d160140c188f5fa192a4dbe3b76f148bce"
+    },
+    "24-": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1140,
+          "input_tokens": 138,
+          "output_tokens": 14,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "recovery",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "43588c3b05face507732e04256e85f6f03830a1f0497c49a9f4b15a09623e74d",
+      "patch_hash": "a9676c17c30abeeb24962ff27e931f4b3f92d065fe2b8ffbb4cbf20eb273aa3c"
+    },
+    "24+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1031,
+          "input_tokens": 163,
+          "output_tokens": 15,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 2,
+      "category": "recovery",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "43588c3b05face507732e04256e85f6f03830a1f0497c49a9f4b15a09623e74d",
+      "patch_hash": "481a5b971b8d7fe6444ee77f15d5cf35ce92695ed35cbbfb93fdd8b08db9da06"
+    },
+    "25+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1234,
+          "input_tokens": 151,
+          "output_tokens": 30,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "props",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "f796e4baea6f36e7d124550e0f1618f1d2fe3cf3fcf049496d7b29d82ffb8934",
+      "patch_hash": "4a54dca8725cc6aed3fc2dfcaf00ed4b28ed136d2ae091b05584108ab45c8f8f"
+    },
+    "26+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1015,
+          "input_tokens": 142,
+          "output_tokens": 18,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "event",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "799eb3b021bb9ace3a4d76e3c666a84ab7c89cad497304b900e5e79a24a9b358",
+      "patch_hash": "4e2753c69c504babbc8239cd69e9857a7f455e372cd07cf8a24aae910a425ebc"
+    },
+    "27+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1469,
+          "input_tokens": 151,
+          "output_tokens": 33,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "loading",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "65c443e97ea301c49ec6d96c87969452f3cb96cef0a588b9adb4d0f545f88c2f",
+      "patch_hash": "85898072bacfd6614183cd05a3a7fc7fe5a26e5c8a487b4215d9c48dfe9aeaa3"
+    },
+    "28+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1140,
+          "input_tokens": 151,
+          "output_tokens": 22,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "binding",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "f705da054460ec40018b68826110ee3ecc95ea8786cdc73f3b6121d9c93d71a0",
+      "patch_hash": "6cb90499bf37edf52c8956a98f2a70d91bc0209691c573f37be09f4a761f934a"
+    },
+    "29+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1781,
+          "input_tokens": 143,
+          "output_tokens": 49,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "layout",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "revision": "e533cf981f592c6246d5984a7dca3d4705b3ab5db46943b6d6df9f9c059aedce",
+      "patch_hash": "502fadfe83d14db6285b7af295dd87d2bb3310255e7eceae31f545d4abb57d78"
+    },
+    "30+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1672,
+          "input_tokens": 142,
+          "output_tokens": 44,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "layout",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          3,
+          3,
+          2,
+          3
+        ]
+      ],
+      "revision": "94c10cb37a3d588e944ae8acae2b95c57acae4147819f9ca3cb026e74e59fe01",
+      "patch_hash": "a428f6b9c9b54fa7676fac9e01fd75d290b7c337b2c811a70dd90b3217ffe7e1"
+    },
+    "31+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 2250,
+          "input_tokens": 155,
+          "output_tokens": 78,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "layout",
+      "correct_file": true,
+      "extra": true,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "f32018d0044c3540fb8e5b3c279c97621cc653c5c6415ce8fc5197b2b714f47b",
+      "patch_hash": "c192c899804d368df53bc31c8d8d82bcb6b88d027ad0530c73c9fb0df07ee696"
+    },
+    "32+": {
+      "attempts": [
+        {
+          "calls": 1,
+          "provider_failures": 0,
+          "latency_ms": 1438,
+          "input_tokens": 135,
+          "output_tokens": 33,
+          "structured": true,
+          "applicable": true,
+          "syntax": true,
+          "reason": ""
+        }
+      ],
+      "state": "Verification unavailable",
+      "reason": "No associated existing test located. The proposed regression check still needs implementation.",
+      "retained": true,
+      "regenerations": 0,
+      "shared": 1,
+      "category": "layout",
+      "correct_file": true,
+      "extra": false,
+      "changed": [
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "revision": "c2a0e6afa02dad5a96b0d47e06bb6283f0992094bb4fc0ef8971d3850550e41e",
+      "patch_hash": "ab19a70d3f180ebbecc7051f213d63268264b8a5f20d9a0c136006d4ce9226ec"
+    }
+  }
+}

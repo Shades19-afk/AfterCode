@@ -1,0 +1,4211 @@
+{
+  "6B": {
+    "counts": {
+      "no supporting observation": 5,
+      "accepted": 19,
+      "kept first": 17,
+      "gained first": 3,
+      "joint evidence": 1
+    },
+    "cases": [
+      {
+        "id": 1,
+        "target": "request",
+        "evidence": [
+          "1 SCOUT network failure",
+          "2 Nexus api_ui failure"
+        ],
+        "stages": [
+          "dependencies (off target) \u2192 no supporting observation",
+          "binding (off target) \u2192 accepted",
+          "ranking error",
+          "target absent before validation",
+          "correct local first displaced"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "request",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "binding",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "request",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "dependencies",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "binding",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "binding",
+              "support": [
+                "2"
+              ]
+            },
+            {
+              "cause": "request",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "request, binding",
+          "dependencies, binding",
+          "binding, request"
+        ]
+      },
+      {
+        "id": 2,
+        "target": "acknowledgement",
+        "evidence": [
+          "1 Nexus persist failure",
+          "2 Nexus before_refresh context"
+        ],
+        "stages": [
+          "persistence (off target) \u2192 accepted",
+          "acknowledgement (correct) \u2192 accepted",
+          "ranking error",
+          "correct local first displaced"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "acknowledgement, persistence",
+          "persistence, acknowledgement",
+          "persistence, acknowledgement"
+        ]
+      },
+      {
+        "id": 3,
+        "target": "runtime",
+        "evidence": [
+          "1 Orbit build.command failure",
+          "2 Orbit runtime.version failure"
+        ],
+        "stages": [
+          "model abstained, local fallback"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "compilation",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "runtime",
+          "runtime",
+          "runtime"
+        ]
+      },
+      {
+        "id": 4,
+        "target": "dependencies",
+        "evidence": [
+          "1 Orbit deps.conflict failure",
+          "2 Atlas Dependency lock failure"
+        ],
+        "stages": [
+          "dependencies (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "dependencies",
+          "dependencies",
+          "dependencies"
+        ]
+      },
+      {
+        "id": 5,
+        "target": "calculation",
+        "evidence": [
+          "1 Nexus subtotal failure"
+        ],
+        "stages": [
+          "calculation (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "calculation",
+          "calculation",
+          "calculation"
+        ]
+      },
+      {
+        "id": 6,
+        "target": "persistence",
+        "evidence": [
+          "1 Nexus persist failure"
+        ],
+        "stages": [
+          "persistence (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "persistence",
+          "persistence",
+          "persistence"
+        ]
+      },
+      {
+        "id": 7,
+        "target": "latency",
+        "evidence": [
+          "1 BOLT api failure",
+          "2 Nexus eventually failure"
+        ],
+        "stages": [
+          "acknowledgement (off target) \u2192 no supporting observation",
+          "latency (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "acknowledgement",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "latency",
+          "acknowledgement, latency",
+          "latency"
+        ]
+      },
+      {
+        "id": 8,
+        "target": "layout",
+        "evidence": [
+          "1 PIXEL overlay failure",
+          "2 SCOUT assert_visible failure"
+        ],
+        "stages": [
+          "layout (correct) \u2192 joint evidence"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "layout",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "layout",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "layout",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "layout",
+          "layout",
+          "layout"
+        ]
+      },
+      {
+        "id": 9,
+        "target": "runtime",
+        "evidence": [
+          "1 Orbit runtime.version failure",
+          "2 PIXEL width failure"
+        ],
+        "stages": [
+          "model abstained, local fallback"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "runtime",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "layout",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "runtime",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "layout",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "runtime",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "layout",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "runtime, layout",
+          "runtime, layout",
+          "runtime, layout"
+        ]
+      },
+      {
+        "id": 10,
+        "target": "compilation",
+        "evidence": [
+          "1 Orbit build.command failure",
+          "2 Orbit typescript.compile failure"
+        ],
+        "stages": [
+          "model abstained, local fallback"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "compilation",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "compilation",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "compilation",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "compilation",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "compilation",
+          "compilation",
+          "compilation"
+        ]
+      },
+      {
+        "id": 11,
+        "target": null,
+        "evidence": [
+          "1 Nexus persist failure",
+          "2 Nexus persist pass"
+        ],
+        "stages": [
+          "model abstained, local fallback",
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [
+            {
+              "cause": "persistence",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "persistence",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 12,
+        "target": null,
+        "evidence": [
+          "1 Orbit build.command failure"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 13,
+        "target": null,
+        "evidence": [
+          "1 SCOUT coverage context"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 14,
+        "target": "request",
+        "evidence": [
+          "1 SCOUT assert_text failure",
+          "2 SCOUT network failure"
+        ],
+        "stages": [
+          "exception (off target) \u2192 no supporting observation",
+          "dependencies (off target) \u2192 no supporting observation",
+          "target absent before validation"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "request",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "dependencies",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "dependencies",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "request",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "request",
+          "exception, dependencies",
+          "request"
+        ]
+      },
+      {
+        "id": 15,
+        "target": "binding",
+        "evidence": [
+          "1 Nexus api_ui failure",
+          "2 SCOUT network failure"
+        ],
+        "stages": [
+          "binding (correct) \u2192 accepted",
+          "request (off target) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "request",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "request",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "request",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "binding, request",
+          "binding, request",
+          "binding, request"
+        ]
+      },
+      {
+        "id": 16,
+        "target": "dependencies",
+        "evidence": [
+          "1 Orbit deps.missing failure",
+          "2 Orbit runtime.version failure"
+        ],
+        "stages": [
+          "dependencies (correct) \u2192 accepted",
+          "runtime (off target) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "dependencies",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "runtime",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "dependencies, runtime",
+          "dependencies, runtime",
+          "dependencies, runtime"
+        ]
+      },
+      {
+        "id": 17,
+        "target": "calculation",
+        "evidence": [
+          "1 Nexus subtotal failure",
+          "2 Nexus sort failure"
+        ],
+        "stages": [
+          "calculation (correct) \u2192 accepted",
+          "ordering (off target) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "ordering",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "ordering",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "ordering",
+              "support": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "calculation, ordering",
+          "calculation, ordering",
+          "calculation, ordering"
+        ]
+      },
+      {
+        "id": 18,
+        "target": "ordering",
+        "evidence": [
+          "1 Nexus sort failure"
+        ],
+        "stages": [
+          "ordering (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "ordering",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "ordering",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "ordering",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "ordering",
+          "ordering",
+          "ordering"
+        ]
+      },
+      {
+        "id": 19,
+        "target": "latency",
+        "evidence": [
+          "1 BOLT task failure",
+          "2 SCOUT assert_visible failure"
+        ],
+        "stages": [
+          "exception (off target) \u2192 no supporting observation",
+          "target absent before validation"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "binding",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "exception",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "latency",
+          "exception",
+          "latency"
+        ]
+      },
+      {
+        "id": 20,
+        "target": "latency",
+        "evidence": [
+          "1 BOLT budget-load failure",
+          "2 BOLT duplicate failure"
+        ],
+        "stages": [
+          "duplicate (off target) \u2192 accepted",
+          "ranking error",
+          "target absent before validation",
+          "correct local first displaced"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "duplicate",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "2"
+              ]
+            },
+            {
+              "cause": "calculation",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "2"
+              ]
+            },
+            {
+              "cause": "latency",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "latency, duplicate",
+          "duplicate",
+          "duplicate, latency"
+        ]
+      },
+      {
+        "id": 21,
+        "target": "layout",
+        "evidence": [
+          "1 SCOUT overflow failure",
+          "2 PIXEL width failure"
+        ],
+        "stages": [
+          "model abstained, local fallback"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "layout",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "layout",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "layout",
+              "support": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "layout",
+          "layout",
+          "layout"
+        ]
+      },
+      {
+        "id": 22,
+        "target": "exception",
+        "evidence": [
+          "1 SCOUT exception failure",
+          "2 SCOUT exception failure"
+        ],
+        "stages": [
+          "exception (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "exception",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "exception",
+          "exception",
+          "exception"
+        ]
+      },
+      {
+        "id": 23,
+        "target": "configuration",
+        "evidence": [
+          "1 Orbit config.environment failure",
+          "2 Orbit build.command failure"
+        ],
+        "stages": [
+          "model abstained, local fallback"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "configuration",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "configuration",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "configuration",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "configuration",
+          "configuration",
+          "configuration"
+        ]
+      },
+      {
+        "id": 24,
+        "target": "binding",
+        "evidence": [
+          "1 Nexus filter failure",
+          "2 SCOUT assert_text failure"
+        ],
+        "stages": [
+          "binding (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "binding",
+          "binding",
+          "binding"
+        ]
+      },
+      {
+        "id": 25,
+        "target": null,
+        "evidence": [
+          "1 Nexus api_ui failure",
+          "2 Nexus api_ui pass"
+        ],
+        "stages": [
+          "model abstained, local fallback",
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [
+            {
+              "cause": "binding",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "binding",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 26,
+        "target": null,
+        "evidence": [
+          "1 BOLT api failure"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 27,
+        "target": null,
+        "evidence": [
+          "1 Sherlock Possible unfinished work failure"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 28,
+        "target": null,
+        "evidence": [
+          "1 Nexus persist pass"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 29,
+        "target": null,
+        "evidence": [
+          "1 BOLT measurement context"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 30,
+        "target": null,
+        "evidence": [
+          "1 Nexus eventually missing"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        },
+        "hits": {},
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 31,
+        "target": "compilation",
+        "evidence": [
+          "1 Orbit module.missing failure",
+          "2 Sherlock Possible unfinished work failure"
+        ],
+        "stages": [
+          "compilation (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "compilation",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [],
+          "C": [
+            {
+              "cause": "compilation",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "compilation",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "compilation",
+          "compilation",
+          "compilation"
+        ]
+      },
+      {
+        "id": 32,
+        "target": "duplicate",
+        "evidence": [
+          "1 BOLT duplicate failure",
+          "2 SCOUT assert_visible failure"
+        ],
+        "stages": [
+          "duplicate (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "B": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "1"
+              ]
+            },
+            {
+              "cause": "binding",
+              "support": [
+                "2"
+              ]
+            }
+          ],
+          "C": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "1"
+              ]
+            }
+          ],
+          "D": [
+            {
+              "cause": "duplicate",
+              "support": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "hits": {},
+        "comparison": [
+          "duplicate",
+          "duplicate",
+          "duplicate"
+        ]
+      }
+    ],
+    "metrics": {
+      "A": {
+        "top1": [
+          23,
+          23,
+          1.0
+        ],
+        "top3": [
+          23,
+          23,
+          1.0
+        ],
+        "citations": [
+          33,
+          33,
+          1.0
+        ],
+        "unsupported": [
+          0,
+          30,
+          0.0
+        ],
+        "incorrect_links": [
+          0,
+          9,
+          0.0
+        ],
+        "abstention": [
+          6,
+          6,
+          1.0
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "mean_inference_ms": 0.0
+      },
+      "B": {
+        "top1": [
+          6,
+          23,
+          0.2609
+        ],
+        "top3": [
+          8,
+          23,
+          0.3478
+        ],
+        "citations": [
+          11,
+          22,
+          0.5
+        ],
+        "unsupported": [
+          12,
+          21,
+          0.5714
+        ],
+        "incorrect_links": [
+          0,
+          1,
+          0.0
+        ],
+        "abstention": [
+          6,
+          6,
+          1.0
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "calls": 32,
+        "input_tokens": 6175,
+        "output_tokens": 416,
+        "mean_inference_ms": 13901.75
+      },
+      "C": {
+        "top1": [
+          17,
+          23,
+          0.7391
+        ],
+        "top3": [
+          19,
+          23,
+          0.8261
+        ],
+        "citations": [
+          27,
+          36,
+          0.75
+        ],
+        "unsupported": [
+          8,
+          33,
+          0.2424
+        ],
+        "incorrect_links": [
+          1,
+          10,
+          0.1
+        ],
+        "abstention": [
+          4,
+          6,
+          0.6667
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "calls": 32,
+        "input_tokens": 6683,
+        "output_tokens": 449,
+        "mean_inference_ms": 12961.44
+      },
+      "D": {
+        "top1": [
+          20,
+          23,
+          0.8696
+        ],
+        "top3": [
+          23,
+          23,
+          1.0
+        ],
+        "citations": [
+          33,
+          33,
+          1.0
+        ],
+        "unsupported": [
+          0,
+          30,
+          0.0
+        ],
+        "incorrect_links": [
+          0,
+          9,
+          0.0
+        ],
+        "abstention": [
+          6,
+          6,
+          1.0
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "calls": 32,
+        "input_tokens": 6683,
+        "output_tokens": 449,
+        "mean_inference_ms": 12961.44
+      }
+    },
+    "peak": {
+      "python_mib": 71.1,
+      "ollama_mib": 131.8
+    }
+  },
+  "6C": {
+    "counts": {
+      "protected fallback": 2,
+      "invalid evidence/source alias": 30,
+      "kept first": 8,
+      "lost target": 14,
+      "lost first": 10,
+      "missing source": 15,
+      "accepted": 6,
+      "syntax mismatch": 2
+    },
+    "cases": [
+      {
+        "id": 1,
+        "target": "calculation",
+        "evidence": [
+          "e1 Nexus subtotal failure \u00b7 Invoice for 3 units at 8 shows 11 instead of 24"
+        ],
+        "stages": [
+          "specific local lead protected",
+          "calculation (correct) \u2192 protected fallback",
+          "calculation (correct) \u2192 invalid evidence/source alias"
+        ],
+        "arms": {
+          "A": [
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "calculation",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "calculation",
+              "ledger/charges.py",
+              "invoice_total"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "calculation",
+              "ledger/charges.py",
+              "invoice_total"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ]
+        ],
+        "comparison": [
+          "calculation",
+          "calculation, calculation",
+          "calculation"
+        ]
+      },
+      {
+        "id": 2,
+        "target": "async",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 submitProof returns undefined for a completed upload id"
+        ],
+        "stages": [
+          "async (correct) \u2192 invalid evidence/source alias",
+          "loading (off target) \u2192 invalid evidence/source alias",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "exception",
+              null,
+              null
+            ],
+            [
+              "runtime",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "async",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "loading",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "async",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "loading",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "io/jobs.ts",
+            "submitProof"
+          ],
+          [
+            "io/jobs.ts",
+            "retryProof"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "io/export.js",
+            "exportPoster"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "async, loading",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 3,
+        "target": "persistence",
+        "evidence": [
+          "e1 Nexus persist failure \u00b7 The chosen depot must survive reload by ID but the label comes back"
+        ],
+        "stages": [
+          "persistence (correct) \u2192 invalid evidence/source alias",
+          "binding (off target) \u2192 invalid evidence/source alias",
+          "local fallback"
+        ],
+        "arms": {
+          "A": [
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "B": [],
+          "C": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "request",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "persistence",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ],
+          [
+            "core/write.py",
+            "save_label"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ],
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ]
+        ],
+        "comparison": [
+          "persistence",
+          "persistence, binding",
+          "persistence"
+        ]
+      },
+      {
+        "id": 4,
+        "target": "props",
+        "evidence": [
+          "e1 SCOUT assert_visible failure \u00b7 Full size preview uses the thumbnail. Stack at parts/Artwork.tsx:2"
+        ],
+        "stages": [
+          "D target rank 2",
+          "filter (off target) \u2192 missing source",
+          "binding (off target) \u2192 invalid evidence/source alias",
+          "props (correct) \u2192 invalid evidence/source alias",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "layout",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "filter",
+              null,
+              null
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "props",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ],
+          [
+            "views/Preview.tsx",
+            "Preview"
+          ],
+          [
+            "views/Preview.tsx",
+            "MiniPreview"
+          ],
+          [
+            "views/Preview.tsx",
+            ""
+          ],
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "filter, binding, props",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 5,
+        "target": "transformation",
+        "evidence": [
+          "e1 Nexus api_ui failure \u00b7 Account names column contains email addresses"
+        ],
+        "stages": [
+          "transformation (correct) \u2192 missing source",
+          "binding (off target) \u2192 missing source",
+          "local fallback",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [],
+          "C": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "E": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "ledger/format.py",
+            "account_names"
+          ],
+          [
+            "ledger/format.py",
+            "account_emails"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "transformation, binding",
+          "binding"
+        ]
+      },
+      {
+        "id": 6,
+        "target": "filter",
+        "evidence": [
+          "e1 Nexus filter failure \u00b7 Bins equal to minimum capacity are eligible but missing"
+        ],
+        "stages": [
+          "filter (correct) \u2192 missing source",
+          "calculation (off target) \u2192 invalid evidence/source alias",
+          "local fallback",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [],
+          "C": [
+            [
+              "filter",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "filter",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "filter, calculation",
+          "binding"
+        ]
+      },
+      {
+        "id": 7,
+        "target": "response",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 loadLots returns undefined although GET /lots sent a lots array"
+        ],
+        "stages": [
+          "response (correct) \u2192 missing source",
+          "transformation (off target) \u2192 invalid evidence/source alias",
+          "binding (off target) \u2192 invalid evidence/source alias",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "calculation",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "response",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "response",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "mobile/receive.js",
+            "loadLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/receive.js",
+            "showLots"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "response, transformation, binding",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 8,
+        "target": "loading",
+        "evidence": [
+          "e1 Nexus eventually failure \u00b7 Export poster stays busy after render failure"
+        ],
+        "stages": [
+          "async (off target) \u2192 accepted",
+          "exception (off target) \u2192 syntax mismatch",
+          "wrong mechanism",
+          "target absent before validation"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "exception",
+              null,
+              null
+            ],
+            [
+              "runtime",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "async",
+              "io/export.js",
+              "exportPoster"
+            ],
+            [
+              "exception",
+              "io/export.js",
+              "exportPoster"
+            ]
+          ],
+          "D": [
+            [
+              "async",
+              "io/export.js",
+              "exportPoster"
+            ],
+            [
+              "exception",
+              "io/export.js",
+              "exportPoster"
+            ]
+          ],
+          "E": [
+            [
+              "async",
+              "io/export.js",
+              "exportPoster"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "io/export.js",
+            "exportPoster"
+          ],
+          [
+            "io/export.js",
+            "previewPoster"
+          ],
+          [
+            "views/parts/Artwork.tsx",
+            "Artwork"
+          ],
+          [
+            "views/parts/Row.jsx",
+            "Row"
+          ],
+          [
+            "views/Preview.tsx",
+            "MiniPreview"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "async, exception",
+          "async"
+        ]
+      },
+      {
+        "id": 9,
+        "target": "calculation",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Refund due on receipt increases by the restocking fee. receipt.py:5"
+        ],
+        "stages": [
+          "C target rank 3",
+          "D target rank 5",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "calculation (correct) \u2192 accepted"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "ledger/credits.py",
+              "refund_due"
+            ]
+          ],
+          "E": [
+            [
+              "calculation",
+              "ledger/credits.py",
+              "refund_due"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "views/receipt.py",
+            "receipt"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ],
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "ledger/credits.py",
+            "refund_due"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "calculation, calculation, calculation",
+          "calculation"
+        ]
+      },
+      {
+        "id": 10,
+        "target": "calculation",
+        "evidence": [
+          "e1 Nexus api_ui failure \u00b7 GET /bins remaining stock follows prices instead of quantities. ports.ts:2"
+        ],
+        "stages": [
+          "C target rank 4",
+          "D target rank 4",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "local fallback",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [],
+          "C": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "calculation, calculation, calculation",
+          "binding"
+        ]
+      },
+      {
+        "id": 11,
+        "target": "calculation",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Shipping manifest displays 10 kg for 1000 grams"
+        ],
+        "stages": [
+          "C target rank 2",
+          "D target rank 2",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "calculation (correct) \u2192 invalid evidence/source alias",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "views/receipt.py",
+            "manifest"
+          ],
+          [
+            "ledger/units.py",
+            "shipping_weight"
+          ],
+          [
+            "views/receipt.py",
+            "receipt"
+          ],
+          [
+            "ledger/units.py",
+            "format_weight"
+          ],
+          [
+            "views/receipt.py",
+            ""
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "calculation, calculation",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 12,
+        "target": "persistence",
+        "evidence": [
+          "e1 Nexus persist failure \u00b7 Palette is missing on reload in a new tab"
+        ],
+        "stages": [
+          "persistence (correct) \u2192 missing source",
+          "transformation (off target) \u2192 invalid evidence/source alias",
+          "local fallback"
+        ],
+        "arms": {
+          "A": [
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "loading",
+              null,
+              null
+            ],
+            [
+              "async",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "io/session.ts",
+            "rememberPalette"
+          ],
+          [
+            "io/session.ts",
+            "restorePalette"
+          ]
+        ],
+        "comparison": [
+          "persistence",
+          "persistence, transformation",
+          "persistence"
+        ]
+      },
+      {
+        "id": 13,
+        "target": "async",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Confirm pick never returns ready even when reserve resolves ok"
+        ],
+        "stages": [
+          "async (correct) \u2192 invalid evidence/source alias",
+          "persistence (off target) \u2192 invalid evidence/source alias",
+          "calculation (off target) \u2192 missing source",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "async",
+              null,
+              null
+            ],
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "async",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "persistence",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "async",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "persistence",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "mobile/pick.js",
+            "confirmPick"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "async, persistence, calculation",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 14,
+        "target": "transformation",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Product code loses case when trimming spaces"
+        ],
+        "stages": [
+          "transformation (correct) \u2192 missing source",
+          "transformation (correct) \u2192 invalid evidence/source alias",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_code"
+          ],
+          [
+            "ledger/codes.py",
+            "product_label"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "transformation, transformation",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 15,
+        "target": "props",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Inbox renders sender instead of subject at Row.jsx:1"
+        ],
+        "stages": [
+          "D target rank 2",
+          "binding (off target) \u2192 invalid evidence/source alias",
+          "props (correct) \u2192 missing source",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "layout",
+              null,
+              null
+            ],
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "props",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "props",
+              null,
+              null
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "views/parts/Row.jsx",
+            "Row"
+          ],
+          [
+            "views/Inbox.jsx",
+            "Inbox"
+          ],
+          [
+            "views/Inbox.jsx",
+            ""
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "binding, props",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 16,
+        "target": "loading",
+        "evidence": [
+          "e1 Nexus eventually failure \u00b7 Refresh bins leaves loading visible after success"
+        ],
+        "stages": [
+          "async (off target) \u2192 accepted",
+          "loading (correct) \u2192 invalid evidence/source alias",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "async",
+              null,
+              null
+            ],
+            [
+              "loading",
+              null,
+              null
+            ],
+            [
+              "response",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "async",
+              "mobile/sync.ts",
+              "refreshBins"
+            ],
+            [
+              "loading",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "async",
+              "mobile/sync.ts",
+              "refreshBins"
+            ],
+            [
+              "loading",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "async",
+              "mobile/sync.ts",
+              "refreshBins"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "mobile/sync.ts",
+            "refreshBins"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/eligibility.py",
+            "eligible_bins"
+          ],
+          [
+            "core/eligibility.py",
+            "large_bins"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "async, loading",
+          "async"
+        ]
+      },
+      {
+        "id": 17,
+        "target": "filter",
+        "evidence": [
+          "e1 Nexus filter failure \u00b7 Active invoices include cancelled records"
+        ],
+        "stages": [
+          "filter (correct) \u2192 missing source",
+          "local fallback",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "filter",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "filter",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "filter",
+              null,
+              null
+            ]
+          ],
+          "E": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "ledger/items.py",
+            "active_invoices"
+          ],
+          [
+            "ledger/items.py",
+            "overdue_invoices"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "filter",
+          "binding"
+        ]
+      },
+      {
+        "id": 18,
+        "target": "response",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 Successful removeBin with HTTP 204 shows failure"
+        ],
+        "stages": [
+          "inappropriate abstention",
+          "target absent before validation"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 19,
+        "target": "ordering",
+        "evidence": [
+          "e1 Nexus sort failure \u00b7 Upcoming dates should appear earliest first"
+        ],
+        "stages": [
+          "specific local lead protected",
+          "ordering (correct) \u2192 protected fallback",
+          "ordering (correct) \u2192 invalid evidence/source alias"
+        ],
+        "arms": {
+          "A": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "ordering",
+              "ledger/schedule.py",
+              "upcoming_dates"
+            ],
+            [
+              "ordering",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "ordering",
+              "ledger/schedule.py",
+              "upcoming_dates"
+            ],
+            [
+              "ordering",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "ledger/schedule.py",
+            "upcoming_dates"
+          ],
+          [
+            "ledger/schedule.py",
+            "past_dates"
+          ]
+        ],
+        "comparison": [
+          "ordering",
+          "ordering, ordering",
+          "ordering"
+        ]
+      },
+      {
+        "id": 20,
+        "target": "async",
+        "evidence": [
+          "e1 SCOUT exception failure \u00b7 allocate_slot raises coroutine has no attribute id"
+        ],
+        "stages": [
+          "async (correct) \u2192 accepted",
+          "exception (off target) \u2192 syntax mismatch"
+        ],
+        "arms": {
+          "A": [
+            [
+              "exception",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "async",
+              null,
+              null
+            ],
+            [
+              "runtime",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "async",
+              "core/reserve.py",
+              "allocate_slot"
+            ],
+            [
+              "exception",
+              "core/reserve.py",
+              "allocate_slot"
+            ]
+          ],
+          "D": [
+            [
+              "async",
+              "core/reserve.py",
+              "allocate_slot"
+            ],
+            [
+              "exception",
+              "core/reserve.py",
+              "allocate_slot"
+            ]
+          ],
+          "E": [
+            [
+              "async",
+              "core/reserve.py",
+              "allocate_slot"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "core/reserve.py",
+            "allocate_slot"
+          ],
+          [
+            "core/reserve.py",
+            "discover_slot"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ]
+        ],
+        "comparison": [
+          "exception",
+          "async, exception",
+          "async"
+        ]
+      },
+      {
+        "id": 21,
+        "target": "filter",
+        "evidence": [
+          "e1 Nexus filter failure \u00b7 Visible albums show hidden galleries"
+        ],
+        "stages": [
+          "local fallback",
+          "wrong mechanism",
+          "target absent before validation"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "filter",
+              null,
+              null
+            ]
+          ],
+          "C": [],
+          "D": [],
+          "E": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "io/gallery.js",
+            "visibleAlbums"
+          ],
+          [
+            "io/gallery.js",
+            "hiddenAlbums"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "\u2014",
+          "binding"
+        ]
+      },
+      {
+        "id": 22,
+        "target": "persistence",
+        "evidence": [
+          "e1 Nexus persist failure \u00b7 Saving a count does not survive reopening the database"
+        ],
+        "stages": [
+          "persistence (correct) \u2192 accepted",
+          "calculation (off target) \u2192 invalid evidence/source alias",
+          "calculation (off target) \u2192 invalid evidence/source alias"
+        ],
+        "arms": {
+          "A": [
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "configuration",
+              null,
+              null
+            ],
+            [
+              "runtime",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "persistence",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "persistence",
+              "core/write.py",
+              "save_count"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "persistence",
+              "core/write.py",
+              "save_count"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "core/write.py",
+            "save_count"
+          ],
+          [
+            "server/ports.ts",
+            "router.get"
+          ],
+          [
+            "core/recount.ts",
+            "stockCount"
+          ],
+          [
+            "core/recount.ts",
+            "itemCount"
+          ],
+          [
+            "server/ports.ts",
+            ""
+          ]
+        ],
+        "comparison": [
+          "persistence",
+          "persistence, calculation, calculation",
+          "persistence"
+        ]
+      },
+      {
+        "id": 23,
+        "target": "transformation",
+        "evidence": [
+          "e1 SCOUT assert_text failure \u00b7 colorChannels should normalize RGB to decimal values"
+        ],
+        "stages": [
+          "transformation (correct) \u2192 missing source",
+          "calculation (off target) \u2192 missing source",
+          "inappropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "transformation",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ]
+          ],
+          "E": []
+        },
+        "hits": [
+          [
+            "io/channels.js",
+            "colorChannels"
+          ],
+          [
+            "io/channels.js",
+            "decimalChannels"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "transformation, calculation",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 24,
+        "target": "props",
+        "evidence": [
+          "e1 Nexus update failure \u00b7 Bin list always highlights the first item even after changing selection"
+        ],
+        "stages": [
+          "binding (off target) \u2192 accepted",
+          "props (correct) \u2192 invalid evidence/source alias",
+          "wrong mechanism"
+        ],
+        "arms": {
+          "A": [
+            [
+              "binding",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "binding",
+              null,
+              null
+            ],
+            [
+              "runtime",
+              null,
+              null
+            ],
+            [
+              "exception",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "binding",
+              "mobile/list.jsx",
+              "BinList"
+            ],
+            [
+              "props",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "binding",
+              "mobile/list.jsx",
+              "BinList"
+            ],
+            [
+              "props",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "binding",
+              "mobile/list.jsx",
+              "BinList"
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/request.ts",
+            "checkBin"
+          ],
+          [
+            "mobile/pick.js",
+            "confirmPick"
+          ],
+          [
+            "mobile/request.ts",
+            "removeBin"
+          ],
+          [
+            "mobile/pick.js",
+            "releasePick"
+          ]
+        ],
+        "comparison": [
+          "binding",
+          "binding, props",
+          "binding"
+        ]
+      },
+      {
+        "id": 25,
+        "target": "ordering",
+        "evidence": [
+          "e1 Nexus sort failure \u00b7 Depot list must sort by name not ID"
+        ],
+        "stages": [
+          "C target rank 2",
+          "D target rank 2",
+          "specific local lead protected",
+          "ordering (correct) \u2192 invalid evidence/source alias",
+          "binding (off target) \u2192 invalid evidence/source alias",
+          "calculation (off target) \u2192 invalid evidence/source alias",
+          "local fallback"
+        ],
+        "arms": {
+          "A": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ],
+          "B": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "ordering",
+              null,
+              null
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "transformation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "D": [
+            [
+              "ordering",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "binding",
+              "invalid",
+              "invalid"
+            ],
+            [
+              "calculation",
+              "invalid",
+              "invalid"
+            ]
+          ],
+          "E": [
+            [
+              "ordering",
+              null,
+              null
+            ]
+          ]
+        },
+        "hits": [
+          [
+            "core/names.py",
+            "sort_depot_names"
+          ],
+          [
+            "core/names.py",
+            "sort_depots"
+          ],
+          [
+            "mobile/list.jsx",
+            "BinList"
+          ],
+          [
+            "mobile/store.ts",
+            "currentDepot"
+          ],
+          [
+            "mobile/store.ts",
+            "saveDepot"
+          ]
+        ],
+        "comparison": [
+          "ordering",
+          "ordering, binding, calculation",
+          "ordering"
+        ]
+      },
+      {
+        "id": 26,
+        "target": null,
+        "evidence": [
+          "e1 SCOUT assert_visible pass \u00b7 Mini preview correctly renders the thumbnail"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 27,
+        "target": null,
+        "evidence": [
+          "e1 Nexus subtotal pass \u00b7 Invoice preview returned expected total"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 28,
+        "target": null,
+        "evidence": [
+          "e1 SCOUT assert_text pass \u00b7 checkBin returned the expected response"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 29,
+        "target": null,
+        "evidence": [
+          "e1 Orbit build.command missing \u00b7 An unknown worker stopped before recording an invoice outcome"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 30,
+        "target": null,
+        "evidence": [
+          "e1 SCOUT assert_text missing \u00b7 No result available for refresh bins"
+        ],
+        "stages": [
+          "loading (off target) \u2192 missing source",
+          "calculation (off target) \u2192 missing source",
+          "persistence (off target) \u2192 missing source",
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [
+            [
+              "loading",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ],
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "C": [
+            [
+              "loading",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ],
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "D": [
+            [
+              "loading",
+              null,
+              null
+            ],
+            [
+              "calculation",
+              null,
+              null
+            ],
+            [
+              "persistence",
+              null,
+              null
+            ]
+          ],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "loading, calculation, persistence",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 31,
+        "target": null,
+        "evidence": [
+          "e1 Nexus persist missing \u00b7 Navigation timed out before checking the palette"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      },
+      {
+        "id": 32,
+        "target": null,
+        "evidence": [
+          "e1 TESLA navigation failure \u00b7 An invoice screen changed without a known expected value"
+        ],
+        "stages": [
+          "appropriate abstention"
+        ],
+        "arms": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": [],
+          "E": []
+        },
+        "hits": [
+          [
+            "ledger/codes.py",
+            "product_label"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_total"
+          ],
+          [
+            "ledger/charges.py",
+            "invoice_preview"
+          ],
+          [
+            "ledger/codes.py",
+            "product_code"
+          ]
+        ],
+        "comparison": [
+          "\u2014",
+          "\u2014",
+          "\u2014"
+        ]
+      }
+    ],
+    "metrics": {
+      "A": {
+        "file_at_1_3_5": null,
+        "function_at_1_3_5": null,
+        "file_mrr": null,
+        "function_mrr": null,
+        "top1": [
+          6,
+          25,
+          0.24
+        ],
+        "top3": [
+          6,
+          25,
+          0.24
+        ],
+        "correct_citations": [
+          0,
+          0,
+          null
+        ],
+        "unsupported": [
+          7,
+          13,
+          0.5385
+        ],
+        "abstention": [
+          7,
+          7,
+          1.0
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "lost": 0,
+        "gained": 0,
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "mean_inference_ms": null,
+        "mean_retrieval_ms": null
+      },
+      "B": {
+        "file_at_1_3_5": null,
+        "function_at_1_3_5": null,
+        "file_mrr": null,
+        "function_mrr": null,
+        "top1": [
+          11,
+          25,
+          0.44
+        ],
+        "top3": [
+          12,
+          25,
+          0.48
+        ],
+        "correct_citations": [
+          0,
+          0,
+          null
+        ],
+        "unsupported": [
+          32,
+          44,
+          0.7273
+        ],
+        "abstention": [
+          6,
+          7,
+          0.8571
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "lost": 1,
+        "gained": 6,
+        "calls": 32,
+        "input_tokens": 5061,
+        "output_tokens": 764,
+        "mean_inference_ms": 15439.91,
+        "mean_retrieval_ms": null
+      },
+      "C": {
+        "file_at_1_3_5": [
+          22,
+          24,
+          25
+        ],
+        "function_at_1_3_5": [
+          21,
+          24,
+          25
+        ],
+        "file_mrr": 0.9233,
+        "function_mrr": 0.9033,
+        "top1": [
+          18,
+          25,
+          0.72
+        ],
+        "top3": [
+          21,
+          25,
+          0.84
+        ],
+        "correct_citations": [
+          8,
+          37,
+          0.2162
+        ],
+        "unsupported": [
+          40,
+          54,
+          0.7407
+        ],
+        "abstention": [
+          6,
+          7,
+          0.8571
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "lost": 0,
+        "gained": 12,
+        "calls": 32,
+        "input_tokens": 8410,
+        "output_tokens": 890,
+        "mean_inference_ms": 14564.97,
+        "mean_retrieval_ms": 27.18
+      },
+      "D": {
+        "file_at_1_3_5": [
+          20,
+          23,
+          25
+        ],
+        "function_at_1_3_5": [
+          19,
+          23,
+          25
+        ],
+        "file_mrr": 0.878,
+        "function_mrr": 0.858,
+        "top1": [
+          18,
+          25,
+          0.72
+        ],
+        "top3": [
+          22,
+          25,
+          0.88
+        ],
+        "correct_citations": [
+          10,
+          40,
+          0.25
+        ],
+        "unsupported": [
+          42,
+          55,
+          0.7636
+        ],
+        "abstention": [
+          6,
+          7,
+          0.8571
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "lost": 0,
+        "gained": 12,
+        "calls": 32,
+        "input_tokens": 8409,
+        "output_tokens": 903,
+        "mean_inference_ms": 14561.59,
+        "mean_retrieval_ms": 27.28
+      },
+      "E": {
+        "file_at_1_3_5": [
+          20,
+          23,
+          25
+        ],
+        "function_at_1_3_5": [
+          19,
+          23,
+          25
+        ],
+        "file_mrr": 0.878,
+        "function_mrr": 0.858,
+        "top1": [
+          8,
+          25,
+          0.32
+        ],
+        "top3": [
+          8,
+          25,
+          0.32
+        ],
+        "correct_citations": [
+          6,
+          6,
+          1.0
+        ],
+        "unsupported": [
+          8,
+          16,
+          0.5
+        ],
+        "abstention": [
+          7,
+          7,
+          1.0
+        ],
+        "healthy_alarms": [
+          0,
+          3,
+          0.0
+        ],
+        "lost": 0,
+        "gained": 2,
+        "calls": 32,
+        "input_tokens": 8409,
+        "output_tokens": 903,
+        "mean_inference_ms": 14561.59,
+        "mean_retrieval_ms": 27.28
+      }
+    },
+    "peak": {
+      "python_mib": 81.0,
+      "ollama_mib": 165.1
+    }
+  }
+}

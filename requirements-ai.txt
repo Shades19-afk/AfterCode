@@ -1,0 +1,2 @@
+# Optional asynchronous HTTP transport for ATLAS providers
+httpx==0.28.1

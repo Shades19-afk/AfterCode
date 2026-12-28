@@ -1,0 +1,9 @@
+{
+  "benchmarks/5d/apps.py": "f4ade6de4b82c4331bd96102b4f3180c3c67b32d2dc62bc3046149331c3b95f6",
+  "benchmarks/5d/contracts.py": "23f6c041342d5415b345f2eca0f500780b093101710d871bb5740b60de49fbe8",
+  "benchmarks/5d/lock.py": "1bb6d571cad7f0ff050a216d8b7bca549447c5d26d485d6e7c94a8bcc968e067",
+  "benchmarks/5d/oracle.py": "b823ef9239da45f9d640f3368517b13cf08c817ffd9c1672d7cb79c7ddb02e80",
+  "benchmarks/5d/protocol.md": "994941271ffb89c43d9ba56d22c6c8fafcbfddcb295496b0d7bb9f3f1d883f62",
+  "benchmarks/5d/run.py": "08ec49c5d0b41dcde3c5e2b03b518b5e3178045e8cb4db0966c2bb207a8bbffc",
+  "benchmarks/5d/score.py": "062e4d704b8b2d799f72c1ca74bff21f51c2061532b67e9988614b801a1786d3"
+}

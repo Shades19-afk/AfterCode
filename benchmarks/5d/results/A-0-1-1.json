@@ -1,0 +1,216 @@
+{
+ "app": "booking",
+ "side": 1,
+ "arm": "A",
+ "attempt": 1,
+ "jobs": {
+  "0": {
+   "status": "partial",
+   "ms": 19453,
+   "areas": [
+    {
+     "module": "Atlas",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 15,
+     "evidence": [
+      "Project discovery \u00b7 pass \u00b7 Node.js \u00b7 npm",
+      "Dependency lock \u00b7 pass \u00b7 Lock matches detected manager.",
+      "Build script \u00b7 pass \u00b7 Declared, execution not checked.",
+      "Test script \u00b7 pass \u00b7 Declared, execution not checked."
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    },
+    {
+     "module": "Sherlock",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 16,
+     "evidence": [
+      "Source inventory \u00b7 pass \u00b7 1 source files read. Marker check only."
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    },
+    {
+     "module": "Orbit",
+     "profile": "",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 16,
+     "evidence": [
+      "2 lines \u00b7 success"
+     ],
+     "drafts": 0,
+     "note": "Diagnosis from supplied log only",
+     "signals": []
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3203,
+     "evidence": [
+      "1 exception events",
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 436 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 failed \u00b7 0 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 passed \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "exceptions",
+       "level": "confirmed",
+       "detail": "1 detected",
+       "id": "b735e427c5e0228cd1bc0254d2a3f5c4c30c5991f2bdbd90fb15075d3802c783"
+      }
+     ]
+    },
+    {
+     "module": "TESLA",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3203,
+     "evidence": [
+      "5 controls \u00b7 9 generated drafts \u00b7 0 executed"
+     ],
+     "drafts": 9,
+     "note": "Read-only generation. Use Auto Test for workflow review.",
+     "signals": []
+    },
+    {
+     "module": "PIXEL",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3734,
+     "evidence": [
+      "1366x768 \u00b7 5 tab stops sampled \u00b7 1 manual checks"
+     ],
+     "drafts": 0,
+     "note": "Review PIXEL manual checks. Reference comparison unavailable",
+     "signals": [
+      {
+       "code": "shift",
+       "level": "warning",
+       "detail": "Interaction \u00b7 Medium \u00b7 Moderate confidence \u00b7 box ",
+       "id": "99904e0b633307633723fc9bf81d6b4f7828703e9e7c5b6f0ca58dea569463c5"
+      },
+      {
+       "code": "button-name",
+       "level": "confirmed",
+       "detail": "Accessibility \u00b7 High \u00b7 High confidence \u00b7 box ",
+       "id": "d3d0493020a94c455f388fb9cf83e5740118702c741e65602c04919756c1ae2f"
+      }
+     ]
+    },
+    {
+     "module": "BOLT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "inconclusive",
+     "ms": 2875,
+     "evidence": [],
+     "drafts": 0,
+     "note": "Missing sample or budget evidence",
+     "signals": []
+    },
+    {
+     "module": "SCOUT",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3047,
+     "evidence": [
+      "1 exception events",
+      "mobile-0 \u00b7 load \u00b7 passed \u00b7 467 ms",
+      "mobile-1 \u00b7 exceptions \u00b7 failed \u00b7 0 ms",
+      "mobile-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "mobile-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "mobile-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "mobile-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "mobile-6 \u00b7 labels \u00b7 passed \u00b7 0 ms",
+      "mobile-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "mobile-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "exceptions",
+       "level": "confirmed",
+       "detail": "1 detected",
+       "id": "39f01460c9720e004570837f60a46cebe9066f9fe744820db28d5bcb94cc0872"
+      }
+     ]
+    },
+    {
+     "module": "TESLA",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3047,
+     "evidence": [
+      "5 controls \u00b7 0 generated drafts \u00b7 0 executed"
+     ],
+     "drafts": 0,
+     "note": "Read-only generation. Use Auto Test for workflow review.",
+     "signals": []
+    },
+    {
+     "module": "PIXEL",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3641,
+     "evidence": [
+      "390x844 \u00b7 5 tab stops sampled \u00b7 1 manual checks"
+     ],
+     "drafts": 0,
+     "note": "Review PIXEL manual checks. Reference comparison unavailable",
+     "signals": [
+      {
+       "code": "shift",
+       "level": "warning",
+       "detail": "Interaction \u00b7 Medium \u00b7 Moderate confidence \u00b7 box ",
+       "id": "61d2c8ed45c1636d0c0c76c53147fa08b752297f63d1a8afff7f0267c60aff9f"
+      },
+      {
+       "code": "button-name",
+       "level": "confirmed",
+       "detail": "Accessibility \u00b7 High \u00b7 High confidence \u00b7 box ",
+       "id": "7f3d358e74a7c688d7ad87dd4ff88ab68ac81f372d51a1234624f265a2352059"
+      }
+     ]
+    },
+    {
+     "module": "BOLT",
+     "profile": "mobile",
+     "phase": "baseline",
+     "status": "inconclusive",
+     "ms": 2843,
+     "evidence": [],
+     "drafts": 0,
+     "note": "Missing sample or budget evidence",
+     "signals": []
+    }
+   ]
+  }
+ },
+ "peak_mib": 649.6,
+ "ms": 19547
+}

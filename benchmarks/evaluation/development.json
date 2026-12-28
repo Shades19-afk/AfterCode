@@ -1,0 +1,1840 @@
+{
+  "meta": {
+    "candidate": "7a714b4f51feeb0f022a75c7c902b231ab3448ebb6b0f5ccdd8e53905bf11427",
+    "inputs": "30b71e046a043379e41f06e9912192f28732f42802f6e2666e7c2d149f99646e",
+    "split": "development",
+    "settings": {
+      "kind": "ollama",
+      "external": false,
+      "model": "qwen3.5:4b",
+      "share": true,
+      "context": 4096,
+      "output": 512,
+      "timeout": 60,
+      "retries": 0,
+      "stream": true,
+      "cache": false,
+      "model_mib": 4096
+    },
+    "model": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama": "0.40.24"
+  },
+  "calls": {
+    "749d17e7458716ff29bc3eb89c50521750253a732e6da3ab352e4bdf011e0e90": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 159,
+        "output_tokens": 46,
+        "latency_ms": 19266,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 0
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "calculation",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "transformation",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "exception",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "0ef0cfd059f5fe7a0ff8ff1270559e5b5194cf931bacc7d981863d4fc6470878": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 186,
+        "output_tokens": 32,
+        "latency_ms": 11829,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 1
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "calculation",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "binding",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "371827e8b71467b0a789894c333b1bce8a8de8c880475b826c054f5b4a7b1d4e": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 155,
+        "output_tokens": 46,
+        "latency_ms": 12109,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 0
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "calculation",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "transformation",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "filter",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 204,
+        "output_tokens": 5,
+        "latency_ms": 11968,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 2
+      },
+      "response": {
+        "leads": []
+      }
+    },
+    "85c4f57c346003544fba864f1fb5527318f9843e1c86cbeb66d543a613b5e89c": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 153,
+        "output_tokens": 45,
+        "latency_ms": 11875,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 0
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "persistence",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "configuration",
+            "evidence": 1,
+            "source": 0
+          },
+          {
+            "cause": "runtime",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 174,
+        "output_tokens": 19,
+        "latency_ms": 11406,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 1
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "persistence",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "311ae381fc9bfa638944a860896093c94341a9fd036cd78059428244813b8f76": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 165,
+        "output_tokens": 5,
+        "latency_ms": 13844,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 0
+      },
+      "response": {
+        "leads": []
+      }
+    },
+    "dffbbee6c614df5c316d0fe1eb52f695c8e81b88b23072c300cbe3424a5dea87": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 189,
+        "output_tokens": 32,
+        "latency_ms": 14422,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 1
+      },
+      "response": {
+        "leads": [
+          {
+            "cause": "binding",
+            "evidence": 2,
+            "source": 0
+          },
+          {
+            "cause": "calculation",
+            "evidence": 1,
+            "source": 0
+          }
+        ]
+      }
+    },
+    "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787": {
+      "usage": {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "calls": 1,
+        "input_tokens": 153,
+        "output_tokens": 5,
+        "latency_ms": 7782,
+        "cached": false,
+        "fallback": "",
+        "rejected": 0,
+        "included": 0
+      },
+      "response": {
+        "leads": []
+      }
+    }
+  },
+  "rows": {
+    "1": {
+      "rankings": {
+        "lexical": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "hybrid": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "structural": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "exact": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "fusion": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol",
+              "reciprocal rank fusion"
+            ]
+          ]
+        ],
+        "functions": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "diverse": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "adaptive": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "original lexical": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original hybrid": [
+          [
+            "src/cart.ts",
+            "totalDue",
+            1,
+            1,
+            "5bd777b787b451c54188aa2597b07175ba2adef301be02fd0cac321f9c0d3b4d",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:01Z",
+          "clock": "observed",
+          "reference": "/event/1",
+          "module": "Nexus",
+          "code": "subtotal",
+          "reliability": "confirmed",
+          "condition": "totalDue for 5 at 3 shows -2",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "failure"
+        }
+      ],
+      "A": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": null,
+        "review_ms": 0.0403
+      },
+      "B": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "transformation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "exception",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "749d17e7458716ff29bc3eb89c50521750253a732e6da3ab352e4bdf011e0e90",
+        "review_ms": 0.0221
+      },
+      "C": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "binding",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "0ef0cfd059f5fe7a0ff8ff1270559e5b5194cf931bacc7d981863d4fc6470878",
+        "review_ms": 0.007
+      },
+      "D": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "binding",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "0ef0cfd059f5fe7a0ff8ff1270559e5b5194cf931bacc7d981863d4fc6470878",
+        "review_ms": 0.0071
+      },
+      "E": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [
+          "2 rejected by original alias, evidence and syntax checks",
+          "Specific lead protected"
+        ],
+        "review": [],
+        "key": "0ef0cfd059f5fe7a0ff8ff1270559e5b5194cf931bacc7d981863d4fc6470878",
+        "review_ms": 0.077
+      },
+      "F": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [
+          "Review original hybrid proposals individually"
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "calculation",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 subtotal \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this cause"
+            ],
+            "alternatives": [
+              "The rule may exclude an intended discount."
+            ],
+            "support": "Deterministically established",
+            "confidence": "Strongly supported diagnosis",
+            "reason": "Specific detector or cross-engine agreement establishes the condition only.",
+            "verify": "Calculate the same example independently and include fractional and zero values.",
+            "retained": true,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "calculation",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 subtotal \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this mechanism",
+              "A source range linked to this observation"
+            ],
+            "alternatives": [],
+            "support": "Unsupported",
+            "confidence": "Insufficient information",
+            "reason": "Missing or mismatched source alias.",
+            "verify": "Calculate an example independently and compare operands, units and rounding.",
+            "retained": false,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "binding",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 subtotal \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this mechanism",
+              "A source range linked to this observation"
+            ],
+            "alternatives": [
+              "calculation"
+            ],
+            "support": "Unsupported",
+            "confidence": "Insufficient information",
+            "reason": "Missing or mismatched source alias.",
+            "verify": "Compare the input field with the displayed value at the recorded step.",
+            "retained": false,
+            "source": null
+          }
+        ],
+        "key": "0ef0cfd059f5fe7a0ff8ff1270559e5b5194cf931bacc7d981863d4fc6470878",
+        "review_ms": 0.4228
+      },
+      "G": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [
+          "1 confirmed failure(s) without conflicts, 0 conflicting records, 0 missing.",
+          "1 specific local lead(s), 0 corroborated across engines.",
+          "1 matches. Direct source signal available.",
+          "Specific local evidence covers the failures. Preserve the local ranking."
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "calculation",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 subtotal \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this cause"
+            ],
+            "alternatives": [
+              "The rule may exclude an intended discount."
+            ],
+            "support": "Deterministically established",
+            "confidence": "Strongly supported diagnosis",
+            "reason": "Specific detector or cross-engine agreement establishes the condition only.",
+            "verify": "Calculate the same example independently and include fractional and zero values.",
+            "retained": true,
+            "source": null
+          }
+        ],
+        "key": null,
+        "review_ms": 0.3079
+      }
+    },
+    "2": {
+      "rankings": {
+        "lexical": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "hybrid": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "structural": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "exact": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "fusion": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol",
+              "reciprocal rank fusion"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "reciprocal rank fusion"
+            ]
+          ]
+        ],
+        "functions": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "diverse": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "adaptive": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original lexical": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original hybrid": [
+          [
+            "src/show.tsx",
+            "Receipt",
+            1,
+            1,
+            "47972308a984bad054bc23b5e0a6c32effdd16dc899d23d33ce943868e6638b1",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ],
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:01Z",
+          "clock": "observed",
+          "reference": "/event/1",
+          "module": "SCOUT",
+          "code": "assert_text",
+          "reliability": "confirmed",
+          "condition": "Receipt shows zero for every value",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "failure"
+        }
+      ],
+      "A": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": null,
+        "review_ms": 0.0029
+      },
+      "B": {
+        "claims": [
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "transformation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "filter",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "371827e8b71467b0a789894c333b1bce8a8de8c880475b826c054f5b4a7b1d4e",
+        "review_ms": 0.0112
+      },
+      "C": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4",
+        "review_ms": 0.005
+      },
+      "D": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4",
+        "review_ms": 0.0039
+      },
+      "E": {
+        "claims": [],
+        "stages": [
+          "0 rejected by original alias, evidence and syntax checks",
+          "Local fallback"
+        ],
+        "review": [],
+        "key": "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4",
+        "review_ms": 0.0143
+      },
+      "F": {
+        "claims": [],
+        "stages": [
+          "Review original hybrid proposals individually"
+        ],
+        "review": [],
+        "key": "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4",
+        "review_ms": 0.145
+      },
+      "G": {
+        "claims": [],
+        "stages": [
+          "1 confirmed failure(s) without conflicts, 0 conflicting records, 0 missing.",
+          "0 specific local lead(s), 0 corroborated across engines.",
+          "2 matches. Direct source signal available.",
+          "Review unresolved failures using scoped excerpts."
+        ],
+        "review": [],
+        "key": "5495475f629ac01174bfc9b8efcb52c654b98055456d6de11603b89a2443c6a4",
+        "review_ms": 0.1469
+      }
+    },
+    "3": {
+      "rankings": {
+        "lexical": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "hybrid": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "structural": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "exact": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "fusion": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol",
+              "reciprocal rank fusion"
+            ]
+          ]
+        ],
+        "functions": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "diverse": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "adaptive": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ],
+        "original lexical": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original hybrid": [
+          [
+            "src/cache.py",
+            "store",
+            1,
+            2,
+            "5a7501c4fa70fbec9ea753090ed916dfcef279ddf003dc32ab9baabd1b8cff9b",
+            "e1",
+            [
+              "lexical BM25",
+              "exact symbol"
+            ]
+          ]
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:01Z",
+          "clock": "observed",
+          "reference": "/event/1",
+          "module": "Nexus",
+          "code": "persist",
+          "reliability": "confirmed",
+          "condition": "Store returns empty after restart",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "failure"
+        }
+      ],
+      "A": {
+        "claims": [
+          [
+            "persistence",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": null,
+        "review_ms": 0.0077
+      },
+      "B": {
+        "claims": [
+          [
+            "persistence",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "configuration",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ],
+          [
+            "runtime",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "85c4f57c346003544fba864f1fb5527318f9843e1c86cbeb66d543a613b5e89c",
+        "review_ms": 0.0067
+      },
+      "C": {
+        "claims": [
+          [
+            "persistence",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000",
+        "review_ms": 0.0075
+      },
+      "D": {
+        "claims": [
+          [
+            "persistence",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000",
+        "review_ms": 0.0061
+      },
+      "E": {
+        "claims": [
+          [
+            "persistence",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [
+          "1 rejected by original alias, evidence and syntax checks",
+          "Local fallback"
+        ],
+        "review": [],
+        "key": "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000",
+        "review_ms": 0.0308
+      },
+      "F": {
+        "claims": [],
+        "stages": [
+          "Review original hybrid proposals individually"
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "persistence",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 persist \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this cause"
+            ],
+            "alternatives": [
+              "The view may read from a stale cache."
+            ],
+            "support": "Plausible hypothesis",
+            "confidence": "Investigative hypothesis",
+            "reason": "Generic rule mapping needs an independent discriminator.",
+            "verify": "With disposable data compare a direct read after commit with a fresh page load.",
+            "retained": false,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "persistence",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 persist \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this mechanism",
+              "A source range linked to this observation"
+            ],
+            "alternatives": [],
+            "support": "Unsupported",
+            "confidence": "Insufficient information",
+            "reason": "Missing or mismatched source alias.",
+            "verify": "Compare the write key and payload with a fresh read.",
+            "retained": false,
+            "source": null
+          }
+        ],
+        "key": "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000",
+        "review_ms": 0.4524
+      },
+      "G": {
+        "claims": [],
+        "stages": [
+          "1 confirmed failure(s) without conflicts, 0 conflicting records, 0 missing.",
+          "0 specific local lead(s), 0 corroborated across engines.",
+          "1 matches. Direct source signal available.",
+          "Review unresolved failures using scoped excerpts."
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "persistence",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 persist \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this cause"
+            ],
+            "alternatives": [
+              "The view may read from a stale cache."
+            ],
+            "support": "Plausible hypothesis",
+            "confidence": "Investigative hypothesis",
+            "reason": "Generic rule mapping needs an independent discriminator.",
+            "verify": "With disposable data compare a direct read after commit with a fresh page load.",
+            "retained": false,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "persistence",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 persist \u00b7 failure \u00b7 confirmed",
+            "contradictions": [],
+            "missing": [
+              "Independent reproduction isolating this mechanism",
+              "A source range linked to this observation"
+            ],
+            "alternatives": [],
+            "support": "Unsupported",
+            "confidence": "Insufficient information",
+            "reason": "Missing or mismatched source alias.",
+            "verify": "Compare the write key and payload with a fresh read.",
+            "retained": false,
+            "source": null
+          }
+        ],
+        "key": "21847b163c97216d6da786c20fa663a4cb1625d73c2205b4f25c5212e72e5000",
+        "review_ms": 0.1684
+      }
+    },
+    "4": {
+      "rankings": {
+        "lexical": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "hybrid": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "structural": [],
+        "exact": [],
+        "fusion": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25",
+              "reciprocal rank fusion"
+            ]
+          ]
+        ],
+        "functions": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "diverse": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "adaptive": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original lexical": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ],
+        "original hybrid": [
+          [
+            "src/status.js",
+            "begin",
+            1,
+            1,
+            "2a258bdb3d5128859e2e36d7b0217a0d61d590e58767c761a804c07afe485f17",
+            "e1",
+            [
+              "lexical BM25"
+            ]
+          ]
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:01Z",
+          "clock": "observed",
+          "reference": "/event/1",
+          "module": "Nexus",
+          "code": "update",
+          "reliability": "confirmed",
+          "condition": "Busy indicator remains visible",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "failure"
+        },
+        {
+          "id": "e2",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:02Z",
+          "clock": "observed",
+          "reference": "/event/2",
+          "module": "Nexus",
+          "code": "update",
+          "reliability": "observed",
+          "condition": "update",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "pass"
+        }
+      ],
+      "A": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": null,
+        "review_ms": 0.0521
+      },
+      "B": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "311ae381fc9bfa638944a860896093c94341a9fd036cd78059428244813b8f76",
+        "review_ms": 0.0057
+      },
+      "C": {
+        "claims": [
+          [
+            "binding",
+            [
+              "e2"
+            ],
+            null,
+            null
+          ],
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "dffbbee6c614df5c316d0fe1eb52f695c8e81b88b23072c300cbe3424a5dea87",
+        "review_ms": 0.0108
+      },
+      "D": {
+        "claims": [
+          [
+            "binding",
+            [
+              "e2"
+            ],
+            null,
+            null
+          ],
+          [
+            "calculation",
+            [
+              "e1"
+            ],
+            null,
+            null
+          ]
+        ],
+        "stages": [],
+        "review": [],
+        "key": "dffbbee6c614df5c316d0fe1eb52f695c8e81b88b23072c300cbe3424a5dea87",
+        "review_ms": 0.0105
+      },
+      "E": {
+        "claims": [],
+        "stages": [
+          "2 rejected by original alias, evidence and syntax checks",
+          "Local fallback"
+        ],
+        "review": [],
+        "key": "dffbbee6c614df5c316d0fe1eb52f695c8e81b88b23072c300cbe3424a5dea87",
+        "review_ms": 0.0341
+      },
+      "F": {
+        "claims": [],
+        "stages": [
+          "Review original hybrid proposals individually"
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "binding",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 update \u00b7 failure \u00b7 confirmed",
+            "contradictions": [
+              "e2"
+            ],
+            "missing": [
+              "Independent reproduction isolating this cause",
+              "Reconcile the conflicting outcomes"
+            ],
+            "alternatives": [
+              "The expectation may reference an obsolete field."
+            ],
+            "support": "Contradicted",
+            "confidence": "Insufficient information",
+            "reason": "Conflicting outcome.",
+            "verify": "Compare a known response with the rendered state after one update.",
+            "retained": false,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "binding",
+            "evidence": [
+              "e2"
+            ],
+            "observation": "Nexus \u00b7 update \u00b7 pass \u00b7 observed",
+            "contradictions": [
+              "e1"
+            ],
+            "missing": [
+              "Independent reproduction isolating this mechanism"
+            ],
+            "alternatives": [],
+            "support": "Contradicted",
+            "confidence": "Insufficient information",
+            "reason": "Matching pass and failure.",
+            "verify": "Reconcile conflicting runs under identical inputs.",
+            "retained": false,
+            "source": null
+          },
+          {
+            "category": "source",
+            "cause": "calculation",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 update \u00b7 failure \u00b7 confirmed",
+            "contradictions": [
+              "e2"
+            ],
+            "missing": [
+              "Independent reproduction isolating this mechanism"
+            ],
+            "alternatives": [],
+            "support": "Contradicted",
+            "confidence": "Insufficient information",
+            "reason": "Matching pass and failure.",
+            "verify": "Reconcile conflicting runs under identical inputs.",
+            "retained": false,
+            "source": null
+          }
+        ],
+        "key": "dffbbee6c614df5c316d0fe1eb52f695c8e81b88b23072c300cbe3424a5dea87",
+        "review_ms": 0.36
+      },
+      "G": {
+        "claims": [],
+        "stages": [
+          "0 confirmed failure(s) without conflicts, 2 conflicting records, 0 missing.",
+          "0 specific local lead(s), 0 corroborated across engines.",
+          "1 matches. No direct source signal.",
+          "No uncontradicted confirmed failure. Collect a controlled observation."
+        ],
+        "review": [
+          {
+            "category": "rule",
+            "cause": "binding",
+            "evidence": [
+              "e1"
+            ],
+            "observation": "Nexus \u00b7 update \u00b7 failure \u00b7 confirmed",
+            "contradictions": [
+              "e2"
+            ],
+            "missing": [
+              "Independent reproduction isolating this cause",
+              "Reconcile the conflicting outcomes"
+            ],
+            "alternatives": [
+              "The expectation may reference an obsolete field."
+            ],
+            "support": "Contradicted",
+            "confidence": "Insufficient information",
+            "reason": "Conflicting outcome.",
+            "verify": "Compare a known response with the rendered state after one update.",
+            "retained": false,
+            "source": null
+          }
+        ],
+        "key": null,
+        "review_ms": 0.2172
+      }
+    },
+    "5": {
+      "rankings": {
+        "lexical": [],
+        "hybrid": [],
+        "structural": [],
+        "exact": [],
+        "fusion": [],
+        "functions": [],
+        "diverse": [],
+        "adaptive": [],
+        "original lexical": [],
+        "original hybrid": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "run": "study",
+          "project": 1,
+          "at": "2026-12-28T00:00:01Z",
+          "clock": "observed",
+          "reference": "/event/1",
+          "module": "SCOUT",
+          "code": "assert_visible",
+          "reliability": "observed",
+          "condition": "Receipt looks correct",
+          "profile": "",
+          "phase": "",
+          "location": "",
+          "fingerprint": "",
+          "workflow": "sample",
+          "component": "",
+          "path": "",
+          "signature": "",
+          "stage": "",
+          "role": "",
+          "metric": "",
+          "value": null,
+          "occurrences": 1,
+          "artifacts": [],
+          "result": "pass"
+        }
+      ],
+      "A": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": null,
+        "review_ms": 0.0048
+      },
+      "B": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787",
+        "review_ms": 0.0058
+      },
+      "C": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787",
+        "review_ms": 0.0062
+      },
+      "D": {
+        "claims": [],
+        "stages": [],
+        "review": [],
+        "key": "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787",
+        "review_ms": 0.0066
+      },
+      "E": {
+        "claims": [],
+        "stages": [
+          "0 rejected by original alias, evidence and syntax checks",
+          "Local fallback"
+        ],
+        "review": [],
+        "key": "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787",
+        "review_ms": 0.0205
+      },
+      "F": {
+        "claims": [],
+        "stages": [
+          "Review original hybrid proposals individually"
+        ],
+        "review": [],
+        "key": "7f970cb82b2c24aa598a4bcf2d060c40ff8c4018288b83465e96f0058e8b0787",
+        "review_ms": 0.3338
+      },
+      "G": {
+        "claims": [],
+        "stages": [
+          "0 confirmed failure(s) without conflicts, 0 conflicting records, 0 missing.",
+          "0 specific local lead(s), 0 corroborated across engines.",
+          "0 matches. No direct source signal.",
+          "No uncontradicted confirmed failure. Collect a controlled observation."
+        ],
+        "review": [],
+        "key": null,
+        "review_ms": 0.1534
+      }
+    }
+  },
+  "peak": {
+    "python": 73.9,
+    "local_service": 1239.8
+  }
+}

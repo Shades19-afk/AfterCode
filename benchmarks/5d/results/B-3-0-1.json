@@ -1,0 +1,104 @@
+{
+ "app": "documents",
+ "side": 0,
+ "arm": "B",
+ "attempt": 1,
+ "jobs": {
+  "1": {
+   "status": "complete",
+   "ms": 3547,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3531,
+     "evidence": [
+      "Reviewed create \u00b7 fail \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "create",
+       "level": "confirmed",
+       "detail": "Observed outcome contradicted the approved rule",
+       "id": "9d94668493ea41bf2940cea37ccaab5367f101dc3ff1d91354746cca41385e18"
+      }
+     ]
+    }
+   ]
+  },
+  "2": {
+   "status": "complete",
+   "ms": 3531,
+   "areas": [
+    {
+     "module": "Nexus",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3531,
+     "evidence": [
+      "Reviewed eventually \u00b7 pass \u00b7 desktop-1"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    }
+   ]
+  },
+  "3": {
+   "status": "complete",
+   "ms": 7594,
+   "areas": [
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "baseline",
+     "status": "tested",
+     "ms": 3672,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 1016 ms",
+      "desktop-1 \u00b7 exceptions \u00b7 passed \u00b7 16 ms",
+      "desktop-2 \u00b7 requests \u00b7 passed \u00b7 0 ms",
+      "desktop-3 \u00b7 images \u00b7 passed \u00b7 0 ms",
+      "desktop-4 \u00b7 overflow \u00b7 passed \u00b7 0 ms",
+      "desktop-5 \u00b7 title \u00b7 passed \u00b7 0 ms",
+      "desktop-6 \u00b7 labels \u00b7 passed \u00b7 0 ms",
+      "desktop-7 \u00b7 names \u00b7 passed \u00b7 0 ms",
+      "desktop-8 \u00b7 error screen \u00b7 passed \u00b7 0 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": []
+    },
+    {
+     "module": "SCOUT",
+     "profile": "desktop",
+     "phase": "workflow",
+     "status": "tested",
+     "ms": 3922,
+     "evidence": [
+      "desktop-0 \u00b7 load \u00b7 passed \u00b7 781 ms",
+      "desktop-1 \u00b7 click \u00b7 passed \u00b7 63 ms",
+      "desktop-2 \u00b7 assert_text \u00b7 failed \u00b7 1015 ms"
+     ],
+     "drafts": 0,
+     "note": "",
+     "signals": [
+      {
+       "code": "assert_text",
+       "level": "confirmed",
+       "detail": "Reviewed condition was not observed",
+       "id": "4e323d281b97d28524f826918578413be4de56edb511666e7dd0e69132c2156a"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "peak_mib": 643.3,
+ "ms": 14906
+}

@@ -1,0 +1,571 @@
+{
+  "summary": {
+    "browser": "159.0.8154.113",
+    "pairs": 18,
+    "tp": 18,
+    "fp": 0,
+    "incomplete": 0,
+    "unsupported": 0,
+    "seconds": 176.02,
+    "peak_mib": 616.6,
+    "median_relative_load_mad_pct": 8.09,
+    "probe_overhead_ms": [
+      63.0,
+      14.0,
+      31.0,
+      -16.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "rows": [
+    {
+      "case": "api",
+      "variant": "bad",
+      "detected": {
+        "api": 3
+      },
+      "complete": true,
+      "load_ms": [
+        51.2,
+        25.9,
+        48.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5343
+    },
+    {
+      "case": "api",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        46.9,
+        25.0,
+        49.3
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4000
+    },
+    {
+      "case": "large",
+      "variant": "bad",
+      "detected": {
+        "large": 3
+      },
+      "complete": true,
+      "load_ms": [
+        120.4,
+        56.3,
+        89.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4062
+    },
+    {
+      "case": "large",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        84.0,
+        30.1,
+        60.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4047
+    },
+    {
+      "case": "scale",
+      "variant": "bad",
+      "detected": {
+        "scale": 3
+      },
+      "complete": true,
+      "load_ms": [
+        69.2,
+        76.6,
+        70.0
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4156
+    },
+    {
+      "case": "scale",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        56.2,
+        38.5,
+        43.2
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4109
+    },
+    {
+      "case": "eager",
+      "variant": "bad",
+      "detected": {
+        "eager": 3
+      },
+      "complete": true,
+      "load_ms": [
+        67.1,
+        65.1,
+        43.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4187
+    },
+    {
+      "case": "eager",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        45.1,
+        25.2,
+        25.6
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4047
+    },
+    {
+      "case": "bundle",
+      "variant": "bad",
+      "detected": {
+        "bundle": 3
+      },
+      "complete": true,
+      "load_ms": [
+        95.7,
+        48.2,
+        62.1
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4110
+    },
+    {
+      "case": "bundle",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        79.7,
+        73.8,
+        46.0
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4063
+    },
+    {
+      "case": "blocking",
+      "variant": "bad",
+      "detected": {
+        "blocking": 3
+      },
+      "complete": true,
+      "load_ms": [
+        385.2,
+        373.6,
+        365.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4906
+    },
+    {
+      "case": "blocking",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        83.5,
+        32.8,
+        55.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4000
+    },
+    {
+      "case": "duplicate",
+      "variant": "bad",
+      "detected": {
+        "duplicate": 3
+      },
+      "complete": true,
+      "load_ms": [
+        40.5,
+        22.6,
+        43.3
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 3953
+    },
+    {
+      "case": "duplicate",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        44.7,
+        24.9,
+        26.3
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 3969
+    },
+    {
+      "case": "dom",
+      "variant": "bad",
+      "detected": {
+        "dom": 3
+      },
+      "complete": true,
+      "load_ms": [
+        49.7,
+        52.7,
+        30.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4016
+    },
+    {
+      "case": "dom",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        38.9,
+        22.3,
+        27.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4032
+    },
+    {
+      "case": "shift",
+      "variant": "bad",
+      "detected": {
+        "shift": 3
+      },
+      "complete": true,
+      "load_ms": [
+        37.7,
+        22.9,
+        27.8
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4047
+    },
+    {
+      "case": "shift",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        62.8,
+        22.5,
+        51.3
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 3968
+    },
+    {
+      "case": "task",
+      "variant": "bad",
+      "detected": {
+        "task": 2
+      },
+      "complete": true,
+      "load_ms": [
+        358.2,
+        265.7,
+        264.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4859
+    },
+    {
+      "case": "task",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        62.4,
+        45.8,
+        25.5
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4000
+    },
+    {
+      "case": "script",
+      "variant": "bad",
+      "detected": {
+        "script": 3,
+        "task": 2
+      },
+      "complete": true,
+      "load_ms": [
+        641.7,
+        575.2,
+        573.0
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5562
+    },
+    {
+      "case": "script",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        65.3,
+        26.0,
+        25.3
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4110
+    },
+    {
+      "case": "motion",
+      "variant": "bad",
+      "detected": {
+        "script": 2,
+        "motion": 3
+      },
+      "complete": true,
+      "load_ms": [
+        56.7,
+        23.7,
+        26.6
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4266
+    },
+    {
+      "case": "motion",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        48.8,
+        26.9,
+        24.7
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 3953
+    },
+    {
+      "case": "server",
+      "variant": "bad",
+      "detected": {
+        "server": 3
+      },
+      "complete": true,
+      "load_ms": [
+        994.8,
+        976.7,
+        990.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 6844
+    },
+    {
+      "case": "server",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        59.8,
+        47.7,
+        25.5
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4000
+    },
+    {
+      "case": "navigation",
+      "variant": "bad",
+      "detected": {
+        "navigation": 3
+      },
+      "complete": true,
+      "load_ms": [
+        2757.7,
+        2737.8,
+        2759.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 12156
+    },
+    {
+      "case": "navigation",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        89.9,
+        31.7,
+        60.1
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4109
+    },
+    {
+      "case": "interaction",
+      "variant": "bad",
+      "detected": {
+        "script": 3,
+        "task": 3,
+        "interaction": 3
+      },
+      "complete": true,
+      "load_ms": [
+        68.1,
+        28.3,
+        24.8
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5844
+    },
+    {
+      "case": "interaction",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        68.7,
+        23.2,
+        26.5
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 4625
+    },
+    {
+      "case": "memory",
+      "variant": "bad",
+      "detected": {
+        "memory": 3
+      },
+      "complete": true,
+      "load_ms": [
+        41.2,
+        24.6,
+        29.2
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5500
+    },
+    {
+      "case": "memory",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        40.5,
+        25.8,
+        24.4
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5625
+    },
+    {
+      "case": "degradation",
+      "variant": "bad",
+      "detected": {
+        "script": 3,
+        "task": 3,
+        "interaction": 3,
+        "degradation": 3
+      },
+      "complete": true,
+      "load_ms": [
+        42.0,
+        29.5,
+        27.5
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 8657
+    },
+    {
+      "case": "degradation",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        44.5,
+        26.5,
+        26.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5531
+    },
+    {
+      "case": "scroll",
+      "variant": "bad",
+      "detected": {
+        "task": 3,
+        "scroll": 3
+      },
+      "complete": true,
+      "load_ms": [
+        69.3,
+        25.1,
+        28.9
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5609
+    },
+    {
+      "case": "scroll",
+      "variant": "good",
+      "detected": {},
+      "complete": true,
+      "load_ms": [
+        52.5,
+        93.3,
+        24.0
+      ],
+      "unsupported": [],
+      "notes": [],
+      "ms": 5266
+    }
+  ]
+}

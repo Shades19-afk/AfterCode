@@ -1,0 +1,14 @@
+{
+  "navigation_ms": 703,
+  "open_centre_ms": 79,
+  "submit_to_findings_ms": 1625,
+  "first_visit_to_findings_ms": 2500,
+  "server_start_to_findings_ms": 4593,
+  "peak_tree_mib": 1368.6,
+  "widths": [
+    320,
+    390,
+    820,
+    1366
+  ]
+}

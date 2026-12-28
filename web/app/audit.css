@@ -1,0 +1,195 @@
+.centre .px-card {
+  padding: clamp(14px, 2vw, 26px);
+}
+.centre h4 {
+  margin: 24px 0 10px;
+}
+.centre h2 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0;
+}
+.centre .px-head {
+  margin: 8px 0 16px;
+}
+.ac-modes,
+.ac-grid,
+.ac-columns {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ac-modes button,
+.ac-choice,
+.ac-stats button {
+  justify-content: flex-start;
+  text-align: left;
+  padding: 16px;
+  border-radius: 12px;
+}
+.ac-modes button svg {
+  flex-shrink: 0;
+  color: #c3b0ff;
+}
+.centre small {
+  display: block;
+  margin-top: 4px;
+  font: 12px system-ui;
+  letter-spacing: 0;
+}
+.ac-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.centre .ac-choice {
+  background: #101117;
+  border: 1px solid #2b2d38;
+  margin: 0;
+  padding: 12px;
+  cursor: pointer;
+}
+.centre .ac-choice:has(:checked) {
+  background: #1c1a28;
+  border-color: #49405d;
+  color: #efeaff;
+}
+.centre input[type="file"] {
+  height: 40px;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 8px;
+}
+.ac-submit {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #343443;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+.ac-submit progress {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  accent-color: #90e2cf;
+}
+.ac-stats button {
+  text-transform: capitalize;
+  color: #bfc1d3;
+}
+.ac-stats strong {
+  font-size: 25px;
+  font-weight: 500;
+  color: #f1f1fb;
+}
+.centre summary {
+  font-size: 13px;
+  cursor: pointer;
+  flex-wrap: wrap;
+  padding: 13px 0;
+}
+.centre summary small {
+  margin: 0 0 0 auto;
+}
+.centre summary:after {
+  content: "+";
+  font-size: 16px;
+  color: #bba4ff;
+}
+.centre details[open] > summary:after {
+  content: "−";
+}
+.centre details {
+  border-top: 1px solid #2c2d39;
+}
+.centre details[open] {
+  padding-bottom: 12px;
+}
+.centre :is(details button, details a) {
+  margin: 6px 0;
+  width: fit-content;
+  text-align: left;
+}
+.centre details ul {
+  padding-left: 18px;
+  color: #bfc1d3;
+  font: 12px/1.85 monospace;
+}
+.centre .ac-advice {
+  color: #bcf2df;
+}
+.centre [data-status] {
+  text-transform: capitalize;
+}
+.centre span[data-status] {
+  padding: 5px 9px;
+  border: 1px solid #383944;
+  background: #1b1c25;
+  border-radius: 7px;
+  min-width: 92px;
+  text-align: center;
+  font: 12px monospace;
+}
+.centre span:is([data-status="tested"], [data-status="running"]) {
+  background: #122921;
+  color: #83e8c9;
+  border-color: #295147;
+}
+.centre span:is([data-status="inconclusive"], [data-status="warning"]) {
+  color: #ffce8b;
+  background: #302518;
+}
+.centre span[data-status="confirmed"] {
+  color: #ffaba2;
+  background: #311e27;
+}
+.ac-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.centre .ac-columns .px-card {
+  margin: 0;
+}
+.centre input[type="search"] {
+  max-width: 230px;
+  margin: 0;
+}
+@media (max-width: 960px) {
+  .ac-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ac-columns {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .ac-modes {
+    grid-template-columns: 1fr;
+  }
+  .ac-modes button {
+    padding: 10px;
+  }
+  .ac-grid {
+    gap: 7px;
+  }
+  .ac-stats button {
+    padding: 9px;
+    flex-wrap: wrap;
+  }
+  .centre summary small {
+    margin-left: 0;
+  }
+  .centre .ac-choice {
+    padding: 8px;
+  }
+  .centre .ac-grid:not(.ac-stats):not(:has(.ac-choice)) {
+    grid-template-columns: 1fr;
+  }
+  .centre .ac-choice input[type="checkbox"] {
+    flex-shrink: 0;
+  }
+  .centre .ac-choice small {
+    font-size: 11px;
+  }
+}

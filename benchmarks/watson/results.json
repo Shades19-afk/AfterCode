@@ -1,0 +1,3268 @@
+{
+  "config": {
+    "ollama": "0.40.24",
+    "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "settings": {
+      "kind": "ollama",
+      "external": false,
+      "model": "qwen3.5:4b",
+      "share": true,
+      "context": 4096,
+      "output": 512,
+      "timeout": 45,
+      "retries": 0,
+      "stream": true,
+      "cache": false,
+      "model_mib": 4096
+    },
+    "cases": "eb266115c091b5fd4ef68e34292112309235c8d1b3173c1d86f404adf251c531",
+    "engine": "b2da90d43ababc8d7477e1b667ac2196337bc4bf2113a946dc9ceaa4d19785f7"
+  },
+  "rows": {
+    "1": {
+      "A": {
+        "claims": [
+          {
+            "cause": "request",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "binding",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "request",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "dependencies",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 24,
+          "latency_ms": 19406,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 19406.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "binding",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 230,
+          "output_tokens": 24,
+          "latency_ms": 11906,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11906.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "2"
+            ]
+          },
+          {
+            "cause": "request",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 230,
+          "output_tokens": 24,
+          "latency_ms": 11906,
+          "cached": false,
+          "fallback": "",
+          "rejected": 1,
+          "included": 2
+        },
+        "elapsed_ms": 11906.0
+      }
+    },
+    "2": {
+      "A": {
+        "claims": [
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "1",
+              "2"
+            ]
+          },
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 200,
+          "output_tokens": 27,
+          "latency_ms": 14062,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14062.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 232,
+          "output_tokens": 29,
+          "latency_ms": 12641,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12641.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 232,
+          "output_tokens": 29,
+          "latency_ms": 12641,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12641.0
+      }
+    },
+    "3": {
+      "A": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 25,
+          "latency_ms": 14093,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14093.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 7,
+          "latency_ms": 11813,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11813.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 7,
+          "latency_ms": 11813,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11813.0
+      }
+    },
+    "4": {
+      "A": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 202,
+          "output_tokens": 15,
+          "latency_ms": 12969,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12969.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 222,
+          "output_tokens": 15,
+          "latency_ms": 11640,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11640.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 222,
+          "output_tokens": 15,
+          "latency_ms": 11640,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11640.0
+      }
+    },
+    "5": {
+      "A": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 16.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 12375,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12375.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 189,
+          "output_tokens": 16,
+          "latency_ms": 11859,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11859.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 189,
+          "output_tokens": 16,
+          "latency_ms": 11859,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11859.0
+      }
+    },
+    "6": {
+      "A": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 17,
+          "latency_ms": 13188,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 13188.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 189,
+          "output_tokens": 16,
+          "latency_ms": 12156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12156.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 189,
+          "output_tokens": 16,
+          "latency_ms": 12156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12156.0
+      }
+    },
+    "7": {
+      "A": {
+        "claims": [
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 205,
+          "output_tokens": 26,
+          "latency_ms": 15422,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 15422.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "acknowledgement",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 219,
+          "output_tokens": 27,
+          "latency_ms": 14031,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14047.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 219,
+          "output_tokens": 27,
+          "latency_ms": 14031,
+          "cached": false,
+          "fallback": "",
+          "rejected": 1,
+          "included": 2
+        },
+        "elapsed_ms": 14047.0
+      }
+    },
+    "8": {
+      "A": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 200,
+          "output_tokens": 7,
+          "latency_ms": 14187,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14187.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 17,
+          "latency_ms": 12110,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12110.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 17,
+          "latency_ms": 12110,
+          "cached": false,
+          "fallback": "No supported model claims",
+          "rejected": 1,
+          "included": 2
+        },
+        "elapsed_ms": 12110.0
+      }
+    },
+    "9": {
+      "A": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "layout",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 201,
+          "output_tokens": 7,
+          "latency_ms": 12641,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12641.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "layout",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 221,
+          "output_tokens": 7,
+          "latency_ms": 11875,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11875.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "runtime",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "layout",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 221,
+          "output_tokens": 7,
+          "latency_ms": 11875,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11875.0
+      }
+    },
+    "10": {
+      "A": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 19,
+          "latency_ms": 12719,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12719.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 225,
+          "output_tokens": 7,
+          "latency_ms": 13500,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13500.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 225,
+          "output_tokens": 7,
+          "latency_ms": 13500,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13500.0
+      }
+    },
+    "11": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 199,
+          "output_tokens": 7,
+          "latency_ms": 13328,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13328.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "persistence",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 222,
+          "output_tokens": 7,
+          "latency_ms": 14484,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14484.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 222,
+          "output_tokens": 7,
+          "latency_ms": 14484,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14484.0
+      }
+    },
+    "12": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 177,
+          "output_tokens": 7,
+          "latency_ms": 16093,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 16093.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 19594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 19594.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 19594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 19594.0
+      }
+    },
+    "13": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 17687,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 17687.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 20657,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 20657.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 20657,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 20657.0
+      }
+    },
+    "14": {
+      "A": {
+        "claims": [
+          {
+            "cause": "request",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "dependencies",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 24,
+          "latency_ms": 21953,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 21953.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "dependencies",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 216,
+          "output_tokens": 24,
+          "latency_ms": 16047,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 16047.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "request",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 216,
+          "output_tokens": 24,
+          "latency_ms": 16047,
+          "cached": false,
+          "fallback": "No supported model claims",
+          "rejected": 2,
+          "included": 2
+        },
+        "elapsed_ms": 16047.0
+      }
+    },
+    "15": {
+      "A": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "request",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 7,
+          "latency_ms": 17563,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 17563.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "request",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 223,
+          "output_tokens": 24,
+          "latency_ms": 12140,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12140.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "request",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 223,
+          "output_tokens": 24,
+          "latency_ms": 12140,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12140.0
+      }
+    },
+    "16": {
+      "A": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 204,
+          "output_tokens": 24,
+          "latency_ms": 12391,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12391.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 24,
+          "latency_ms": 15016,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 15016.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "dependencies",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "runtime",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 24,
+          "latency_ms": 15016,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 15016.0
+      }
+    },
+    "17": {
+      "A": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "ordering",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 199,
+          "output_tokens": 7,
+          "latency_ms": 14781,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 14781.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "ordering",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 25,
+          "latency_ms": 13250,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13250.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "ordering",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 25,
+          "latency_ms": 13250,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13250.0
+      }
+    },
+    "18": {
+      "A": {
+        "claims": [
+          {
+            "cause": "ordering",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 13891,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 13891.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "ordering",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 188,
+          "output_tokens": 15,
+          "latency_ms": 12515,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12515.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "ordering",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 188,
+          "output_tokens": 15,
+          "latency_ms": 12515,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12515.0
+      }
+    },
+    "19": {
+      "A": {
+        "claims": [
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "binding",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 204,
+          "output_tokens": 24,
+          "latency_ms": 12984,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12984.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 218,
+          "output_tokens": 18,
+          "latency_ms": 12547,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12547.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 218,
+          "output_tokens": 18,
+          "latency_ms": 12547,
+          "cached": false,
+          "fallback": "No supported model claims",
+          "rejected": 1,
+          "included": 2
+        },
+        "elapsed_ms": 12547.0
+      }
+    },
+    "20": {
+      "A": {
+        "claims": [
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "duplicate",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "2"
+            ]
+          },
+          {
+            "cause": "calculation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 205,
+          "output_tokens": 27,
+          "latency_ms": 13250,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13250.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 226,
+          "output_tokens": 16,
+          "latency_ms": 12265,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12265.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "2"
+            ]
+          },
+          {
+            "cause": "latency",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 226,
+          "output_tokens": 16,
+          "latency_ms": 12265,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12265.0
+      }
+    },
+    "21": {
+      "A": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 199,
+          "output_tokens": 7,
+          "latency_ms": 12828,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12828.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 7,
+          "latency_ms": 11860,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11860.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "layout",
+            "support": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 220,
+          "output_tokens": 7,
+          "latency_ms": 11860,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11860.0
+      }
+    },
+    "22": {
+      "A": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 12656,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12656.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 188,
+          "output_tokens": 15,
+          "latency_ms": 12422,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12422.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "exception",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 188,
+          "output_tokens": 15,
+          "latency_ms": 12422,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12422.0
+      }
+    },
+    "23": {
+      "A": {
+        "claims": [
+          {
+            "cause": "configuration",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 203,
+          "output_tokens": 7,
+          "latency_ms": 13032,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 13032.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "configuration",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 7,
+          "latency_ms": 12062,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12062.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "configuration",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [
+          "12"
+        ],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 224,
+          "output_tokens": 7,
+          "latency_ms": 12062,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12062.0
+      }
+    },
+    "24": {
+      "A": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 200,
+          "output_tokens": 7,
+          "latency_ms": 12468,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12468.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 213,
+          "output_tokens": 15,
+          "latency_ms": 12125,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12125.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 213,
+          "output_tokens": 15,
+          "latency_ms": 12125,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12125.0
+      }
+    },
+    "25": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 16.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 201,
+          "output_tokens": 7,
+          "latency_ms": 12531,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12531.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "binding",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 223,
+          "output_tokens": 7,
+          "latency_ms": 11703,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11703.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 223,
+          "output_tokens": 7,
+          "latency_ms": 11703,
+          "cached": false,
+          "fallback": "Model abstained",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11703.0
+      }
+    },
+    "26": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 12406,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12406.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 11907,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11907.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 11907,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11907.0
+      }
+    },
+    "27": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 177,
+          "output_tokens": 7,
+          "latency_ms": 12594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12594.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 11984,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11984.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 11984,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11984.0
+      }
+    },
+    "28": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 175,
+          "output_tokens": 7,
+          "latency_ms": 12422,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12422.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 11594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11594.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 181,
+          "output_tokens": 7,
+          "latency_ms": 11594,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11594.0
+      }
+    },
+    "29": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 178,
+          "output_tokens": 7,
+          "latency_ms": 12171,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12171.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 184,
+          "output_tokens": 7,
+          "latency_ms": 11688,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11688.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 184,
+          "output_tokens": 7,
+          "latency_ms": 11688,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 11688.0
+      }
+    },
+    "30": {
+      "A": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 177,
+          "output_tokens": 7,
+          "latency_ms": 12359,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12359.0
+      },
+      "C": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 12203,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12203.0
+      },
+      "D": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 183,
+          "output_tokens": 7,
+          "latency_ms": 12203,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 1
+        },
+        "elapsed_ms": 12203.0
+      }
+    },
+    "31": {
+      "A": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 204,
+          "output_tokens": 7,
+          "latency_ms": 12250,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12250.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 218,
+          "output_tokens": 16,
+          "latency_ms": 11531,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11531.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "compilation",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 218,
+          "output_tokens": 16,
+          "latency_ms": 11531,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11531.0
+      }
+    },
+    "32": {
+      "A": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "disabled",
+          "model": "",
+          "calls": 0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "latency_ms": 0,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 0
+        },
+        "elapsed_ms": 0.0
+      },
+      "B": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "1"
+            ]
+          },
+          {
+            "cause": "binding",
+            "support": [
+              "2"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 200,
+          "output_tokens": 24,
+          "latency_ms": 12156,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 12156.0
+      },
+      "C": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 213,
+          "output_tokens": 15,
+          "latency_ms": 11641,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11641.0
+      },
+      "D": {
+        "claims": [
+          {
+            "cause": "duplicate",
+            "support": [
+              "1"
+            ]
+          }
+        ],
+        "pairs": [],
+        "usage": {
+          "provider": "ollama",
+          "model": "qwen3.5:4b",
+          "calls": 1,
+          "input_tokens": 213,
+          "output_tokens": 15,
+          "latency_ms": 11641,
+          "cached": false,
+          "fallback": "",
+          "rejected": 0,
+          "included": 2
+        },
+        "elapsed_ms": 11641.0
+      }
+    }
+  },
+  "peak": {
+    "python_mib": 71.1,
+    "ollama_mib": 131.8
+  },
+  "metrics": {
+    "A": {
+      "top1": [
+        23,
+        23,
+        1.0
+      ],
+      "top3": [
+        23,
+        23,
+        1.0
+      ],
+      "citations": [
+        33,
+        33,
+        1.0
+      ],
+      "unsupported": [
+        0,
+        30,
+        0.0
+      ],
+      "incorrect_links": [
+        0,
+        9,
+        0.0
+      ],
+      "abstention": [
+        6,
+        6,
+        1.0
+      ],
+      "healthy_alarms": [
+        0,
+        3,
+        0.0
+      ],
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_inference_ms": 0.0
+    },
+    "B": {
+      "top1": [
+        6,
+        23,
+        0.2609
+      ],
+      "top3": [
+        8,
+        23,
+        0.3478
+      ],
+      "citations": [
+        11,
+        22,
+        0.5
+      ],
+      "unsupported": [
+        12,
+        21,
+        0.5714
+      ],
+      "incorrect_links": [
+        0,
+        1,
+        0.0
+      ],
+      "abstention": [
+        6,
+        6,
+        1.0
+      ],
+      "healthy_alarms": [
+        0,
+        3,
+        0.0
+      ],
+      "calls": 32,
+      "input_tokens": 6175,
+      "output_tokens": 416,
+      "mean_inference_ms": 13901.75
+    },
+    "C": {
+      "top1": [
+        17,
+        23,
+        0.7391
+      ],
+      "top3": [
+        19,
+        23,
+        0.8261
+      ],
+      "citations": [
+        27,
+        36,
+        0.75
+      ],
+      "unsupported": [
+        8,
+        33,
+        0.2424
+      ],
+      "incorrect_links": [
+        1,
+        10,
+        0.1
+      ],
+      "abstention": [
+        4,
+        6,
+        0.6667
+      ],
+      "healthy_alarms": [
+        0,
+        3,
+        0.0
+      ],
+      "calls": 32,
+      "input_tokens": 6683,
+      "output_tokens": 449,
+      "mean_inference_ms": 12961.44
+    },
+    "D": {
+      "top1": [
+        20,
+        23,
+        0.8696
+      ],
+      "top3": [
+        23,
+        23,
+        1.0
+      ],
+      "citations": [
+        33,
+        33,
+        1.0
+      ],
+      "unsupported": [
+        0,
+        30,
+        0.0
+      ],
+      "incorrect_links": [
+        0,
+        9,
+        0.0
+      ],
+      "abstention": [
+        6,
+        6,
+        1.0
+      ],
+      "healthy_alarms": [
+        0,
+        3,
+        0.0
+      ],
+      "calls": 32,
+      "input_tokens": 6683,
+      "output_tokens": 449,
+      "mean_inference_ms": 12961.44
+    }
+  }
+}

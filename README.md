@@ -1,5 +1,22 @@
 # AfterCode
+
+Open **Repair Proposals** to review a single application defect with [FORGE](FORGE.md). Select a registered project and a developer objective or supported WATSON citation. Review the plan and explicitly approve local Qwen sharing and isolated preparation. Inspect the diff, compare alternatives, export, reject or delete the copy. Original files stay untouched. [Generation measurements](REPAIR_GENERATION_EVALUATION.md) cover structural acceptance only.
+
+Open **Audit Centre → Mission Control → AI Evaluation** to compare recorded methods and inspect validation decisions without calling a provider. WATSON also offers opt-in local investigation strategies with individual claim review. See [6D evaluation](AI_EVALUATION.md), [validation analysis](VALIDATION_ANALYSIS.md) and [repair readiness](REPAIR_READINESS.md).
+
+[Code Intelligence](CODE_INTELLIGENCE.md) adds opt-in local indexing, syntax-aware search, a dependency graph, Git activity and source-linked WATSON investigations. Install `requirements-code.txt`, register a project, then choose **Code Intelligence → Index project**. Source sharing needs its own approval. See [retrieval evaluation](RETRIEVAL_EVALUATION.md) for the measured results.
+
+[WATSON](WATSON.md) turns saved Audit Centre findings into ranked hypotheses with supporting evidence, alternative explanations and verification steps. Open a finished audit and choose **Investigate**, or enable **WATSON after audit** in Mission Control. Quick mode is local. Standard and Deep can use an explicitly approved model. Read the [32-case evaluation](INVESTIGATION_EVALUATION.md) before interpreting confidence.
+
 Inspect project setup and source markers, investigate exported pipeline logs and verify browser workflows against authorized running apps. AfterCode runs locally without an AI key.
+
+[ATLAS Mission Control](ATLAS.md) adds live task dependencies, custom workflows, approval queues, local evidence preparation and recorded replay to **Audit Centre**. Deterministic mode is the default. For optional planning, install `requirements-ai.txt`, check an existing Ollama installation or explicitly approve a configured compatible endpoint, then review the proposed schedule. See [AI architecture](AI_ARCHITECTURE.md) for the metadata boundary and extension contracts.
+
+[Audit Centre](INTEGRATED_EVALUATION.md) coordinates all eight local modules. Open **Audit Centre → Use built-in sample → Start audit** for a read-only first result. To inspect your own setup, select a registered project or enter its local directory. Supply a loopback app URL and optional UTF-8 CI log. Quick, Standard and Comprehensive are editable. Missing inputs are skipped. Approve multiple loads separately. For business checks, save a scenario in Test Library and a matching expectation in Nexus, then review both in the centre.
+
+Use the coverage rows to distinguish tested, skipped, unsupported and inconclusive areas. Open native evidence before acting on correlations. Compare matching audit scopes and export JSON or Markdown. See [product limits](PRODUCT_LIMITATIONS.md), [AFTERFRAME scope](REAL_WORLD_VALIDATION.md) and the [reproducible research baseline](AI_BASELINE.md).
+
+[Use BOLT Performance](BOLT.md) for loopback browser measurements, project budgets, reviewed interaction diagnostics and historical comparisons. Open **Performance** in the local dashboard with Chrome or Playwright Chromium installed.
 
 [Use PIXEL Visual Testing](PIXEL.md) to compare approved screenshots and inspect responsive, interaction and accessibility findings on authorised disposable pages.
 
@@ -106,6 +123,6 @@ From an activated Python environment, run any of the following commands.
 The last example uses PowerShell. CLI diagnosis does not save history. A zero CLI exit code means analysis completed. Read the report status for the pipeline outcome. A line reference such as 2 · L18 means line 18 in the second log inside an archive.
 
 ## Interpretation and privacy
-Pass means the named static check completed. A script declaration says nothing about runtime success. Warnings need human review. A skip can indicate incomplete coverage. No model or API key is used. Use trusted local folders only. Keep this single-user service on loopback. Project paths, scan history and imported investigation reports including redacted log lines remain in ~/.aftercode/projects.db. Stop the server and remove that file to clear all saved data. Automatic redaction can miss custom secrets. Review logs before import and reports before sharing.
+Pass means the named static check completed. A script declaration says nothing about runtime success. Warnings need human review. A skip can indicate incomplete coverage. Static scans need no model or API key. Use trusted local folders only. Keep this single-user service on loopback. Project paths, scan history, proposal metadata and imported investigation reports including redacted log lines remain in ~/.aftercode/projects.db by default. Delete retained [FORGE workspaces](FORGE.md) before clearing the database. Copies, exported patches and browser artifacts have separate lifetimes. Automatic redaction can miss custom secrets. Review logs before import and reports before sharing.
 
 See PROGRESS.md for the next task and CONTRIBUTING.md for tests.
