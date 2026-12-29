@@ -6,6 +6,8 @@ from time import monotonic, process_time
 from typing import TYPE_CHECKING, Any
 
 from ..audit.evidence import finish
+from ..models.operations import attribute
+from ..models.provider import Adapter
 from ..scout.models import now
 from ..watson.engine import investigate
 from .contracts import (
@@ -80,6 +82,8 @@ class Mission:
         self.count = 0
         self.cpu = process_time()
         self.brief: list[str] = []
+        self.planning_provider: Adapter | None = None
+        self.watson_provider: Adapter | None = None
         self.progress: dict[str, Any] = {"status": "disabled"}
         self.plan: Proposal | None = None
         self.planner: Assignment | None = None
@@ -310,6 +314,7 @@ class Mission:
                 [self.index.records[i] for i in data.evidence],
                 int(deadline - monotonic()),
                 self.progress,
+                self.planning_provider,
             )
         if t is self.watson:
             assert self.settings.watson
@@ -320,9 +325,13 @@ class Mission:
                 options.inference.timeout = min(
                     options.inference.timeout, max(0, int(available))
                 )
-            return await investigate(
-                {**self.run.report, "mission": self.snapshot()}, options
+            result = await investigate(
+                {**self.run.report, "mission": self.snapshot()},
+                options,
+                self.watson_provider,
             )
+            attribute(result, self.watson_provider)
+            return result
         data_in = ToolInput(
             audit_id=self.run.report["id"],
             profile=t.profile,

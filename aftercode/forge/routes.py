@@ -6,6 +6,8 @@ import json
 from fastapi import APIRouter, HTTPException, Request, Response
 
 from ..audit import store
+from ..models.config import Profile, handle, load
+from ..models.provider import Adapter
 from ..scout.routes import body
 from . import library
 from .context import RISKS, Gate, investigation, preview
@@ -88,10 +90,32 @@ async def review(request: Request):
     return await asyncio.to_thread(preview, q)
 
 
+class RoutedGenerate(Generate):
+    selection: str = ""
+
+
 @router.post("/generate")
 async def propose(request: Request):
     try:
-        job = Generate.model_validate_json(await body(request))
+        job = RoutedGenerate.model_validate_json(await body(request))
+        q = job.objective
+        if job.selection:
+            profile = load().choose("forge")
+            if (
+                not profile
+                or job.selection != handle(profile, "forge")
+                or q.window > profile.context
+                or q.output > profile.output
+            ):
+                raise ValueError
+        else:
+            profile = Profile(provider="ollama", model="qwen3.5:4b")
+        adapter = Adapter(
+            profile.model_copy(
+                update={"context": q.window, "output": q.output, "retries": 0}
+            ),
+            "forge",
+        )
     except ValueError as exc:
         raise HTTPException(
             422, "Review the plan and approve both sharing and isolated preparation."
@@ -101,7 +125,7 @@ async def propose(request: Request):
         raise HTTPException(409, "Generation already active or queue full.")
     running[key] = {}
     try:
-        return await generate(job, status=running[key])
+        return await generate(job, provider=adapter, status=running[key])
     except Refusal as exc:
         raise HTTPException(409, str(exc)) from exc
     except (ImportError, ValueError, OSError, LookupError) as exc:

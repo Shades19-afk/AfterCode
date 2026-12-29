@@ -10,6 +10,8 @@ import Bolt from "./bolt";
 import AuditCentre from "./audit";
 import Intelligence from "./intelligence";
 import Forge from "./forge";
+import ModelSettings from "./model-settings";
+import { Settings2 } from "lucide-react";
 import { ScanEye } from "lucide-react";
 import {
   CodeXml,
@@ -137,6 +139,10 @@ export default function Home() {
             <ClipboardCheck size={16} />
             Audit Centre
           </button>
+          <button aria-pressed={tab === "ai"} onClick={() => setTab("ai")}>
+            <Settings2 size={16} />
+            AI Settings
+          </button>
           <button aria-pressed={tab === "code"} onClick={() => setTab("code")}>
             <CodeXml size={16} />
             Code Intelligence
@@ -198,6 +204,7 @@ export default function Home() {
       {tab === "bolt" && <Bolt />}
       {tab === "code" && <Intelligence projects={projects} current={id} />}
       {tab === "forge" && <Forge projects={projects} current={id} />}
+      {tab === "ai" && <ModelSettings />}
       {tab === "audit" && <AuditCentre projects={projects} />}
       {(tab === "live" || tab === "library") && (
         <Scout

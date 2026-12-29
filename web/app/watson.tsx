@@ -332,6 +332,7 @@ export function Options({
             run.
           </p>
           <InferenceFields
+            source={!!(project && c.useCode)}
             localOnly={c.strategy !== "legacy"}
             watson
             ai={c.inference}

@@ -6,12 +6,15 @@ from fastapi import APIRouter, HTTPException, Request
 from pydantic import Field, ValidationError
 
 from ..atlas.contracts import Connection, Control, InvestigationRequest, Settings
-from ..atlas.provider import HTTPProvider, Unavailable
+from ..atlas.provider import Unavailable
 from ..atlas.registry import registry
 from ..atlas.scheduler import OPEN, recover
 from ..bolt.routes import running as labs
 from ..forge.routes import router as forge_router
 from ..intelligence.routes import router as code_router
+from ..models import operations as ai
+from ..models.routes import discover
+from ..models.routes import router as model_router
 from ..pixel.routes import running as captures
 from ..scout.routes import active, body, invalid, pool, run_worker
 from ..watson.engine import investigate
@@ -21,6 +24,7 @@ from .engine import Run
 from .models import Audit
 
 router = APIRouter(prefix="/api/audits")
+router.include_router(model_router)
 router.include_router(code_router)
 router.include_router(forge_router)
 running: dict[str, Run] = {}
@@ -60,12 +64,8 @@ async def providers(request: Request):
             422, "Select a provider and approve external access if applicable"
         ) from exc
     try:
-        async with asyncio.timeout(5):
-            client = HTTPProvider(config)
-            try:
-                return {"models": await client.models()}
-            finally:
-                await client.close()
+        catalog = await discover(config.kind, config.external, legacy=True)
+        return {"models": [item["model"] for item in catalog]}
     except Unavailable as exc:
         raise HTTPException(503, str(exc)) from exc
     except Exception as exc:
@@ -128,12 +128,16 @@ async def investigate_saved(key: str, request: Request):
         report = historical(key)
         if key in investigating or len(investigating) >= 8:
             raise HTTPException(409, "Investigation busy")
-        work = asyncio.create_task(investigate(report, options))
+        adapter = ai.investigator(options)
+        work = asyncio.create_task(investigate(report, options, adapter))
         investigating[key] = work
         try:
             result = await work
+            ai.attribute(result, adapter)
         finally:
             investigating.pop(key, None)
+    except Unavailable as exc:
+        raise HTTPException(409, str(exc)) from None
     except asyncio.CancelledError as exc:
         raise HTTPException(409, "Investigation cancelled") from exc
     except ValueError as exc:
@@ -189,7 +193,17 @@ async def start(request: Request):
         spec = RequestSpec.model_validate_json(data)
         if len(active) + len(labs) + len(captures) + len(running) >= 8:
             raise HTTPException(429, "Browser queue full")
+        planner = ai.bind(spec.atlas.inference, "atlas")
+        investigator = ai.investigator(spec.atlas.watson) if spec.atlas.watson else None
         job = Run(spec, spec.atlas)
+        job.mission.planning_provider = planner
+        job.mission.watson_provider = investigator
+        if planner:
+            job.mission.progress.update(
+                kind=planner.profile.provider, model=planner.profile.model
+            )
+    except Unavailable as exc:
+        raise HTTPException(409, str(exc)) from None
     except ValidationError as exc:
         raise invalid(exc) from exc
     except (ValueError, RuntimeError, OSError) as exc:

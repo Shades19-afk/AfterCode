@@ -1,5 +1,9 @@
 # Handoff
 
+## Milestone 10 work in progress
+
+Stopped at user request. AI Settings, provider routing, BYOK, usage limits and comparison implemented. Verified the original 244 tests, 22 model tests separately, 30 benchmark checks, production build, TypeScript, seven existing browser suites and AI Settings in Chromium. Local Qwen and temporary Windows vault verification passed. External replies were mocked. Finish final checks, documentation and the Milestone 11 handoff before calling this complete.
+
 ## Milestone 7A - FORGE repair proposals
 
 [FORGE](FORGE.md) is an explicit ATLAS agent in Repair Proposals. Developer requests and scoped, supported WATSON diagnoses can receive a reviewed plan. Separate local sharing and working-copy approvals precede generation. The engine uses the single inference slot, live working revisions, deterministic diffs and sparse isolated copies. History supports evidence inspection, comparison, export, rejection and cleanup. WATSON eligibility remains false. The typed JUDGE handoff permits neither execution nor verification.

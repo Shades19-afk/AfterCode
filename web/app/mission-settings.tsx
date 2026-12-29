@@ -1,4 +1,5 @@
 import { useState, useId } from "react";
+import { selection, type Choice } from "./model-choice";
 import { api } from "./audit-api";
 type Rule = {
   id: string;
@@ -241,119 +242,196 @@ export function InferenceFields({
   ai,
   set,
   watson = false,
+  source = false,
   localOnly = false,
 }: {
   ai: AI;
   set: (ai: AI) => void;
   watson?: boolean;
+  source?: boolean;
   localOnly?: boolean;
 }) {
   const listId = useId();
+  const [chosen, pick] = useState<Choice>();
+  const task = watson ? (source ? "code" : "watson") : "atlas";
+  const managed = ai.model.startsWith("managed/");
+  const [scope, scopeFor] = useState("");
+  const current =
+    chosen?.handle === ai.model && scope === task ? chosen : undefined;
   const [models, list] = useState<string[]>([]),
     [status, say] = useState("");
 
   const edit = (change: Partial<AI>) => set({ ...ai, ...change });
   return (
     <>
-      {" "}
       <div className="px-line">
-        <label>
-          Provider
-          <select
-            value={ai.kind}
-            onChange={(e) => {
-              list([]);
-              say("");
-              edit({
-                kind: e.target.value,
-                external: false,
-                share: false,
-                model: "",
-              });
-            }}
-          >
-            <option value="ollama">Ollama · installed locally</option>
-            {!localOnly && (
-              <option value="compatible">Configured compatible endpoint</option>
-            )}
-          </select>
-        </label>
-        <label>
-          Model
-          <input
-            required
-            list={listId}
-            value={ai.model}
-            onChange={(e) => edit({ model: e.target.value, share: false })}
-          />
-        </label>
-        <datalist id={listId}>
-          {models.map((m) => (
-            <option key={m}>{m}</option>
-          ))}
-        </datalist>
         <button
           type="button"
-          disabled={ai.kind === "compatible" && !ai.external}
           onClick={async () => {
-            say("Connecting…");
             try {
-              const r = await api<{ models: string[] }>("/providers", {
-                kind: ai.kind,
-                external: ai.external,
+              const ch = await selection(task, localOnly);
+              const { context, output, model_mib, timeout, provider, retries } =
+                ch.profile;
+              pick(ch);
+              scopeFor(task);
+              say("");
+              set({
+                ...defaults.inference,
+                model: ch.handle,
+                context,
+                output,
+                timeout,
+                retries,
+                model_mib,
+                stream: false,
+                kind: provider === "ollama" ? "ollama" : "compatible",
               });
-              list(r.models);
-              say(r.models.length + " models found · " + r.models.join(", "));
             } catch (e) {
-              list([]);
               say(String(e));
             }
           }}
         >
-          Check connection
+          Use AI Settings
         </button>
+        {managed && (
+          <button
+            type="button"
+            onClick={() => {
+              set(defaults.inference);
+              say("");
+            }}
+          >
+            Use manual settings
+          </button>
+        )}
       </div>
       <small role="status">{status}</small>
-      <div className="ac-grid">
-        {numberField("Context tokens", ai.context, 1024, 8192, (context) =>
-          edit({ context }),
-        )}
-        {numberField("Output tokens", ai.output, 128, 1536, (output) =>
-          edit({ output }),
-        )}
-        {numberField("Inference limit (s)", ai.timeout, 2, 120, (timeout) =>
-          edit({ timeout }),
-        )}
-        {numberField("Provider retries", ai.retries, 0, 1, (retries) =>
-          edit({ retries }),
-        )}
-        {ai.kind === "ollama" &&
-          numberField(
-            "Model size (MiB)",
-            ai.model_mib,
-            512,
-            16384,
-            (model_mib) => edit({ model_mib }),
-          )}
-      </div>
-      <label>
-        <input
-          type="checkbox"
-          checked={ai.stream}
-          onChange={(e) => edit({ stream: e.target.checked })}
-        />{" "}
-        Stream response
-      </label>
-      {ai.kind === "ollama" ? (
-        <label>
-          <input
-            type="checkbox"
-            checked={ai.cache}
-            onChange={(e) => edit({ cache: e.target.checked })}
-          />{" "}
-          Reuse identical results locally for five minutes
-        </label>
+      {managed ? (
+        current ? (
+          <p>
+            <strong>
+              {current.profile.provider} · {current.profile.model}
+            </strong>
+            {current.endpoint} · {current.profile.context} context ·{" "}
+            {current.profile.output} output · {current.profile.timeout}s ·{" "}
+            {current.profile.retries} retries
+            <br />
+            {current.categories}
+          </p>
+        ) : (
+          <p role="alert">
+            Reload AI Settings to review this selection.
+            <select required aria-label="Model review">
+              <option value="">Use AI Settings to review</option>
+            </select>
+          </p>
+        )
       ) : (
+        <>
+          <div className="px-line">
+            <label>
+              Provider
+              <select
+                value={ai.kind}
+                onChange={(e) => {
+                  list([]);
+                  say("");
+                  edit({
+                    kind: e.target.value,
+                    external: false,
+                    share: false,
+                    model: "",
+                  });
+                }}
+              >
+                <option value="ollama">Ollama · installed locally</option>
+                {!localOnly && (
+                  <option value="compatible">
+                    Configured compatible endpoint
+                  </option>
+                )}
+              </select>
+            </label>
+            <label>
+              Model
+              <input
+                required
+                list={listId}
+                value={ai.model}
+                onChange={(e) => edit({ model: e.target.value, share: false })}
+              />
+            </label>
+            <datalist id={listId}>
+              {models.map((m) => (
+                <option key={m}>{m}</option>
+              ))}
+            </datalist>
+            <button
+              type="button"
+              disabled={ai.kind === "compatible" && !ai.external}
+              onClick={async () => {
+                say("Connecting…");
+                try {
+                  const r = await api<{ models: string[] }>("/providers", {
+                    kind: ai.kind,
+                    external: ai.external,
+                  });
+                  list(r.models);
+                  say(
+                    r.models.length + " models found · " + r.models.join(", "),
+                  );
+                } catch (e) {
+                  list([]);
+                  say(String(e));
+                }
+              }}
+            >
+              Check connection
+            </button>
+          </div>
+          <div className="ac-grid">
+            {numberField("Context tokens", ai.context, 1024, 8192, (context) =>
+              edit({ context }),
+            )}
+            {numberField("Output tokens", ai.output, 128, 1536, (output) =>
+              edit({ output }),
+            )}
+            {numberField("Inference limit (s)", ai.timeout, 2, 120, (timeout) =>
+              edit({ timeout }),
+            )}
+            {numberField("Provider retries", ai.retries, 0, 1, (retries) =>
+              edit({ retries }),
+            )}
+            {ai.kind === "ollama" &&
+              numberField(
+                "Model size (MiB)",
+                ai.model_mib,
+                512,
+                16384,
+                (model_mib) => edit({ model_mib }),
+              )}
+          </div>
+          <label>
+            <input
+              type="checkbox"
+              checked={ai.stream}
+              onChange={(e) => edit({ stream: e.target.checked })}
+            />{" "}
+            Stream response
+          </label>
+          {ai.kind === "ollama" && (
+            <label>
+              <input
+                type="checkbox"
+                checked={ai.cache}
+                onChange={(e) => edit({ cache: e.target.checked })}
+              />{" "}
+              Reuse identical results locally for five minutes
+            </label>
+          )}
+        </>
+      )}
+      {ai.kind !== "ollama" && (
         <label>
           <input
             required

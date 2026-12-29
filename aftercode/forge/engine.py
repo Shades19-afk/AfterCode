@@ -8,6 +8,7 @@ from uuid import uuid4
 from ..atlas.contracts import Inference
 from ..atlas.provider import HTTPProvider, Provider, slot
 from ..intelligence.boundary import sha
+from ..models.provider import Adapter, approved
 from ..scout.models import now
 from .context import RISKS, Context, check_live, prepare
 from .integrity import Refusal, validate
@@ -101,10 +102,19 @@ async def candidate(
     target = plan.target
     if not target:
         raise Refusal("No approved target.")
-    config = Inference(
-        model="qwen3.5:4b", share=True, context=q.window, output=q.output, timeout=60
+    config = (
+        approved(provider.profile)
+        if isinstance(provider, Adapter)
+        else Inference(
+            model="qwen3.5:4b",
+            share=True,
+            context=q.window,
+            output=q.output,
+            timeout=60,
+        )
     )
     p = Proposal(
+        model=config.model,
         id=uuid4().hex,
         at=now(),
         project=q.project,
@@ -134,7 +144,7 @@ async def candidate(
             suffix += " Retry. " + p.attempts[-1].reason
         progress.update(stage="Checking live evidence", attempt=n + 1)
         await asyncio.to_thread(check_live, ctx)
-        progress.update(stage="Generating with local Qwen")
+        progress.update(stage="Generating locally with " + config.model)
         a = Attempt()
         p.attempts.append(a)
         p.regenerations = n

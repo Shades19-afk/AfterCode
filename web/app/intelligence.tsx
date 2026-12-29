@@ -7,6 +7,7 @@ import {
   ArrowRight,
   RefreshCw,
 } from "lucide-react";
+import { selection } from "./model-choice";
 import { api } from "./audit-api";
 import "./intelligence.css";
 
@@ -286,6 +287,7 @@ function Workspace({ project, path }: { project: number; path: string }) {
     [method, change] = useState("hybrid"),
     [count, limit] = useState(8),
     [model, embed] = useState(""),
+    [embeddingName, nameModel] = useState(""),
     [share, consent] = useState(false);
   const [results, show] = useState<Result>(),
     [active, select] = useState<Chunk>(),
@@ -298,16 +300,21 @@ function Workspace({ project, path }: { project: number; path: string }) {
       wait(true);
       say("");
       try {
-        const r = await api<Result>(base + "/search", {
-          query: q,
-          top_k: count,
-          depth,
-          strategy: method,
-          focus,
-          offset: start,
-          embedding: semantic && share ? model : "",
-          share_embeddings: semantic && share,
-        });
+        const r = await api<Result>(
+          semantic && share && model.startsWith("managed/")
+            ? base.replace("/code/", "/models/embed/")
+            : base + "/search",
+          {
+            query: q,
+            top_k: count,
+            depth,
+            strategy: method,
+            focus,
+            offset: start,
+            embedding: semantic && share ? model : "",
+            share_embeddings: semantic && share,
+          },
+        );
         if (request.current !== seq) return;
         show(r);
         move(start);
@@ -553,17 +560,37 @@ function Workspace({ project, path }: { project: number; path: string }) {
                     />
                   </label>
                   {method === "hybrid" && (
-                    <label>
-                      Local embedding model
-                      <input
-                        value={model}
-                        placeholder="Optional installed ID"
-                        onChange={(e) => {
-                          embed(e.target.value);
-                          consent(false);
+                    <>
+                      <label>
+                        Local embedding model
+                        <input
+                          value={
+                            model.startsWith("managed/") ? embeddingName : model
+                          }
+                          placeholder="Optional installed ID"
+                          onChange={(e) => {
+                            embed(e.target.value);
+                            consent(false);
+                          }}
+                        />
+                      </label>
+                      <button
+                        type="button"
+                        onClick={async () => {
+                          try {
+                            const c = await selection("embeddings", true);
+                            embed(c.handle);
+                            nameModel(c.profile.model);
+                            consent(false);
+                            say("");
+                          } catch (e) {
+                            say(String(e));
+                          }
                         }}
-                      />
-                    </label>
+                      >
+                        Use embedding profile
+                      </button>
+                    </>
                   )}
                 </div>
                 {method === "hybrid" && model && (

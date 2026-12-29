@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { selection, type Choice } from "./model-choice";
 import { api } from "./audit-api";
 import "./forge.css";
 
@@ -432,6 +433,7 @@ function Desk({ project }: { project: number }) {
     }),
     [id, pick] = useState(""),
     [q, set] = useState(initial),
+    [chosen, choose] = useState<Choice>(),
     [plan, review] = useState<Plan>(),
     [share, allow] = useState(false),
     [prepare, permit] = useState(false),
@@ -498,6 +500,7 @@ function Desk({ project }: { project: number }) {
           {
             objective,
             approval: plan.approval,
+            selection: chosen?.handle ?? "",
             prepare,
             share,
             alternatives,
@@ -616,6 +619,38 @@ function Desk({ project }: { project: number }) {
               </label>
             ))}
           </div>
+          <div className="px-line">
+            <button
+              type="button"
+              onClick={async () => {
+                try {
+                  const c = await selection("forge", true);
+                  if (c.profile.context < 2048)
+                    throw Error("FORGE needs at least 2048 context tokens.");
+                  choose(c);
+                  edit({
+                    window: Math.min(4096, c.profile.context),
+                    output: Math.min(1024, c.profile.output),
+                  });
+                } catch (e) {
+                  fail(String(e));
+                }
+              }}
+            >
+              Use AI Settings
+            </button>
+            {chosen && (
+              <button
+                type="button"
+                onClick={() => {
+                  choose(undefined);
+                  reset();
+                }}
+              >
+                Use manual settings
+              </button>
+            )}
+          </div>
           <details
             onChange={() => {
               allow(false);
@@ -623,7 +658,8 @@ function Desk({ project }: { project: number }) {
             }}
           >
             <summary>
-              Local Qwen settings · {alternatives} candidate
+              Local {chosen?.profile.model ?? "Qwen"} settings · {alternatives}{" "}
+              candidate
               {alternatives === 1 ? "" : "s"} · {retries} retries
             </summary>
             <div className="px-line">
@@ -632,7 +668,7 @@ function Desk({ project }: { project: number }) {
                 <input
                   type="number"
                   min={2048}
-                  max={4096}
+                  max={Math.min(4096, chosen?.profile.context ?? 4096)}
                   value={q.window}
                   onChange={(e) => edit({ window: +e.target.value })}
                 />
@@ -642,7 +678,7 @@ function Desk({ project }: { project: number }) {
                 <input
                   type="number"
                   min={128}
-                  max={1024}
+                  max={Math.min(1024, chosen?.profile.output ?? 1024)}
                   value={q.output}
                   onChange={(e) => edit({ output: +e.target.value })}
                 />
@@ -704,7 +740,8 @@ function Desk({ project }: { project: number }) {
                   </ol>
                   <p>Evidence · {plan.evidence.join(", ")}</p>
                   <p>
-                    Excerpts for Qwen · {plan.shared.join(", ")}.{" "}
+                    Excerpts for {chosen?.profile.model ?? "Qwen"} ·{" "}
+                    {plan.shared.join(", ")}.{" "}
                     {plan.metadata.includes("imports") &&
                       "Imports · " + plan.imports.join(", ")}{" "}
                     {plan.metadata.includes("test_paths") &&
@@ -721,7 +758,8 @@ function Desk({ project }: { project: number }) {
                       onChange={(e) => allow(e.target.checked)}
                     />{" "}
                     Share these excerpts, metadata and symptom with local
-                    qwen3.5:4b for up to {alternatives * (1 + retries)} calls
+                    {chosen?.profile.model ?? "qwen3.5:4b"} for up to{" "}
+                    {alternatives * (1 + retries)} calls
                   </label>
                   <label>
                     <input
