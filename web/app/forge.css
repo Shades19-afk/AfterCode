@@ -1,11 +1,11 @@
 .fg .fg-plan {
   margin-top: 18px;
-  border-top: 1px solid #363543;
+  border-top: 1px solid var(--line);
   padding-top: 18px;
 }
 .fg li {
   line-height: 1.8;
-  color: #d5d3e4;
+  color: var(--text);
 }
 .fg-actions {
   display: flex;
@@ -22,11 +22,11 @@
   letter-spacing: 0;
 }
 .fg .ci-hit[aria-pressed="true"] {
-  border-color: #ab90ec;
-  background: #272239;
+  border-color: var(--accent);
+  background: var(--line);
 }
 .fg [role="alert"] {
-  color: #ffaaaa;
+  color: var(--bad);
 }
 .fg .fg-code {
   display: grid;
@@ -38,11 +38,11 @@
   overflow: auto;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  background: #0b0d14;
-  border: 1px solid #303341;
+  background: var(--bg);
+  border: 1px solid var(--line);
   border-radius: 10px;
   padding: 8px 0;
-  font: 13px/1.7 monospace;
+  font: 13px/1.7 var(--mono);
   margin: 0;
 }
 .fg pre span {
@@ -50,18 +50,18 @@
   padding: 0 6px;
 }
 .fg pre i {
-  color: #a3a8bc;
+  color: var(--muted);
   margin-right: 8px;
   font-style: normal;
   user-select: none;
 }
 .fg-add {
-  color: #a7f1cb;
-  background: #16302b;
+  color: var(--ok);
+  background: var(--line);
 }
 .fg-remove {
-  color: #ffb5bf;
-  background: #351f2a;
+  color: var(--bad);
+  background: var(--line);
 }
 .fg details pre {
   padding: 10px;

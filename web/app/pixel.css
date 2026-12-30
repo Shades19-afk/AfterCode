@@ -28,20 +28,20 @@ main.pixel {
 }
 .pixel select {
   max-width: 100%;
-  background: #101117;
-  color: #e1deef;
-  border: 1px solid #343443;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
   padding: 10px;
-  border-radius: 8px;
-  font: 13px system-ui;
+  border-radius: var(--control);
+  font: 13px var(--ui);
 }
 .px-head select {
   max-width: min(380px, 100%);
 }
 .px-card {
-  background: #14151c;
-  border: 1px solid #2b2c38;
-  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   padding: 22px;
   margin: 18px 0;
 }
@@ -56,7 +56,7 @@ main.pixel {
 }
 .pixel label {
   display: block;
-  color: #c2c1d3;
+  color: var(--muted);
   font-size: 13px;
   margin: 10px 0;
 }
@@ -69,7 +69,7 @@ main.pixel {
 .pixel input[type="checkbox"] {
   width: 16px;
   height: 16px;
-  accent-color: #bba4ff;
+  accent-color: var(--accent);
   margin: 0;
 }
 .px-line label {
@@ -88,16 +88,16 @@ main.pixel {
 .px-device,
 .px-review,
 .px-grid button {
-  background: #101117;
-  border: 1px solid #30313b;
+  background: var(--bg);
+  border: 1px solid var(--line);
   padding: 12px;
-  border-radius: 12px;
+  border-radius: var(--radius);
 }
 .px-device[data-on="true"],
 .pixel [aria-pressed="true"] {
-  background: #242033;
-  border-color: #8972d7;
-  color: #e1d6ff;
+  background: var(--line);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 .px-device label:has([type="checkbox"]) {
   margin: 0 0 6px;
@@ -119,18 +119,18 @@ main.pixel {
   width: 100%;
   height: 128px;
   object-fit: contain;
-  background: #0c0d12;
-  border-radius: 6px;
+  background: var(--bg);
+  border-radius: var(--control);
 }
 .pixel details {
-  border-block: 1px solid #2b2c38;
+  border-block: 1px solid var(--line);
   margin: 14px 0;
   padding: 14px 0;
 }
 .pixel summary {
   display: list-item;
   cursor: pointer;
-  color: #ccbafc;
+  color: var(--accent);
   font-size: 13px;
 }
 .px-tools {
@@ -149,8 +149,8 @@ main.pixel {
 }
 .px-view {
   padding: 14px;
-  background: #0d0e13;
-  border-radius: 12px;
+  background: var(--bg);
+  border-radius: var(--radius);
 }
 .px-shot {
   display: block;
@@ -197,8 +197,8 @@ main.pixel {
   top: 0;
   bottom: 0;
   width: 3px;
-  background: #ba97ff;
-  box-shadow: 0 0 3px #111;
+  background: var(--accent);
+  box-shadow: 0 0 3px var(--on-accent);
 }
 .px-split span:after {
   content: "↔";
@@ -207,12 +207,12 @@ main.pixel {
   left: -16px;
   border-radius: 50%;
   padding: 7px;
-  background: #ba97ff;
-  color: #111;
+  background: var(--accent);
+  color: var(--on-accent);
 }
 .pixel :focus-visible,
 .px-split:focus-within {
-  outline: 2px solid #7bdfc2;
+  outline: 2px solid var(--ok);
   outline-offset: 3px;
 }
 .px-detail .px-tools select {
@@ -225,13 +225,13 @@ main.pixel {
   line-height: 1.55;
 }
 .pixel p[role="alert"] {
-  color: #ffafac;
+  color: var(--bad);
 }
 .pixel .px-measure {
   padding: 12px;
-  color: #a4f4dc;
-  background: #132826;
-  border-radius: 8px;
+  color: var(--ok);
+  background: var(--surface);
+  border-radius: var(--control);
 }
 .pixel form p:last-child {
   margin-bottom: 0;

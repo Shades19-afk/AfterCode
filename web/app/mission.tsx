@@ -37,6 +37,7 @@ type Agent = {
   description: string;
 };
 export type MissionData = {
+  preview?: { id: string; frame: number };
   initial_dependencies?: Record<string, string[]>;
   tasks: Task[];
   events: Entry[];
@@ -131,7 +132,9 @@ function Graph({
               return (
                 <path
                   key={d + t.id}
-                  stroke={[d, t.id].includes(current) ? "#beabff" : "#69708c"}
+                  stroke={
+                    [d, t.id].includes(current) ? "var(--accent)" : "var(--sub)"
+                  }
                   strokeWidth="2"
                   fill="none"
                   d={[
@@ -175,15 +178,19 @@ function Graph({
 
 export default function Mission({
   data: m,
+  expanded,
   id,
   live,
   error,
 }: {
   data: MissionData;
+  expanded: boolean;
   id: string;
   live: boolean;
   error: (s: string) => void;
 }) {
+  const [view, change] = useState<boolean>();
+  const full = view ?? expanded;
   const [selected, pick] = useState(""),
     [cursor, seek] = useState(0),
     [agents, register] = useState<Agent[]>([]);
@@ -247,6 +254,9 @@ export default function Mission({
             {m.policy.mode} ·{" "}
             {live ? (m.paused ? "paused" : "live") : "recorded"}
           </strong>
+          <button aria-expanded={full} onClick={() => change(!full)}>
+            {full ? "Compact view" : "Expand tasks"}
+          </button>
           {live && (
             <button onClick={() => command(m.paused ? "resume" : "pause")}>
               {m.paused ? <Play size={16} /> : <Pause size={16} />}
@@ -294,6 +304,23 @@ export default function Mission({
           ) : null}
         </div>
       </div>
+      {live && full && !cursor && m.preview && (
+        <figure className="mc-preview" key={m.preview.id}>
+          <figcaption>
+            Latest browser capture · Frame {m.preview.frame}
+          </figcaption>
+          <img
+            alt="Browser view from the current test"
+            src={`/api/audits/${id}/frame/${m.preview.id}?v=${m.preview.frame}`}
+            onError={(e) => {
+              e.currentTarget.hidden = true;
+            }}
+            onLoad={(e) => {
+              e.currentTarget.hidden = false;
+            }}
+          />
+        </figure>
+      )}
       {m.proposal && (
         <details className="mc-row" open={p.status === "awaiting review"}>
           <summary>Proposed order · {p.status}</summary>
@@ -324,137 +351,172 @@ export default function Mission({
               </button>
             </div>
           ))}
-      {!live && (
-        <label className="mc-row">
-          Replay task states ·{" "}
-          {cursor
-            ? "event " + cursor + " of " + m.events.length
-            : "final checkpoint"}
-          <input
-            type="range"
-            aria-label="Replay task states"
-            min={1}
-            max={m.events.length}
-            value={cursor || m.events.length}
-            onChange={(e) => {
-              seek(+e.target.value === m.events.length ? 0 : +e.target.value);
-              pick(m.events[+e.target.value - 1].task);
-            }}
-          />
-        </label>
-      )}
-      <div className="mc-line">
-        {Array.from(new Set(tasks.map((t) => t.state))).map((state) => (
-          <small key={state}>
-            {tasks.filter((t) => t.state === state).length} {state}
-          </small>
-        ))}
-      </div>
-      <Graph tasks={tasks} pick={pick} current={active.id} />
-      <div className="mc-split">
-        <div>
-          <h4>INVESTIGATION · {active.id}</h4>
-          <strong>{active.objective}</strong>
-          <p>
-            {active.state} · {active.decision}
-          </p>
-          <div className="mc-line">
-            After{" "}
-            {active.dependencies.length
-              ? active.dependencies.map((d) => (
-                  <button key={d} onClick={() => pick(d)}>
-                    {d}
-                  </button>
-                ))
-              : "no prerequisite"}
-            {live && pending.includes(active.state) && (
-              <button onClick={() => command("cancel-task", active.id)}>
-                Cancel {active.id}
+      {!full && (
+        <div className="mc-line">
+          <span role="status">
+            {tasks.filter((t) => !pending.includes(t.state)).length} /{" "}
+            {tasks.length} tasks ended · {m.evidence.length} records
+          </span>
+          {tasks
+            .filter((t) => pending.includes(t.state))
+            .map((t) => (
+              <button
+                key={t.id}
+                onClick={() => {
+                  pick(t.id);
+                  change(true);
+                }}
+              >
+                {t.id} · {t.state}
               </button>
-            )}
-          </div>
-          {!cursor && (
-            <>
-              <small>
-                Priority {active.priority} · {active.timeout}s limit ·{" "}
-                {active.memory_mib} MiB reserved when running ·{" "}
-                {active.attempts} attempts · {active.duration_ms} ms recorded
-              </small>
-              <div className="mc-line">
-                {active.id === "watson" && !live && (
-                  <a href="#watson">Open investigation</a>
-                )}{" "}
-                Inputs {active.inputs.join(", ") || "—"}{" "}
-                <ArrowRight size={14} /> {active.outputs.length} evidence
-                records
-              </div>
-              {active.agents.map((a) => {
-                const info = agents.find((x) => x.id === a),
-                  output = m.outputs[active.id]?.[a];
-                return (
-                  <details className="mc-row" key={active.id + a}>
-                    <summary>
-                      {info?.name ?? a} · {output?.status ?? active.state} ·{" "}
-                      {output?.findings.length ?? 0} findings
-                    </summary>
-                    {info && (
-                      <small>
-                        {info.description} · {info.kind} ·{" "}
-                        {info.tools.join(", ")} · {info.permissions.join(", ")}.{" "}
-                        {info.recovery}
-                      </small>
-                    )}
-                    {refs(
-                      output?.evidence ??
-                        (a === "planner" || a === "watson"
-                          ? active.outputs
-                          : []),
-                    )}
-                  </details>
-                );
-              })}
-              {active.inputs.length > 0 && (
-                <details className="mc-row">
-                  <summary>Input evidence</summary>
-                  {refs(active.inputs)}
-                </details>
-              )}
-            </>
+            ))}
+          <small>{events.at(-1)?.detail}</small>
+        </div>
+      )}
+      {full && (
+        <>
+          {!live && (
+            <label className="mc-row">
+              Replay task states ·{" "}
+              {cursor
+                ? "event " + cursor + " of " + m.events.length
+                : "final checkpoint"}
+              <input
+                type="range"
+                aria-label="Replay task states"
+                min={1}
+                max={m.events.length}
+                value={cursor || m.events.length}
+                onChange={(e) => {
+                  seek(
+                    +e.target.value === m.events.length ? 0 : +e.target.value,
+                  );
+                  pick(m.events[+e.target.value - 1].task);
+                }}
+              />
+            </label>
           )}
-        </div>
-        <div>
-          <h4>
-            <History size={14} /> EXECUTION TIMELINE
-          </h4>
-          <ol className="mc-events" aria-label="Execution timeline">
-            {events
-              .slice()
-              .reverse()
-              .map((e) => (
-                <li key={e.sequence}>
-                  <button onClick={() => pick(e.task)}>
-                    <span>
-                      {e.elapsed_ms} ms · {e.task} /{" "}
-                      {e.kind.replaceAll("_", " ")}
-                      <small>{e.detail}</small>
-                    </span>
+          <div className="mc-line">
+            {Array.from(new Set(tasks.map((t) => t.state))).map((state) => (
+              <small key={state}>
+                {tasks.filter((t) => t.state === state).length} {state}
+              </small>
+            ))}
+          </div>
+          <Graph tasks={tasks} pick={pick} current={active.id} />
+          <div className="mc-split">
+            <div>
+              <h4>INVESTIGATION · {active.id}</h4>
+              <strong>{active.objective}</strong>
+              <p>
+                {active.state} · {active.decision}
+              </p>
+              <div className="mc-line">
+                After{" "}
+                {active.dependencies.length
+                  ? active.dependencies.map((d) => (
+                      <button key={d} onClick={() => pick(d)}>
+                        {d}
+                      </button>
+                    ))
+                  : "no prerequisite"}
+                {live && pending.includes(active.state) && (
+                  <button onClick={() => command("cancel-task", active.id)}>
+                    Cancel {active.id}
                   </button>
-                </li>
-              ))}
-          </ol>
-        </div>
-      </div>
-      {m.brief.length > 0 && (
-        <details className="mc-row">
-          <summary>
-            Local investigation brief · {m.brief.length} records
-          </summary>
-          <p>
-            Verify confirmed findings first. Recover incomplete observations
-            before interpreting warnings.
-          </p>
-          {refs(m.brief)}
-        </details>
+                )}
+              </div>
+              {!cursor && (
+                <>
+                  <small>
+                    Priority {active.priority} · {active.timeout}s limit ·{" "}
+                    {active.memory_mib} MiB reserved when running ·{" "}
+                    {active.attempts} attempts · {active.duration_ms} ms
+                    recorded
+                  </small>
+                  <div className="mc-line">
+                    {active.id === "watson" && !live && (
+                      <button
+                        onClick={() =>
+                          document.getElementById("watson")?.scrollIntoView()
+                        }
+                      >
+                        Open investigation
+                      </button>
+                    )}{" "}
+                    Inputs {active.inputs.join(", ") || "—"}{" "}
+                    <ArrowRight size={14} /> {active.outputs.length} evidence
+                    records
+                  </div>
+                  {active.agents.map((a) => {
+                    const info = agents.find((x) => x.id === a),
+                      output = m.outputs[active.id]?.[a];
+                    return (
+                      <details className="mc-row" key={active.id + a}>
+                        <summary>
+                          {info?.name ?? a} · {output?.status ?? active.state} ·{" "}
+                          {output?.findings.length ?? 0} findings
+                        </summary>
+                        {info && (
+                          <small>
+                            {info.description} · {info.kind} ·{" "}
+                            {info.tools.join(", ")} ·{" "}
+                            {info.permissions.join(", ")}. {info.recovery}
+                          </small>
+                        )}
+                        {refs(
+                          output?.evidence ??
+                            (a === "planner" || a === "watson"
+                              ? active.outputs
+                              : []),
+                        )}
+                      </details>
+                    );
+                  })}
+                  {active.inputs.length > 0 && (
+                    <details className="mc-row">
+                      <summary>Input evidence</summary>
+                      {refs(active.inputs)}
+                    </details>
+                  )}
+                </>
+              )}
+            </div>
+            <div>
+              <h4>
+                <History size={14} /> EXECUTION TIMELINE
+              </h4>
+              <ol className="mc-events" aria-label="Execution timeline">
+                {events
+                  .slice()
+                  .reverse()
+                  .map((e) => (
+                    <li key={e.sequence}>
+                      <button onClick={() => pick(e.task)}>
+                        <span>
+                          {e.elapsed_ms} ms · {e.task} /{" "}
+                          {e.kind.replaceAll("_", " ")}
+                          <small>{e.detail}</small>
+                        </span>
+                      </button>
+                    </li>
+                  ))}
+              </ol>
+            </div>
+          </div>
+          {m.brief.length > 0 && (
+            <details className="mc-row">
+              <summary>
+                Local investigation brief · {m.brief.length} records
+              </summary>
+              <p>
+                Verify confirmed findings first. Recover incomplete observations
+                before interpreting warnings.
+              </p>
+              {refs(m.brief)}
+            </details>
+          )}
+        </>
       )}
     </section>
   );

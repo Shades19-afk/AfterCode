@@ -16,7 +16,7 @@ main.ai {
 }
 .ai p,
 .ai label {
-  color: #c1c2d3;
+  color: var(--muted);
   font-size: 14px;
 }
 .ai label {
@@ -26,9 +26,9 @@ main.ai {
 .ai-providers {
   padding: clamp(14px, 2vw, 24px);
   margin: 0 0 16px;
-  background: #14151c;
-  border: 1px solid #30313e;
-  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
 }
 .ai input,
 .ai select {
@@ -36,16 +36,16 @@ main.ai {
   width: 100%;
   min-width: 0;
   max-width: 100%;
-  border: 1px solid #3e404d;
-  color: #efeff5;
+  border: 1px solid var(--line);
+  color: var(--text);
   font: inherit;
-  border-radius: 8px;
+  border-radius: var(--control);
   padding: 10px;
   margin: 6px 0;
-  background: #0d0f16;
+  background: var(--bg);
 }
 .ai :focus-visible {
-  outline: 2px solid #ceb5ff;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 .ai .ai-tick,
@@ -65,16 +65,16 @@ main.ai {
   flex: none;
   width: 17px;
   height: 17px;
-  accent-color: #bdabfc;
+  accent-color: var(--accent);
   cursor: pointer;
 }
 .ai-badge {
   padding: 5px 12px;
   font-size: 13px;
-  color: #8de4c6;
-  border: 1px solid #2a554e;
-  background: #102522;
-  border-radius: 20px;
+  color: var(--ok);
+  border: 1px solid var(--active);
+  background: var(--surface);
+  border-radius: var(--radius);
 }
 .ai h1,
 .ai strong {
@@ -106,12 +106,12 @@ main.ai {
 }
 .ai button[aria-pressed="true"],
 .ai button:hover:not(:disabled) {
-  background: #2a233e;
-  color: #d7c9ff;
-  border-color: #665093;
+  background: var(--line);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .ai-tabs {
-  border-bottom: 1px solid #2e303e;
+  border-bottom: 1px solid var(--line);
   padding: 6px 0 18px;
   margin-bottom: 20px;
 }
@@ -123,7 +123,7 @@ main.ai {
   margin: 16px 0;
 }
 .ai-log {
-  border-top: 1px solid #30323e;
+  border-top: 1px solid var(--line);
   padding: 12px 0;
   margin: 0;
   font-size: 13px;
@@ -133,16 +133,16 @@ main.ai {
   width: 100%;
 }
 .ai-device summary {
-  color: #cebcff;
+  color: var(--accent);
   cursor: pointer;
 }
 .ai-notice:not(:empty) {
   position: sticky;
   top: 8px;
   z-index: 2;
-  border: 1px solid #685a99;
-  background: #242035;
-  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--line);
+  border-radius: var(--control);
   padding: 9px 15px;
 }
 @media (max-width: 780px) {

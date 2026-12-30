@@ -137,7 +137,7 @@ export default function Pipelines() {
         <h4>WORKSPACE　/　ORBIT</h4>
         <section>
           <h1>Pipelines</h1>
-          <Workflow color="#bba4ff" />
+          <Workflow color="var(--accent)" />
         </section>
         {error && <p role="alert">{error}</p>}
         {busy && <p role="status">{busy}</p>}
@@ -188,6 +188,26 @@ export default function Pipelines() {
                   <label htmlFor="paste">Or paste terminal output</label>
                   <textarea
                     id="paste"
+                    onPaste={(e) => {
+                      const data = e.clipboardData.getData("text/plain");
+                      const box = e.currentTarget;
+                      const value =
+                        text.slice(0, box.selectionStart) +
+                        data +
+                        text.slice(box.selectionEnd);
+                      // Large multiline pastes can stall native text layout. Stage locally as an upload.
+                      if (
+                        value.length > 32768 ||
+                        value.split("\n", 1001).length > 1000
+                      ) {
+                        e.preventDefault();
+                        accept(
+                          new File([value], "pasted-output.log", {
+                            type: "text/plain",
+                          }),
+                        );
+                      }
+                    }}
                     spellCheck={false}
                     autoComplete="off"
                     disabled={!!busy}

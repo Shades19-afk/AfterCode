@@ -1,23 +1,8 @@
 "use client";
-import { useState, useEffect } from "react";
-import History from "./history";
-import Pipelines from "./pipelines";
-import Scout from "./scout";
-import Tesla from "./tesla";
-import Nexus from "./nexus";
-import Pixel from "./pixel";
-import Bolt from "./bolt";
-import AuditCentre from "./audit";
-import Intelligence from "./intelligence";
-import Forge from "./forge";
-import ModelSettings from "./model-settings";
-import { Settings2 } from "lucide-react";
-import { ScanEye } from "lucide-react";
+import { useState, useEffect, lazy, Suspense } from "react";
+import { Shell, Help, readRoute, navigate } from "./shell";
+import Overview, { Environment } from "./overview";
 import {
-  CodeXml,
-  ClipboardCheck,
-  Zap,
-  Layers,
   Folder,
   Play,
   CheckCircle,
@@ -26,12 +11,19 @@ import {
   ScanLine,
   ChevronRight,
   Activity,
-  Workflow,
-  MonitorPlay,
-  Waypoints,
-  Library,
-  GitPullRequest,
 } from "lucide-react";
+const History = lazy(() => import("./history"));
+const Pipelines = lazy(() => import("./pipelines"));
+const Scout = lazy(() => import("./scout"));
+const Tesla = lazy(() => import("./tesla"));
+const Nexus = lazy(() => import("./nexus"));
+const Pixel = lazy(() => import("./pixel"));
+const Bolt = lazy(() => import("./bolt"));
+import AuditCentre from "./audit";
+const Intelligence = lazy(() => import("./intelligence"));
+const Forge = lazy(() => import("./forge"));
+const ModelSettings = lazy(() => import("./model-settings"));
+const Sample = lazy(() => import("./sample"));
 type Finding = {
   at: string;
   agent: string;
@@ -41,7 +33,7 @@ type Finding = {
   action: string;
   status: "pass" | "warn" | "skip" | "error";
 };
-type Project = {
+export type Project = {
   path: string;
   framework: string;
   manager: string;
@@ -67,7 +59,22 @@ async function request(route: string, data?: object) {
   return res;
 }
 export default function Home() {
-  const [tab, setTab] = useState("projects");
+  const [{ tab, run: report }, route] = useState({ tab: "overview", run: "" });
+  const [ready, loaded] = useState(false);
+  useEffect(() => {
+    const sync = () => {
+      if (location.hash.startsWith("#/") || !location.hash) route(readRoute());
+    };
+    sync();
+    window.addEventListener("hashchange", sync);
+    return () => window.removeEventListener("hashchange", sync);
+  }, []);
+  function choose(key: number) {
+    select(key);
+    localStorage.setItem("ac.project", String(key));
+    filter(false);
+    setError("");
+  }
   const [projects, setProjects] = useState<Project[]>([]),
     [id, select] = useState(0),
     [path, setPath] = useState(""),
@@ -78,10 +85,13 @@ export default function Home() {
   async function refresh(key?: number) {
     const items: Project[] = await (await request("")).json();
     setProjects(items);
-    select(key ?? items[0]?.id ?? 0);
+    const saved = Number(localStorage.getItem("ac.project"));
+    choose(key ?? items.find((x) => x.id === saved)?.id ?? items[0]?.id ?? 0);
   }
   useEffect(() => {
-    refresh().catch((e) => setError(String(e)));
+    refresh()
+      .catch((e) => setError(String(e)))
+      .finally(() => loaded(true));
   }, []);
   const p = projects.find((item) => item.id === id),
     events = busy ? stream : (p?.events ?? []),
@@ -118,230 +128,188 @@ export default function Home() {
     }
   }
   return (
-    <>
-      <header>
-        <div>
-          <Layers color="#b7a2ff" />
-          AfterCode
+    <Shell tab={tab} projects={projects} selected={id} select={choose}>
+      {error && (
+        <div role="alert" className="service-error">
+          {error}
+          <button onClick={() => refresh().catch((e) => setError(String(e)))}>
+            Refresh projects
+          </button>
         </div>
-        <nav aria-label="Workspace">
-          <button
-            aria-pressed={tab === "projects"}
-            onClick={() => setTab("projects")}
-          >
-            <Folder size={15} />
-            Projects
-          </button>
-          <button
-            aria-pressed={tab === "audit"}
-            onClick={() => setTab("audit")}
-          >
-            <ClipboardCheck size={16} />
-            Audit Centre
-          </button>
-          <button aria-pressed={tab === "ai"} onClick={() => setTab("ai")}>
-            <Settings2 size={16} />
-            AI Settings
-          </button>
-          <button aria-pressed={tab === "code"} onClick={() => setTab("code")}>
-            <CodeXml size={16} />
-            Code Intelligence
-          </button>
-          <button
-            aria-pressed={tab === "forge"}
-            onClick={() => setTab("forge")}
-          >
-            <GitPullRequest size={16} />
-            Repair Proposals
-          </button>
-          <button aria-pressed={tab === "auto"} onClick={() => setTab("auto")}>
-            <Waypoints size={16} />
-            Auto Test
-          </button>
-          <button aria-pressed={tab === "live"} onClick={() => setTab("live")}>
-            <MonitorPlay size={16} />
-            Live Testing
-          </button>
-          <button
-            aria-pressed={tab === "library"}
-            onClick={() => setTab("library")}
-          >
-            <Library size={16} />
-            Test Library
-          </button>
-          <button
-            aria-pressed={tab === "pipelines"}
-            onClick={() => setTab("pipelines")}
-          >
-            <Workflow size={16} />
-            Pipelines
-          </button>
-          <button
-            aria-pressed={tab === "nexus"}
-            onClick={() => setTab("nexus")}
-          >
-            <CheckCircle size={16} />
-            Nexus
-          </button>
-          <button
-            aria-pressed={tab === "pixel"}
-            onClick={() => setTab("pixel")}
-          >
-            <ScanEye size={16} />
-            Visual Testing
-          </button>
-          <button aria-pressed={tab === "bolt"} onClick={() => setTab("bolt")}>
-            <Zap size={16} />
-            Performance
-          </button>
-        </nav>
-        <small>● &nbsp; LOCAL WORKSPACE</small>
-      </header>
-      {tab === "pipelines" && <Pipelines />}
-      {tab === "auto" && <Tesla />}
-      {tab === "nexus" && <Nexus />}
-      {tab === "pixel" && <Pixel />}
-      {tab === "bolt" && <Bolt />}
-      {tab === "code" && <Intelligence projects={projects} current={id} />}
-      {tab === "forge" && <Forge projects={projects} current={id} />}
-      {tab === "ai" && <ModelSettings />}
-      {tab === "audit" && <AuditCentre projects={projects} />}
-      {(tab === "live" || tab === "library") && (
-        <Scout
-          projects={projects}
-          library={tab === "library"}
-          live={() => setTab("live")}
-        />
       )}
-      <main hidden={tab !== "projects"}>
-        <aside>
-          <h4>PROJECTS</h4>
-          {projects.map((item) => (
-            <button
-              key={item.id}
-              disabled={busy}
-              title={item.path}
-              className={id === item.id ? "active" : ""}
-              onClick={() => {
-                select(item.id);
-                filter(false);
-                setError("");
-              }}
-            >
-              <Folder size={16} />
-              {label(item.path)}
-            </button>
-          ))}
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              run(path);
-            }}
-          >
-            <label htmlFor="path">Local project folder</label>
-            <input
-              id="path"
-              placeholder="C:\dev\my-app"
-              required
-              value={path}
-              onChange={(e) => setPath(e.target.value)}
+      {!ready ? (
+        <p role="status">Loading workspace…</p>
+      ) : (
+        <Suspense fallback={<p role="status">Loading workspace…</p>}>
+          {(tab === "overview" || tab === "reports") && (
+            <Overview key={tab + id} project={p} reports={tab === "reports"} />
+          )}
+          {tab === "sample" && <Sample />}
+          {tab === "environment" && <Environment />}
+          {(tab === "preferences" || tab === "help") && <Help tab={tab} />}
+          {tab === "pipelines" && <Pipelines />}
+          {tab === "auto" && <Tesla />}
+          {tab === "nexus" && <Nexus />}
+          {tab === "pixel" && <Pixel />}
+          {tab === "bolt" && <Bolt current={id} />}
+          {tab === "code" && <Intelligence projects={projects} current={id} />}
+          {tab === "forge" && <Forge projects={projects} current={id} />}
+          {tab === "ai" && <ModelSettings />}
+          {tab === "audit" && (
+            <AuditCentre
+              key={report + ":" + id}
+              projects={projects}
+              current={id}
+              run={report}
             />
-            <button disabled={busy || !path.trim()}>
-              Add & inspect <ChevronRight size={15} />
-            </button>
-          </form>
-          <button disabled={busy} onClick={() => run("examples/tiny")}>
-            Inspect sample
-          </button>
-        </aside>
-        <article>
-          <h4>WORKSPACE &nbsp; / &nbsp; INSPECTION</h4>
-          <section>
-            <h1>{p ? label(p.path) : "Project inspector"}</h1>
-            {p && (
-              <button className="primary" disabled={busy} onClick={() => run()}>
-                <Play size={15} />
-                {busy ? "Inspecting…" : "Run again"}
-              </button>
-            )}
-          </section>
-          <p>
-            {p
-              ? p.path + " · " + p.framework + " · " + p.manager
-              : "Add a local folder or try the included sample."}
-          </p>
-          {error && <p role="alert">{error}</p>}
-          {p && (
-            <div className="stats">
-              {[
-                ["Checks", events.length, <Activity key="a" />],
-                [
-                  "Passed",
-                  events.filter((e) => e.status === "pass").length,
-                  <CheckCircle key="b" />,
-                ],
-                ["Review", issues.length, <TriangleAlert key="c" />],
-              ].map(([name, n, icon]) => (
-                <div key={String(name)}>
-                  {icon}
-                  {name}
-                  <strong>{n}</strong>
-                </div>
-              ))}
-            </div>
           )}
-          {p && !busy && <History key={p.id} project={p.id} />}
-          {events.length ? (
-            <>
-              <section>
-                <h2>Inspection log</h2>
-                <button onClick={() => filter(!only)}>
-                  {only ? "Show all" : "Issues only"}
-                </button>
-                <a
-                  download="aftercode.json"
-                  href={
-                    "data:application/json;charset=utf-8," +
-                    encodeURIComponent(JSON.stringify(events, null, 2))
-                  }
-                >
-                  <ArrowDownToLine size={16} /> JSON
-                </a>
-              </section>
-              <div className="log">
-                {(only ? issues : events).map((e, i) => (
-                  <details open={!!e.action} key={id + e.at + i}>
-                    <summary>
-                      <b className={e.status}>{e.status}</b>
-                      <span>
-                        {e.check}
-                        <code>{e.location}</code>
-                      </span>
-                      <small>{e.agent}</small>
-                    </summary>
-                    <p>{e.detail}</p>
-                    {e.action && <p>{e.action}</p>}
-                  </details>
+          {(tab === "live" || tab === "library") && (
+            <Scout
+              projects={projects}
+              current={id}
+              library={tab === "library"}
+              live={() => navigate("live")}
+            />
+          )}
+          {tab === "projects" && (
+            <main className="inspector">
+              <aside>
+                <h4>PROJECTS</h4>
+                {projects.map((item) => (
+                  <button
+                    key={item.id}
+                    disabled={busy}
+                    title={item.path}
+                    className={id === item.id ? "active" : ""}
+                    onClick={() => {
+                      choose(item.id);
+                      filter(false);
+                      setError("");
+                    }}
+                  >
+                    <Folder size={16} />
+                    {label(item.path)}
+                  </button>
                 ))}
-                {only && !issues.length && <p>No issues flagged.</p>}
-              </div>
-              <p>
-                Latest inspection · {new Date(events[0].at).toLocaleString()}
-              </p>
-            </>
-          ) : (
-            <div className="empty">
-              <ScanLine size={52} />
-              <h2>{busy ? "Inspecting…" : "Ready for your first scan"}</h2>
-              Review project setup, scripts and unfinished work.
-            </div>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    run(path);
+                  }}
+                >
+                  <label htmlFor="path">Local project folder</label>
+                  <input
+                    id="path"
+                    placeholder="C:\dev\my-app"
+                    required
+                    value={path}
+                    onChange={(e) => setPath(e.target.value)}
+                  />
+                  <button disabled={busy || !path.trim()}>
+                    Add & inspect <ChevronRight size={15} />
+                  </button>
+                </form>
+                <button disabled={busy} onClick={() => run("examples/tiny")}>
+                  Inspect sample
+                </button>
+              </aside>
+              <article>
+                <section>
+                  <h1>{p ? label(p.path) : "Project inspector"}</h1>
+                  {p && (
+                    <button
+                      className="primary"
+                      disabled={busy}
+                      onClick={() => run()}
+                    >
+                      <Play size={15} />
+                      {busy ? "Inspecting…" : "Run again"}
+                    </button>
+                  )}
+                </section>
+                <p>
+                  {p
+                    ? p.path + " · " + p.framework + " · " + p.manager
+                    : "Add a local folder or try the included sample."}
+                </p>
+
+                {p && (
+                  <div className="stats">
+                    {[
+                      ["Checks", events.length, <Activity key="a" />],
+                      [
+                        "Passed",
+                        events.filter((e) => e.status === "pass").length,
+                        <CheckCircle key="b" />,
+                      ],
+                      ["Review", issues.length, <TriangleAlert key="c" />],
+                    ].map(([name, n, icon]) => (
+                      <div key={String(name)}>
+                        {icon}
+                        {name}
+                        <strong>{n}</strong>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {p && !busy && <History key={p.id} project={p.id} />}
+                {events.length ? (
+                  <>
+                    <section>
+                      <h2>Inspection log</h2>
+                      <button onClick={() => filter(!only)}>
+                        {only ? "Show all" : "Issues only"}
+                      </button>
+                      <a
+                        download="aftercode.json"
+                        href={
+                          "data:application/json;charset=utf-8," +
+                          encodeURIComponent(JSON.stringify(events, null, 2))
+                        }
+                      >
+                        <ArrowDownToLine size={16} /> JSON
+                      </a>
+                    </section>
+                    <div className="log">
+                      {(only ? issues : events).map((e, i) => (
+                        <details open={!!e.action} key={id + e.at + i}>
+                          <summary>
+                            <b className={e.status}>{e.status}</b>
+                            <span>
+                              {e.check}
+                              <code>{e.location}</code>
+                            </span>
+                            <small>{e.agent}</small>
+                          </summary>
+                          <p>{e.detail}</p>
+                          {e.action && <p>{e.action}</p>}
+                        </details>
+                      ))}
+                      {only && !issues.length && <p>No issues flagged.</p>}
+                    </div>
+                    <p>
+                      Latest inspection ·{" "}
+                      {new Date(events[0].at).toLocaleString()}
+                    </p>
+                  </>
+                ) : (
+                  <div className="empty">
+                    <ScanLine size={52} />
+                    <h2>
+                      {busy ? "Inspecting…" : "Ready for your first scan"}
+                    </h2>
+                    Review project setup, scripts and unfinished work.
+                  </div>
+                )}
+                <footer>
+                  Read-only inspection · No project scripts executed · No AI key
+                  needed
+                </footer>
+              </article>
+            </main>
           )}
-          <footer>
-            Read-only inspection · No project scripts executed · No AI key
-            needed
-          </footer>
-        </article>
-      </main>
-    </>
+        </Suspense>
+      )}
+    </Shell>
   );
 }

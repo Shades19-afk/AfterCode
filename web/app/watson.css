@@ -1,6 +1,6 @@
 .watson {
   font-size: 14px;
-  color: #dddfea;
+  color: var(--text);
   overflow-wrap: anywhere;
   line-height: 1.55;
   scroll-margin-top: 24px;
@@ -16,16 +16,16 @@
   min-height: 38px;
 }
 .watson button[aria-pressed="true"] {
-  background: #25233c;
-  border-color: #b6a6ff;
-  color: #f6f3ff;
+  background: var(--active);
+  border-color: var(--accent);
+  color: var(--text);
 }
 .watson :focus-visible {
-  outline: 2px solid #93ecd4;
+  outline: 2px solid var(--ok);
   outline-offset: 2px;
 }
 .watson a {
-  color: #a6dcff;
+  color: var(--accent);
   text-decoration: underline;
 }
 .watson p {
@@ -33,7 +33,7 @@
 }
 .watson small,
 .wt-options small {
-  color: #afb5cc;
+  color: var(--muted);
   line-height: 1.55;
 }
 .watson h4 {
@@ -57,8 +57,8 @@
   align-items: flex-start;
   text-transform: none;
   letter-spacing: 0;
-  color: #d2d4df;
-  font: 14px/1.5 system-ui;
+  color: var(--text);
+  font: 14px/1.5 var(--ui);
   margin: 8px 0;
 }
 .wt-check input {
@@ -77,10 +77,10 @@
   max-height: 370px;
   overflow: auto;
   padding: 5px;
-  scrollbar-color: #45435a transparent;
+  scrollbar-color: var(--line) transparent;
 }
 .wt-diagnosis {
-  border-top: 1px solid #363748;
+  border-top: 1px solid var(--line);
   margin-top: 20px;
 }
 .wt-cols {
@@ -91,15 +91,15 @@
 .wt-detail,
 .wt-stats,
 .wt-hero {
-  background: #0e1018;
-  border: 1px solid #303241;
-  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   padding: 16px;
   margin: 14px 0;
 }
 .wt-hero {
-  background: linear-gradient(120deg, #1b2430, #1a1829);
-  border-color: #494461;
+  background: linear-gradient(120deg, var(--line), var(--raised));
+  border-color: var(--active);
   padding: clamp(14px, 2vw, 26px);
 }
 .wt-hero h2 {
@@ -109,13 +109,13 @@
 .wt-tag {
   font-size: 12px;
   display: inline-block;
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 3px 10px;
-  color: #9ce6d3;
-  background: #193132;
+  color: var(--ok);
+  background: var(--active);
 }
 .wt-gap {
-  color: #ffd598;
+  color: var(--warn);
 }
 .wt-timeline {
   list-style: none;
@@ -124,15 +124,15 @@
 .wt-timeline button {
   display: flex;
   justify-content: space-between;
-  background: #10121a;
+  background: var(--bg);
   width: 100%;
   padding: 10px;
-  border-radius: 8px;
+  border-radius: var(--control);
   margin: 5px 0;
 }
 .wt-branches {
   margin-left: 15px;
-  border-left: 1px solid #8477b5;
+  border-left: 1px solid var(--accent);
 }
 .wt-edge {
   padding: 6px 0 5px 24px;
@@ -144,7 +144,7 @@
   top: 80%;
   content: "";
   width: 19px;
-  border-top: 1px solid #8477b5;
+  border-top: 1px solid var(--accent);
 }
 .wt-edge small {
   margin: 0 0 5px;

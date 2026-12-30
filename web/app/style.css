@@ -2,14 +2,21 @@
   box-sizing: border-box;
 }
 body {
-  background: #0c0d11;
-  color: #efeff5;
+  background: var(--bg);
+  color: var(--text);
   margin: 0;
-  font: 14px system-ui;
+  font: 14px var(--ui);
 }
 header,
 header div,
-section,
+section:not(
+  .px-card,
+  .mc-config,
+  .ae-panel,
+  .ci-linked,
+  .wt-options,
+  .ae-review
+),
 summary,
 button,
 a {
@@ -19,14 +26,14 @@ a {
 }
 header {
   padding: 18px 5%;
-  border-bottom: 1px solid #282932;
+  border-bottom: 1px solid var(--line);
   justify-content: space-between;
   font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.6px;
 }
 header small {
-  color: #79dec1;
+  color: var(--ok);
 }
 main {
   display: grid;
@@ -40,13 +47,13 @@ small,
 h4,
 code,
 b {
-  font: 11px monospace;
+  font: 11px var(--mono);
   letter-spacing: 1px;
-  color: #abaebf;
+  color: var(--muted);
 }
 h4 {
   margin: 0 0 20px;
-  color: #b9a6fd;
+  color: var(--accent);
 }
 h1 {
   font-size: 32px;
@@ -61,12 +68,12 @@ h2 {
 button,
 input,
 a {
-  border-radius: 8px;
+  border-radius: var(--control);
   padding: 10px 13px;
-  color: #e0dfea;
-  border: 1px solid #32323f;
-  background: #191a21;
-  font: 500 13px system-ui;
+  color: var(--text);
+  border: 1px solid var(--line);
+  background: var(--raised);
+  font: 500 13px var(--ui);
   text-decoration: none;
   cursor: pointer;
   justify-content: center;
@@ -75,16 +82,16 @@ a {
 button:hover,
 a:hover,
 .active {
-  background: #272239;
-  color: #cfbfff;
-  border-color: #615089;
+  background: var(--line);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 button:disabled {
   opacity: 0.65;
 }
 .primary {
-  background: #bba4ff;
-  color: #160e24;
+  background: var(--accent);
+  color: var(--on-accent);
   font-weight: 700;
 }
 aside button,
@@ -97,19 +104,19 @@ aside button {
 }
 form {
   margin: 22px 0 8px;
-  border-top: 1px solid #272831;
+  border-top: 1px solid var(--line);
   padding-top: 20px;
-  color: #bec0d0;
+  color: var(--muted);
   font-size: 13px;
 }
 input {
-  background: #101117;
+  background: var(--bg);
   cursor: text;
 }
 p,
 footer,
 .empty {
-  color: #a1a4b7;
+  color: var(--muted);
   font-size: 13px;
   overflow-wrap: anywhere;
   line-height: 1.6;
@@ -127,30 +134,30 @@ footer {
 .stats div,
 .log,
 .empty {
-  border: 1px solid #292a35;
-  border-radius: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   padding: 19px;
-  background: #14151c;
-  color: #bbc0d0;
+  background: var(--surface);
+  color: var(--muted);
 }
 .stats svg {
   float: right;
-  color: #b59aff;
+  color: var(--accent);
   width: 18px;
 }
 .stats div:nth-child(2) svg,
 .pass {
-  color: #77dec3;
+  color: var(--ok);
 }
 .stats div:last-child svg,
 .warn {
-  color: #fbc175;
+  color: var(--warn);
 }
-strong {
+.stats strong {
   display: block;
   font-size: 30px;
   margin-top: 8px;
-  color: #fff;
+  color: var(--text);
 }
 .log {
   padding: 0 18px;
@@ -171,39 +178,39 @@ code {
   margin-top: 5px;
 }
 details + details {
-  border-top: 1px solid #292a35;
+  border-top: 1px solid var(--line);
 }
 details p {
   margin: 0 0 10px 72px;
 }
 details p:last-child {
   margin-bottom: 18px;
-  color: #d4cff0;
+  color: var(--accent);
 }
 b {
   text-transform: uppercase;
   font-weight: bold;
   padding: 5px;
-  background: #20212b;
+  background: var(--raised);
   border-radius: 5px;
   min-width: 57px;
   text-align: center;
 }
 .error,
 [role="alert"] {
-  color: #ff9085;
+  color: var(--bad);
 }
 .empty {
   text-align: center;
   margin-top: 30px;
   padding: 70px 15px;
-  background: radial-gradient(ellipse at top, #221d36, #13141b 80%);
+  background: radial-gradient(ellipse at top, var(--line), var(--surface) 80%);
 }
 .empty svg {
-  color: #bba4ff;
+  color: var(--accent);
 }
 .empty h2 {
-  color: white;
+  color: var(--text);
 }
 .history {
   margin-bottom: 18px;
@@ -222,11 +229,11 @@ b {
   display: block;
   width: 100%;
   margin-top: 6px;
-  background: #101117;
-  border: 1px solid #32323f;
-  color: #e0dfea;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--text);
   padding: 9px;
-  border-radius: 8px;
+  border-radius: var(--control);
 }
 .history summary {
   padding: 12px 0;
@@ -283,4 +290,8 @@ b {
   header small {
     font-size: 9px;
   }
+}
+button:focus-visible,
+a:focus-visible {
+  outline: var(--focus);
 }

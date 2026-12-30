@@ -26,32 +26,32 @@
   justify-content: flex-start;
   text-align: left;
   padding: 16px;
-  border-radius: 12px;
+  border-radius: var(--radius);
 }
 .ac-modes button svg {
   flex-shrink: 0;
-  color: #c3b0ff;
+  color: var(--accent);
 }
 .centre small {
   display: block;
   margin-top: 4px;
-  font: 12px system-ui;
+  font: 12px var(--ui);
   letter-spacing: 0;
 }
 .ac-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .centre .ac-choice {
-  background: #101117;
-  border: 1px solid #2b2d38;
+  background: var(--bg);
+  border: 1px solid var(--line);
   margin: 0;
   padding: 12px;
   cursor: pointer;
 }
 .centre .ac-choice:has(:checked) {
-  background: #1c1a28;
-  border-color: #49405d;
-  color: #efeaff;
+  background: var(--raised);
+  border-color: var(--line);
+  color: var(--text);
 }
 .centre input[type="file"] {
   height: 40px;
@@ -65,7 +65,7 @@
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  border-top: 1px solid #343443;
+  border-top: 1px solid var(--line);
   padding-top: 12px;
   margin-top: 12px;
 }
@@ -73,16 +73,16 @@
   display: block;
   width: 100%;
   margin-top: 8px;
-  accent-color: #90e2cf;
+  accent-color: var(--ok);
 }
 .ac-stats button {
   text-transform: capitalize;
-  color: #bfc1d3;
+  color: var(--muted);
 }
 .ac-stats strong {
   font-size: 25px;
   font-weight: 500;
-  color: #f1f1fb;
+  color: var(--text);
 }
 .centre summary {
   font-size: 13px;
@@ -96,13 +96,13 @@
 .centre summary:after {
   content: "+";
   font-size: 16px;
-  color: #bba4ff;
+  color: var(--accent);
 }
 .centre details[open] > summary:after {
   content: "−";
 }
 .centre details {
-  border-top: 1px solid #2c2d39;
+  border-top: 1px solid var(--line);
 }
 .centre details[open] {
   padding-bottom: 12px;
@@ -114,36 +114,36 @@
 }
 .centre details ul {
   padding-left: 18px;
-  color: #bfc1d3;
-  font: 12px/1.85 monospace;
+  color: var(--muted);
+  font: 12px/1.85 var(--mono);
 }
 .centre .ac-advice {
-  color: #bcf2df;
+  color: var(--ok);
 }
 .centre [data-status] {
   text-transform: capitalize;
 }
 .centre span[data-status] {
   padding: 5px 9px;
-  border: 1px solid #383944;
-  background: #1b1c25;
-  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  border-radius: var(--control);
   min-width: 92px;
   text-align: center;
-  font: 12px monospace;
+  font: 12px var(--mono);
 }
 .centre span:is([data-status="tested"], [data-status="running"]) {
-  background: #122921;
-  color: #83e8c9;
-  border-color: #295147;
+  background: var(--surface);
+  color: var(--ok);
+  border-color: var(--active);
 }
 .centre span:is([data-status="inconclusive"], [data-status="warning"]) {
-  color: #ffce8b;
-  background: #302518;
+  color: var(--warn);
+  background: var(--raised);
 }
 .centre span[data-status="confirmed"] {
-  color: #ffaba2;
-  background: #311e27;
+  color: var(--bad);
+  background: var(--raised);
 }
 .ac-columns {
   grid-template-columns: repeat(2, minmax(0, 1fr));

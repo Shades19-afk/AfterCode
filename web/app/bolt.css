@@ -15,7 +15,7 @@
   margin: 0;
 }
 .bolt details {
-  border-top: 1px solid #32323f;
+  border-top: 1px solid var(--line);
   padding: 14px 0;
 }
 .bolt summary {
@@ -25,7 +25,7 @@
 .bolt summary:after {
   content: "+";
   margin-left: auto;
-  color: #bba4ff;
+  color: var(--accent);
   font-size: 17px;
 }
 .bolt details[open] > summary:after {
@@ -33,7 +33,7 @@
 }
 .bolt .bl-limits {
   margin-top: 10px;
-  border-bottom: 1px solid #32323f;
+  border-bottom: 1px solid var(--line);
 }
 .bolt .bl-metrics button {
   display: grid;
@@ -43,8 +43,8 @@
   gap: 9px;
 }
 .bl-metrics strong {
-  color: #a4f4dc;
-  font: 600 20px system-ui;
+  color: var(--ok);
+  font: 600 20px var(--ui);
   letter-spacing: -0.7px;
   font-variant-numeric: tabular-nums;
 }
@@ -55,7 +55,7 @@
 }
 .bl-change {
   padding: 9px 0;
-  border-top: 1px solid #2b2c38;
+  border-top: 1px solid var(--line);
   display: flex;
   gap: 8px;
   justify-content: space-between;
@@ -65,17 +65,20 @@
 .bolt [data-state="Regression"],
 .bolt [data-state="Violation"],
 .bl-issue b {
-  color: #ffb395;
+  color: var(--warn);
 }
 .bolt [data-state="Improvement"],
 .bolt [data-state="Within"] {
-  color: #79dec1;
+  color: var(--ok);
 }
 .bl-chart {
   width: 100%;
   height: 138px;
-  background: repeating-linear-gradient(#101117 0 33px, #252531 33px 34px);
-  color: #79dec1;
+  background: repeating-linear-gradient(
+    var(--bg) 0 33px,
+    var(--line) 33px 34px
+  );
+  color: var(--ok);
   border-radius: 9px;
 }
 .bl-bars {
@@ -91,7 +94,7 @@
   font-size: 12px;
 }
 .bl-bars > div > div {
-  background: #24242f;
+  background: var(--line);
   height: 10px;
   border-radius: 3px;
   overflow: hidden;
@@ -99,11 +102,11 @@
 .bl-bars i {
   display: block;
   height: 100%;
-  background: linear-gradient(90deg, #8366cf, #c5aeff);
+  background: linear-gradient(90deg, var(--accent), var(--accent));
   border-radius: 3px;
 }
 .bl-bars > div:nth-child(even) i {
-  background: #79dec1;
+  background: var(--ok);
 }
 .bl-bars code {
   letter-spacing: 0;

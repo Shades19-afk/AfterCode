@@ -296,9 +296,7 @@ class Forge(unittest.TestCase):
             plan = client.post(BASE + "/plan", json=self.q.model_dump()).json()
             self.assertEqual(plan["eligibility"], "Eligible for proposal")
             self.assertEqual(client.post(BASE + "/generate", json={}).status_code, 422)
-            with patch(
-                "aftercode.forge.engine.LocalWriter.generate", return_value=GOOD
-            ):
+            with patch("aftercode.forge.routes.Adapter.generate", return_value=GOOD):
                 r = client.post(BASE + "/generate", json=self.job().model_dump())
             self.assertEqual(r.status_code, 200)
             key = r.json()["candidates"][0]["id"]
@@ -399,6 +397,15 @@ class Forge(unittest.TestCase):
             "started": "now",
             "investigations": [inv],
         }
+
+    def test_current_atlas_status(self):
+        report = self.saved()
+        report["status"] = "complete"
+        store.save(report)
+        self.assertEqual(preview(self.q).evidence, ["v1"])
+        report["status"] = "partial"
+        store.save(report)
+        self.assertEqual(preview(self.q).eligibility, "Requires additional evidence")
 
     def test_watson(self):
         report = self.saved()

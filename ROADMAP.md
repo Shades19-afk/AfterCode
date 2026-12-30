@@ -29,3 +29,7 @@
 7B. Independent verification remains pending explicit scope. Reproduce the fault, compare unchanged tests and check for regressions. No execution or application is enabled in 7A.
 
 8. Echo and integrations. Export redacted reports, add Git change selection, CI integration and later MCP and editor support. Verify against a clean installation.
+
+10. Model configuration and routing arrived partially on the available branch. The full later milestone history remains to be reconciled.
+
+12. [Local product preview](FINAL_EVALUATION.md) implemented on 31ddcac. Includes guided checks, responsive workspaces, project evidence, environment diagnostics, private distribution previews and a separate launch site. Missing later engines remain release blockers. See the [revision backlog](REVISION_BACKLOG.md) before planning a separate authorized evaluation.

@@ -18,16 +18,21 @@ import "./scout.css";
 
 export default function Scout({
   projects,
+  current,
   library,
   live,
 }: {
   projects: Project[];
+  current: number;
   library: boolean;
   live: () => void;
 }) {
   const [items, setItems] = useState<Definition[]>([]),
     [selected, select] = useState(""),
-    [cfg, configure] = useState<Config>(initial),
+    [cfg, configure] = useState<Config>({
+      ...initial,
+      project_id: current || null,
+    }),
     [run, show] = useState<Run>(),
     [history, setHistory] = useState<Summary[]>([]),
     [busy, setBusy] = useState(false),

@@ -1,6 +1,13 @@
 "use client";
-import { useEffect, useState } from "react";
-import { Play, FileSearch, Layers, ScanSearch, Timer } from "lucide-react";
+import { useEffect, useState, useRef } from "react";
+import {
+  SlidersHorizontal,
+  Play,
+  FileSearch,
+  Layers,
+  ScanSearch,
+  Timer,
+} from "lucide-react";
 import { request, project, type Project, type Definition } from "./scout-types";
 import { api } from "./audit-api";
 import Mission from "./mission";
@@ -53,13 +60,30 @@ const presets = {
     seconds: 180,
     items: modules,
     icon: Layers,
-    description: "Both profiles and reviewed business checks",
+    description: "Comprehensive · both profiles and reviewed workflows",
   },
 };
 type Mode = keyof typeof presets;
 type Entry = Pick<Report, "id" | "scope" | "started" | "status">;
 type History = { active: string[]; history: Entry[] };
-export default function AuditCentre({ projects }: { projects: Project[] }) {
+export default function AuditCentre({
+  projects,
+  current,
+  run,
+}: {
+  projects: Project[];
+  current: number;
+  run: string;
+}) {
+  const [custom, customize] = useState(false),
+    [logName, logSelected] = useState(""),
+    [requirement, write] = useState(""),
+    [git, changes] = useState(""),
+    [note, annotate] = useState<{ id: string; text: string; git: string }>(),
+    [focusFinding, focus] = useState<string>("");
+  const follow = useRef(!!run),
+    logInput = useRef<HTMLInputElement>(null);
+
   const [watson, setWatson] = useState({ ...initial, mode: "off" });
   const [control, toggle] = useState(false),
     [config, configure] = useState(defaults);
@@ -73,7 +97,7 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
     [budget, setBudget] = useState(30),
     [profile, setProfile] = useState("desktop"),
     [folder, setFolder] = useState(""),
-    [projectId, choose] = useState(""),
+    [projectId, choose] = useState(current ? String(current) : ""),
     [site, target] = useState(""),
     [samples, count] = useState(1),
     [library, list] = useState<Definition[]>([]),
@@ -107,6 +131,7 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
     allow(false);
   }
   function preset(name: Mode) {
+    customize(false);
     setMode(name);
     select(presets[name].items);
     setBudget(presets[name].seconds);
@@ -140,7 +165,7 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
       .then((h) => {
         if (!stopped) {
           saveHistory(h.history);
-          watch(h.active.at(-1) ?? h.history[0]?.id ?? "");
+          watch(run || h.active.at(-1) || h.history[0]?.id || "");
         }
       })
       .catch((e) => say(String(e)));
@@ -157,6 +182,15 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
         const result = await api<Report>("/" + key);
         if (stopped) return;
         show(result);
+        if (follow.current) {
+          follow.current = false;
+          if (!location.hash.split("/")[3])
+            requestAnimationFrame(() =>
+              requestAnimationFrame(() =>
+                document.getElementById("execution")?.scrollIntoView(),
+              ),
+            );
+        }
         if (
           result.mission &&
           ["queued", "running"].includes(result.status) &&
@@ -168,7 +202,8 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
           timer = setTimeout(poll, 600);
           return;
         }
-        saveHistory((await api<History>()).history);
+        const updated = await api<History>();
+        if (!stopped) saveHistory(updated.history);
       } catch (e) {
         if (!stopped) say(String(e));
       }
@@ -183,6 +218,15 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
       clearTimeout(timer);
     };
   }, [key]);
+  const missing = [
+    !projectId &&
+      !folder.trim() &&
+      (has("Atlas") || has("Sherlock")) &&
+      "project or folder",
+    browser && !url && "local URL",
+    has("Orbit") && !logName && "CI log",
+    has("Nexus") && (!activeRule || !reviewed) && "saved desktop Nexus rule",
+  ].filter(Boolean);
   const progress =
     report?.areas.filter((a) => !["running", "queued"].includes(a.status))
       .length ?? 0;
@@ -190,7 +234,6 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
     <main className="pixel centre">
       <div className="px-head">
         <div>
-          <h4>WORKSPACE &nbsp; / &nbsp; INTEGRATED AUDIT</h4>
           <h1>Audit Centre</h1>
         </div>
         <select
@@ -198,6 +241,8 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
           value={report?.id ?? ""}
           onChange={(e) => {
             say("");
+            focus("");
+            follow.current = true;
             watch(e.target.value);
           }}
           disabled={busy}
@@ -278,6 +323,9 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
               approved: !!reviewed && approved,
               repeat: !!needsRepeat && repeat,
             });
+            follow.current = true;
+            focus("");
+            annotate({ id: id.id, text: requirement, git });
             show(undefined);
             watch(id.id);
             setWatson(withoutConsent(watson));
@@ -301,17 +349,30 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
                 <button
                   key={name}
                   type="button"
-                  aria-pressed={name === mode}
+                  aria-pressed={!custom && name === mode}
                   onClick={() => preset(name)}
                 >
                   <Icon size={19} />
                   <span>
-                    {name}
+                    {name === "Comprehensive" ? "Deep" : name} Check
                     <small>{p.description}</small>
                   </span>
                 </button>
               );
             })}
+            <button
+              type="button"
+              aria-pressed={custom}
+              onClick={() => {
+                clear();
+                customize(true);
+              }}
+            >
+              <SlidersHorizontal />
+              <span>
+                Custom Check<small>Choose engines and limits</small>
+              </span>
+            </button>
           </div>
           <h4>01 &nbsp; TARGETS</h4>
           <div className="ac-grid">
@@ -321,6 +382,7 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
                 value={projectId}
                 onChange={(e) => {
                   choose(e.target.value);
+                  changes("");
                   setWatson(withoutConsent(watson));
                 }}
               >
@@ -355,6 +417,8 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
             <label>
               CI log · 512 KiB
               <input
+                ref={logInput}
+                onChange={(e) => logSelected(e.target.files?.[0]?.name || "")}
                 name="log"
                 type="file"
                 accept=".txt,.log,text/plain"
@@ -367,6 +431,10 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
             onClick={() => {
               clear();
               choose("");
+              changes("");
+              write("");
+              logSelected("");
+              if (logInput.current) logInput.current.value = "";
               setFolder("examples/tiny");
               target("");
               workflow("");
@@ -376,83 +444,142 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
           >
             Use built-in sample
           </button>
-          <h4>02 &nbsp; MODULES</h4>
-          <div className="ac-grid">
-            {modules.map((m, i) => (
-              <label className="ac-choice" key={m}>
-                <input
-                  type="checkbox"
-                  checked={has(m)}
-                  onChange={(e) =>
-                    select(
-                      e.target.checked
-                        ? [...selected, m]
-                        : selected.filter((k) => k !== m),
-                    )
+          <details className="context">
+            <summary>Requirements & Git context · optional</summary>
+            <p>
+              Manual review only. These notes appear beside the new result until
+              you leave. They are never sent to an engine or counted as tests.
+              Use a reviewed workflow below for executable expectations.
+            </p>
+            <label>
+              Requirement or development prompt
+              <textarea
+                rows={3}
+                maxLength={3000}
+                value={requirement}
+                onChange={(e) => write(e.target.value)}
+              />
+            </label>
+            <label>
+              Changed paths
+              <textarea
+                rows={2}
+                maxLength={2000}
+                value={git}
+                onChange={(e) => changes(e.target.value)}
+              />
+            </label>
+            {projectId && (
+              <button
+                type="button"
+                onClick={async () => {
+                  try {
+                    const status = await api<{
+                      state?: { at?: string };
+                      git: boolean;
+                      stale: boolean;
+                      changes: Record<string, string[]>;
+                    }>("/code/" + projectId + "/status");
+                    if (!status.state?.at || !status.git || status.stale)
+                      throw Error(
+                        "Refresh the Git index in Code Intelligence first.",
+                      );
+                    const files = Object.keys(status.changes);
+                    if (!files.length) throw Error("No indexed changes found.");
+                    changes(files.join("\n").slice(0, 2000));
+                    say("");
+                  } catch (e) {
+                    say(String(e));
                   }
+                }}
+              >
+                Load indexed Git paths
+              </button>
+            )}
+          </details>
+          <details open={custom}>
+            <summary>
+              Engines & execution limits · {selected.length} selected
+            </summary>
+            <h4>02 &nbsp; MODULES</h4>
+            <div className="ac-grid">
+              {modules.map((m, i) => (
+                <label className="ac-choice" key={m}>
+                  <input
+                    type="checkbox"
+                    checked={has(m)}
+                    onChange={(e) => {
+                      customize(true);
+                      select(
+                        e.target.checked
+                          ? [...selected, m]
+                          : selected.filter((k) => k !== m),
+                      );
+                    }}
+                  />
+                  <span>
+                    {m}
+                    <small>{subtitles[i]}</small>
+                  </span>
+                </label>
+              ))}
+            </div>
+            <h4>03 &nbsp; EXECUTION</h4>
+            <div className="ac-grid">
+              <label>
+                Time budget (s)
+                <input
+                  type="number"
+                  required
+                  min={5}
+                  max={300}
+                  value={budget || ""}
+                  onChange={(e) => setBudget(Number(e.target.value))}
                 />
-                <span>
-                  {m}
-                  <small>{subtitles[i]}</small>
-                </span>
               </label>
-            ))}
-          </div>
-          <h4>03 &nbsp; EXECUTION</h4>
-          <div className="ac-grid">
-            <label>
-              Time budget (s)
-              <input
-                type="number"
-                required
-                min={5}
-                max={300}
-                value={budget || ""}
-                onChange={(e) => setBudget(Number(e.target.value))}
-              />
-            </label>
-            <label>
-              Viewport
-              <select
-                disabled={!browser}
-                value={profile}
-                onChange={(e) => setProfile(e.target.value)}
-              >
-                <option value="desktop">Desktop</option>
-                <option value="mobile">Mobile</option>
-                <option value="both">Desktop + mobile</option>
-              </select>
-            </label>
-            <label>
-              BOLT samples
-              <input
-                required
-                disabled={!has("BOLT")}
-                type="number"
-                min={1}
-                max={3}
-                value={samples || ""}
-                onChange={(e) => count(Number(e.target.value))}
-              />
-            </label>
-            <label>
-              Reviewed workflow
-              <select
-                disabled={
-                  profile === "mobile" || !(has("SCOUT") || has("Nexus"))
-                }
-                value={scenario}
-                onChange={(e) => workflow(e.target.value)}
-              >
-                <option value="">Baseline only</option>
-                {library.map((d) => (
-                  <option key={d.id} value={d.id}>
-                    {d.scenario.name}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
+              <label>
+                Viewport
+                <select
+                  disabled={!browser}
+                  value={profile}
+                  onChange={(e) => setProfile(e.target.value)}
+                >
+                  <option value="desktop">Desktop</option>
+                  <option value="mobile">Mobile</option>
+                  <option value="both">Desktop + mobile</option>
+                </select>
+              </label>
+              <label>
+                BOLT samples
+                <input
+                  required
+                  disabled={!has("BOLT")}
+                  type="number"
+                  min={1}
+                  max={3}
+                  value={samples || ""}
+                  onChange={(e) => count(Number(e.target.value))}
+                />
+              </label>
+              <label>
+                Reviewed workflow
+                <select
+                  disabled={
+                    profile === "mobile" || !(has("SCOUT") || has("Nexus"))
+                  }
+                  value={scenario}
+                  onChange={(e) => workflow(e.target.value)}
+                >
+                  <option value="">Baseline only</option>
+                  {library.map((d) => (
+                    <option key={d.id} value={d.id}>
+                      {d.scenario.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+          </details>
           {has("Nexus") && (!activeRule || !reviewed) && (
             <p>
               Nexus needs a desktop workflow and an expectation saved in Nexus
@@ -481,6 +608,30 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
               ids={taskIds(selected, profile, !!reviewed)}
             />
           )}
+          <div className="preview">
+            <h2>Execution preview</h2>
+            <p>
+              {selected.join(" · ") || "Select at least one engine"}
+              <br />
+              {has("Atlas") || has("Sherlock") ? "Read project files. " : ""}
+              {has("Orbit") ? "Parse supplied logs locally. " : ""}
+              {url
+                ? reviewed
+                  ? "Run the reviewed steps. "
+                  : "Visit the page without a saved workflow. Page loads may change state. "
+                : ""}
+              {control && (config.mode === "assisted" || watson.useAI)
+                ? "Optional inference selected. Review sharing and budgets."
+                : "No model calls."}{" "}
+              No project scripts or repairs.
+            </p>
+            {missing.length > 0 && (
+              <span>
+                Missing for selected checks · {missing.join(", ")}. Affected
+                areas will be skipped.
+              </span>
+            )}
+          </div>
           <div className="ac-consent">
             {reviewed && (
               <label>
@@ -536,6 +687,14 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
         </fieldset>
       </form>
       {error && <p role="alert">{error}</p>}
+      <div id="execution" />
+      {report && note?.id === report.id && (note.text || note.git) && (
+        <div className="px-card">
+          <h2>Developer context · unverified</h2>
+          <p>{note.text}</p>
+          <pre>{note.git}</pre>
+        </div>
+      )}
       {busy && (
         <div className="px-card ac-submit" role="status">
           <div>
@@ -560,9 +719,10 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
           )}
         </div>
       )}
-      {control && report?.mission && (
+      {report?.mission && (
         <Mission
           key={"mission-" + report.id}
+          expanded={control}
           data={report.mission}
           id={report.id}
           live={busy && ["running", "queued"].includes(report.status)}
@@ -572,6 +732,7 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
       {report && !busy && !["queued", "running"].includes(report.status) && (
         <Watson
           key={"watson-" + report.id}
+          focused={focusFinding}
           report={report}
           update={(r) =>
             show((current) => (current?.id === r.id ? r : current))
@@ -581,6 +742,10 @@ export default function AuditCentre({ projects }: { projects: Project[] }) {
       {report && (!busy || ["queued", "running"].includes(report.status)) ? (
         <Evidence
           key={report.id}
+          investigate={(key) => {
+            focus(key);
+            document.getElementById("watson")?.scrollIntoView();
+          }}
           r={report}
           previous={history.filter((h) => report.previous.includes(h.id))}
           compare={(id) => watch(report.id + "?before=" + id)}

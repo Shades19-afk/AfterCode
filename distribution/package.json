@@ -1,0 +1,12 @@
+{
+  "name": "aftercode-local-preview",
+  "version": "0.12.0",
+  "private": true,
+  "description": "Local dashboard and Python CLI launcher for AfterCode",
+  "bin": {
+    "aftercode": "distribution/aftercode.cjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

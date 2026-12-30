@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   ScanSearch,
   ArrowRight,
@@ -766,9 +766,11 @@ function Diagnosis({
 
 export default function Watson({
   report: r,
+  focused,
   update,
 }: {
   report: Report;
+  focused: string;
   update: (r: Report) => void;
 }) {
   const [settings, configure] = useState(initial),
@@ -777,6 +779,15 @@ export default function Watson({
     [error, say] = useState(""),
     [active, show] = useState(""),
     [before, compare] = useState<Investigation>();
+  useEffect(() => {
+    if (focused) {
+      choose([focused]);
+      configure(withoutConsent(initial));
+      document
+        .querySelector("#watson summary")
+        ?.scrollIntoView({ block: "center" });
+    }
+  }, [focused]);
   const history = r.investigations ?? [],
     d = history.find((d) => d.id === active) ?? history.at(-1);
   const path = "/" + r.id + "/investigations";
@@ -856,7 +867,7 @@ export default function Watson({
       >
         <fieldset disabled={busy}>
           {!!findings.length && (
-            <details className="mc-row">
+            <details className="mc-row" open={!!focused}>
               <summary>Choose findings · {selection.length || "All"}</summary>
               <div className="wt-selection">
                 {findings.map((f) => (

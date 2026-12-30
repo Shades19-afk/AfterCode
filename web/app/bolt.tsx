@@ -137,7 +137,7 @@ function Budgets({
   );
 }
 
-export default function Bolt() {
+export default function Bolt({ current }: { current: number }) {
   const [library, list] = useState<Definition[]>([]),
     [projects, setProjects] = useState<Project[]>([]),
     [history, remember] = useState<Report[]>([]),
@@ -147,7 +147,7 @@ export default function Bolt() {
     [error, say] = useState(""),
     [chosen, choose] = useState(""),
     [url, target] = useState(""),
-    [project, assign] = useState(""),
+    [project, assign] = useState(current ? String(current) : ""),
     [devices, select] = useState("desktop"),
     [warm, cache] = useState(false),
     [samples, count] = useState(1),

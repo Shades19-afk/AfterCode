@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Download, ExternalLink, GitCompareArrows, Link2 } from "lucide-react";
 import { download } from "./scout-types";
 type Finding = {
@@ -108,13 +108,158 @@ function markdown(r: Report) {
   return lines.filter(Boolean).join("\n\n");
 }
 
+function FindingRow({
+  f,
+  r,
+  busy,
+  investigate,
+}: {
+  f: Finding;
+  r: Report;
+  busy: boolean;
+  investigate: (id: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details
+      className="issue"
+      id={"f-" + f.fingerprint}
+      onToggle={(e) => setOpen(e.currentTarget.open)}
+    >
+      <summary>
+        <span data-status={f.level}>{f.level}</span>
+        <strong>{f.title}</strong>
+        <small>
+          {f.module} {f.profile}
+        </small>
+      </summary>
+      {open && !busy && <Issue f={f} r={r} investigate={investigate} />}
+      {open && busy && <p>{f.detail}</p>}
+      {open && f.capture && (
+        <a href={f.capture} target="_blank" rel="noreferrer">
+          Open marked capture <ExternalLink size={14} />
+        </a>
+      )}
+    </details>
+  );
+}
+
+function Issue({
+  f,
+  r,
+  investigate,
+}: {
+  f: Finding;
+  r: Report;
+  investigate: (id: string) => void;
+}) {
+  const [message, notify] = useState("");
+  const area = r.areas.find((a) => a.findings.includes(f))!;
+  const repeat =
+    "Repeat " +
+    describe(area) +
+    " with audit scope " +
+    r.scope.slice(0, 9) +
+    ". " +
+    (f.location ? "Inspect " + f.location + ". " : "") +
+    "Look for " +
+    f.title +
+    " (" +
+    f.code +
+    ").";
+  const verify =
+    "Repeat the same check and compare the underlying evidence. A skipped check or missing fingerprint cannot verify a repair.";
+  const occurrence = r.comparison?.recurring.some(
+    (i) => i.fingerprint === f.fingerprint,
+  );
+  async function copy(value: string) {
+    try {
+      await navigator.clipboard.writeText(value);
+      notify("Copied to clipboard");
+    } catch {
+      notify("Clipboard blocked. Select text or export this finding.");
+    }
+  }
+  return (
+    <>
+      <p>
+        {f.level === "confirmed"
+          ? "Confirmed observation"
+          : "Heuristic warning"}{" "}
+        · {describe(area)} · {f.code} · {f.fingerprint.slice(0, 9)}
+        {occurrence ? " · Also observed in the compared audit" : ""}
+      </p>
+      <p>
+        {f.detail} {f.location}
+      </p>
+      {area.reference && (
+        <a target="_blank" rel="noreferrer" href={area.reference}>
+          Inspect original evidence <ExternalLink size={14} />
+        </a>
+      )}
+      <h4>REPRODUCE</h4>
+      <p>{repeat}</p>
+      <h4>REVIEW & VERIFY</h4>
+      <p className="ac-advice">
+        {f.advice ||
+          "Investigate the underlying cause before proposing a change."}{" "}
+        {verify}
+      </p>
+      {r.links
+        .filter((l) => [l.from, l.to].includes(f.fingerprint))
+        .map((l, i) => (
+          <p key={i}>Possible relationship · {l.reason}</p>
+        ))}
+      <div className="row">
+        <button onClick={() => copy(repeat)}>Copy reproduction steps</button>
+        <button
+          onClick={() =>
+            copy(
+              [
+                repeat,
+                f.detail,
+                f.advice,
+                "Investigate before proposing a minimal change. Do not apply it.",
+                verify,
+              ].join("\n"),
+            )
+          }
+        >
+          Copy repair prompt
+        </button>
+        <button
+          onClick={() =>
+            download("finding-" + f.fingerprint.slice(0, 9), {
+              audit: r.id,
+              finding: f,
+              reference: area.reference,
+              repeat,
+              verify,
+            })
+          }
+        >
+          Export finding
+        </button>
+        {f.atlas_id && (
+          <button onClick={() => investigate(f.atlas_id!)}>
+            Investigate with WATSON
+          </button>
+        )}
+      </div>
+      <small role="status">{message}</small>
+    </>
+  );
+}
+
 export default function Evidence({
+  investigate,
   r,
   previous,
   compare,
   busy,
 }: {
   r: Report;
+  investigate: (key: string) => void;
   previous: { id: string; started: string }[];
   compare: (id: string) => void;
   busy: boolean;
@@ -135,6 +280,10 @@ export default function Evidence({
   );
   const lookup = new Map(findings.map((f) => [f.fingerprint, f]));
   const delta = r.comparison;
+  useEffect(() => {
+    const key = location.hash.split("/")[3];
+    if (!busy && key && lookup.has(key)) jump(key);
+  }, [busy, r.id]);
   function jump(key: string) {
     setLevel("all");
     search("");
@@ -262,30 +411,13 @@ export default function Evidence({
           </p>
         )}
         {visible.map((f, i) => (
-          <details id={"f-" + f.fingerprint} key={f.fingerprint + i}>
-            <summary>
-              <span data-status={f.level}>{f.level}</span>
-              <strong>{f.title}</strong>
-              <small>
-                {f.module} {f.profile}
-              </small>
-            </summary>
-            <p>
-              {[
-                f.detail.replace(/ · box $/, ""),
-                f.location,
-                f.fingerprint.slice(0, 9),
-              ]
-                .filter(Boolean)
-                .join(" · ")}
-            </p>
-            <p className="ac-advice">{f.advice}</p>
-            {f.capture && (
-              <a href={f.capture} target="_blank" rel="noreferrer">
-                Open marked capture <ExternalLink size={14} />
-              </a>
-            )}
-          </details>
+          <FindingRow
+            key={f.fingerprint + i}
+            f={f}
+            r={r}
+            busy={busy}
+            investigate={investigate}
+          />
         ))}
       </article>
       <div className="ac-columns">

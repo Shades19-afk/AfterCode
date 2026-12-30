@@ -4,8 +4,8 @@
 .nexus ol {
   padding: 14px 14px 14px 38px;
   line-height: 1.7;
-  font-family: monospace;
-  background: #17181f;
+  font-family: var(--mono);
+  background: var(--surface);
   border-radius: 10px;
 }
 .nexus .import {

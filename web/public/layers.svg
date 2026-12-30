@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" fill="none">
+<defs>
+<pattern id="iso" patternUnits="userSpaceOnUse" width="52" height="26"><path d="M0 0 52 26M0 26 52 0" stroke="#8e949f" stroke-opacity=".22" stroke-width=".7"/></pattern>
+<linearGradient id="plate" x2=".9" y2="1"><stop stop-color="#475262"/><stop offset="1" stop-color="#1b202a"/></linearGradient>
+<linearGradient id="copper"><stop stop-color="#fc7540"/><stop offset=".5" stop-color="#ffac6d"/><stop offset="1" stop-color="#ff632f"/></linearGradient>
+<g id="layer"><path d="M-112 0v9q0 3 6 6L-9 64q9 4 18 0l97-49q6-3 6-6V0" fill="#151821" stroke="#6e7885"/><path d="M-106-5 -9-54Q0-58 9-54L106-5Q118 1 106 7L9 56Q0 60-9 56L-106 7Q-118 1-106-5Z" fill="url(#plate)" stroke="#83909e"/></g>
+</defs>
+<rect width="460" height="240" fill="url(#iso)"/>
+<g stroke="#858e99" stroke-dasharray="3 4"><path d="M30 54 389 234M50 206 445 9M30 160 375-13M125 0 451 163"/></g>
+<g transform="translate(226 153)"><use href="#layer"/><use href="#layer" y="-28"/>
+<g stroke="url(#copper)" stroke-width="1.8" transform="translate(0 -44)"><path d="M-126 0 0-63 126 0 0 63Z" fill="#ff6f34" fill-opacity=".22"/><path d="m-94 0 94 47 94-47"/></g>
+<use href="#layer" y="-70"/>
+<path transform="matrix(1.8 .9 -1.8 .9 0 -103)" d="M1 34 16 5h8L9 34zm13 0 12-23 13 23h-9l-4-8-4 8z" fill="url(#copper)"/>
+<g stroke="#ff9460" stroke-dasharray="3 3"><path d="M-127-95v63m254-63v63M0-15v103"/></g></g>
+<g stroke="#ff8952" stroke-width="1.5"><path d="M98 110 56 89H25m328 20 41-21h48M86 191l-26 13h-37M353 163l42 21h30"/><g fill="#ff8952"><circle cx="25" cy="89" r="3"/><circle cx="442" cy="88" r="3"/><circle cx="425" cy="184" r="3"/><circle cx="23" cy="204" r="3"/></g></g></svg>

@@ -123,6 +123,7 @@ export default function Editor({
           hidden
           type="file"
           accept=".json"
+          aria-label="Import scenario JSON"
           onChange={(e) => {
             const file = e.target.files?.[0];
             if (file) upload(file);

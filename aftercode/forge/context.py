@@ -119,7 +119,7 @@ def investigation(q: Objective) -> tuple[str, str, str, list[str]]:
         not d
         or report["id"] != q.run
         or report["project"] != q.project
-        or report["status"] != "completed"
+        or report["status"] not in {"completed", "complete"}
         or inv.project != q.project
         or inv.run != q.run
         or d.handoff.run != q.run

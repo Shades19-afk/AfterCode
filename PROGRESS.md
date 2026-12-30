@@ -1,5 +1,13 @@
 # Handoff
 
+## Milestone 12 · local preview
+
+Branched from 31ddcac, the newest available checkout. Preserved historical work and all frozen benchmark files. Added responsive themed navigation, real project reporting, guided SCOUT checks, ATLAS execution and evidence views, environment diagnostics, limited local clients, packaging, documentation and a separate launch site with a 76-second recording. See [final evaluation](FINAL_EVALUATION.md) for the full acceptance matrix and performance regressions.
+
+Linux verification passed 192 application tests, 20 available benchmark tests, 49 engine and seven design hashes, Ruff, mypy, dependency checks, TypeScript, formatting and production build. Chromium checked 18 routes and the site at eight widths. The supplied corrected control passed the seeded assertion. FORGE used a provider double. The private npm archive, clean Python setup, two MCP tools and VSIX command links under a simulated host were checked.
+
+Hold release. The earlier handoff refers to more code and tests than were available here. Missing 7B–9, final 10 and 11 work, target-platform verification and authorized human and real-project evaluations remain outstanding. No independent repair execution, release or revision work is authorized. Wait for instructions after review of [the backlog](REVISION_BACKLOG.md).
+
 ## Milestone 10 work in progress
 
 Stopped at user request. AI Settings, provider routing, BYOK, usage limits and comparison implemented. Verified the original 244 tests, 22 model tests separately, 30 benchmark checks, production build, TypeScript, seven existing browser suites and AI Settings in Chromium. Local Qwen and temporary Windows vault verification passed. External replies were mocked. Finish final checks, documentation and the Milestone 11 handoff before calling this complete.

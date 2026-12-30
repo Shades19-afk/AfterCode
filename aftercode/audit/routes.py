@@ -2,7 +2,7 @@ import asyncio
 import json
 from pathlib import Path
 
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import Field, ValidationError
 
 from ..atlas.contracts import Connection, Control, InvestigationRequest, Settings
@@ -16,6 +16,7 @@ from ..models import operations as ai
 from ..models.routes import discover
 from ..models.routes import router as model_router
 from ..pixel.routes import running as captures
+from ..product import dashboard
 from ..scout.routes import active, body, invalid, pool, run_worker
 from ..watson.engine import investigate
 from ..watson.models import Review
@@ -24,10 +25,16 @@ from .engine import Run
 from .models import Audit
 
 router = APIRouter(prefix="/api/audits")
+router.include_router(dashboard.router)
 router.include_router(model_router)
 router.include_router(code_router)
 router.include_router(forge_router)
 running: dict[str, Run] = {}
+
+
+@router.get("/workspace/overview")
+def overview():
+    return dashboard.overview(set(running))
 
 
 class RequestSpec(Audit):
@@ -88,6 +95,20 @@ async def history():
     return {"history": store.history(set(running)), "active": list(running)}
 
 
+@router.get("/{key}/frame/{child_id}")
+async def frame(key: str, child_id: str):
+    """Reuse the active job's masked preview. Never capture or store another image."""
+    run = running.get(key)
+    child = run.child if run else None
+    headers = {
+        "Cache-Control": "no-store",
+        "Cross-Origin-Resource-Policy": "same-origin",
+    }
+    if not child or not child.preview or child.r.id != child_id:
+        return Response(status_code=204, headers=headers)
+    return Response(child.preview, media_type="image/jpeg", headers=headers)
+
+
 @router.get("/{key}")
 async def report(key: str, before: str | None = None):
     try:
@@ -101,6 +122,10 @@ async def report(key: str, before: str | None = None):
             store.save(
                 {k: v for k, v in result.items() if k not in {"previous", "comparison"}}
             )
+        run = running.get(key)
+        child = run.child if run else None
+        if child and child.preview and result.get("mission"):
+            result["mission"]["preview"] = {"id": child.r.id, "frame": child.r.frame}
         return result
     except LookupError as exc:
         raise HTTPException(404, "Unknown or expired audit") from exc

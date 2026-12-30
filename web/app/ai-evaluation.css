@@ -1,10 +1,10 @@
 .ae-panel,
 .ae-review {
   margin: 14px 0;
-  border: 1px solid #343544;
-  border-radius: 14px;
-  background: #151620;
-  color: #ececf7;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
   min-width: 0;
   overflow-wrap: anywhere;
   font-size: 14px;
@@ -46,20 +46,20 @@
 }
 .ae-panel small,
 .ae-review small {
-  color: #b6b8cf;
+  color: var(--muted);
   line-height: 1.65;
 }
 .ae-panel .mc-line button[aria-pressed="true"] {
-  background: #3e3961;
-  border-color: #aa98ff;
-  color: white;
+  background: var(--active);
+  border-color: var(--accent);
+  color: var(--text);
 }
 .ae-scroll {
   max-width: 100%;
   overflow: auto;
   margin: 12px 0;
   border-radius: 10px;
-  border: 1px solid #343544;
+  border: 1px solid var(--line);
 }
 .ae-scroll table {
   width: 100%;
@@ -72,19 +72,19 @@
 .ae-scroll td,
 .ae-scroll th {
   padding: 12px 14px;
-  border-bottom: 1px solid #303041;
+  border-bottom: 1px solid var(--line);
 }
 .ae-scroll th {
-  background: #20212e;
-  color: #d2d3e2;
+  background: var(--raised);
+  color: var(--text);
 }
 .ae-scroll tbody th {
-  background: #1a1b27;
+  background: var(--raised);
 }
 .ae-value span {
   display: block;
   height: 4px;
-  background: #323442;
+  background: var(--line);
   margin-top: 6px;
   min-width: 108px;
   border-radius: 4px;
@@ -92,11 +92,11 @@
 .ae-value i {
   display: block;
   height: 100%;
-  background: #9f94ff;
+  background: var(--accent);
   border-radius: 4px;
 }
 .ae-value span:only-child i {
-  background: #86dac4;
+  background: var(--ok);
 }
 .ae-grid {
   display: grid;
@@ -105,7 +105,7 @@
   margin-top: 12px;
 }
 .ae-grid article {
-  background: #10111b;
+  background: var(--bg);
   padding: 16px;
   border-radius: 10px;
   min-width: 0;
@@ -120,12 +120,12 @@
 .ae-divider {
   margin-top: 12px;
   padding: 12px 0 0;
-  border-top: 1px solid #333443;
+  border-top: 1px solid var(--line);
 }
 .ae-grid summary,
 .ae-review summary {
   cursor: pointer;
-  color: #c2b9ff;
+  color: var(--accent);
   margin-bottom: 8px;
 }
 .ae-candidate {
@@ -135,9 +135,9 @@
   line-height: 1.45;
 }
 .ae-candidate[data-selected="true"] {
-  background: #28263f;
-  border-radius: 8px;
-  color: #d6ccff;
+  background: var(--active);
+  border-radius: var(--control);
+  color: var(--accent);
 }
 @media (max-width: 760px) {
   .ae-grid {

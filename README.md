@@ -1,5 +1,17 @@
 # AfterCode
 
+Local-first inspection, browser testing and evidence review for developers building with AI.
+
+**Milestone 12 local preview** · [Start here](GETTING_STARTED.md) · [Install or uninstall](INSTALLATION.md) · [Workspace guide](USER_GUIDE.md) · [Troubleshooting](TROUBLESHOOTING.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
+
+Open **Overview → Start walkthrough** for a seeded assertion failure and corrected control. Choose **Check my app** for an ATLAS audit. Use Ctrl/Cmd + K to find tools. Run `python -m aftercode.product doctor --json` to inspect local prerequisites. No model required.
+
+[What changed](CHANGELOG.md) · [Evaluation](FINAL_EVALUATION.md) · [Recorded demo](launch/media/demo.webm) · [Release gates](RELEASE_CHECKLIST.md)
+
+This branch builds on the newest available public work through 7A and partial 10. Independent repair execution, Docker execution, hosted GitHub sync, ECHO and Prompt vs Product are not included. The npm launcher, VS Code links and limited sample MCP server are private preview utilities.
+
+## Workspaces
+
 Open **Repair Proposals** to review a single application defect with [FORGE](FORGE.md). Select a registered project and a developer objective or supported WATSON citation. Review the plan and explicitly approve local Qwen sharing and isolated preparation. Inspect the diff, compare alternatives, export, reject or delete the copy. Original files stay untouched. [Generation measurements](REPAIR_GENERATION_EVALUATION.md) cover structural acceptance only.
 
 Open **Audit Centre → Mission Control → AI Evaluation** to compare recorded methods and inspect validation decisions without calling a provider. WATSON also offers opt-in local investigation strategies with individual claim review. See [6D evaluation](AI_EVALUATION.md), [validation analysis](VALIDATION_ANALYSIS.md) and [repair readiness](REPAIR_READINESS.md).
@@ -12,7 +24,7 @@ Inspect project setup and source markers, investigate exported pipeline logs and
 
 [ATLAS Mission Control](ATLAS.md) adds live task dependencies, custom workflows, approval queues, local evidence preparation and recorded replay to **Audit Centre**. Deterministic mode is the default. For optional planning, install `requirements-ai.txt`, check an existing Ollama installation or explicitly approve a configured compatible endpoint, then review the proposed schedule. See [AI architecture](AI_ARCHITECTURE.md) for the metadata boundary and extension contracts.
 
-[Audit Centre](INTEGRATED_EVALUATION.md) coordinates all eight local modules. Open **Audit Centre → Use built-in sample → Start audit** for a read-only first result. To inspect your own setup, select a registered project or enter its local directory. Supply a loopback app URL and optional UTF-8 CI log. Quick, Standard and Comprehensive are editable. Missing inputs are skipped. Approve multiple loads separately. For business checks, save a scenario in Test Library and a matching expectation in Nexus, then review both in the centre.
+[Audit Centre](INTEGRATED_EVALUATION.md) coordinates all eight local modules. Open **Audit Centre → Use built-in sample → Start audit** for a read-only first result. To inspect your own setup, select a registered project or enter its local directory. Supply a loopback app URL and optional UTF-8 CI log. Quick, Standard and Deep are editable through Custom Check. Missing inputs are skipped. Approve multiple loads separately. For business checks, save a scenario in Test Library and a matching expectation in Nexus, then review both in the centre.
 
 Use the coverage rows to distinguish tested, skipped, unsupported and inconclusive areas. Open native evidence before acting on correlations. Compare matching audit scopes and export JSON or Markdown. See [product limits](PRODUCT_LIMITATIONS.md), [AFTERFRAME scope](REAL_WORLD_VALIDATION.md) and the [reproducible research baseline](AI_BASELINE.md).
 
@@ -25,7 +37,7 @@ Use the coverage rows to distinguish tested, skipped, unsupported and inconclusi
 ## Windows quick start
 1. Extract the entire ZIP. Install Python 3.12 with the Python launcher. Internet access is needed on first launch for Python packages.
 2. Double-click Start-AfterCode.cmd from the extracted folder. Leave the console open.
-3. Open http://127.0.0.1:8765 and click **Inspect sample**. Expect six entries including four warnings. Expand a row to see the evidence. Try an absolute path to a local source folder such as C:\dev\DocuMind. Select the app folder containing package.json.
+3. Open http://127.0.0.1:8765 and select **Projects → Inspect sample**. Expect six entries including four warnings. Expand a row to see the evidence. Try an absolute path to a local source folder such as C:\dev\DocuMind. Select the app folder containing package.json.
 4. Press Ctrl+C in the terminal to stop. To use the CLI from PowerShell, run the following in this folder after setup.
 
     .\.venv\Scripts\python.exe -m aftercode scan examples/tiny --json

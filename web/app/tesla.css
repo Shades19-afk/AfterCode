@@ -4,9 +4,9 @@
 }
 .tesla .map,
 .tesla .proposal {
-  border: 1px solid #30303c;
-  background: #14151c;
-  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--radius);
   margin: 10px 0;
   padding: 0 17px 4px;
   overflow-wrap: anywhere;
@@ -17,7 +17,7 @@
 .tesla summary:after {
   content: "+";
   margin-left: auto;
-  color: #c4b4ff;
+  color: var(--accent);
 }
 .tesla details[open] > summary:after {
   content: "−";
@@ -29,9 +29,9 @@
   flex-wrap: wrap;
 }
 .tesla button[aria-pressed="true"] {
-  border-color: #8067c5;
-  color: #d1c0ff;
-  background: #272239;
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--line);
 }
 .tesla .nodes {
   max-height: 260px;
@@ -58,7 +58,7 @@
 }
 .tesla .proposal p {
   margin: 12px 0;
-  color: #b6b8c9;
+  color: var(--muted);
 }
 .tesla .proposal code {
   white-space: pre-wrap;
@@ -71,21 +71,21 @@
 .tesla ol {
   padding: 14px 14px 14px 38px;
   border-radius: 9px;
-  color: #e3e1ef;
-  font: 13px/1.8 monospace;
-  background: #0d0e13;
+  color: var(--text);
+  font: 13px/1.8 var(--mono);
+  background: var(--bg);
 }
 .tesla em {
-  color: #cab8ff;
+  color: var(--accent);
 }
 .tesla .confirmed {
-  color: #ff9288;
+  color: var(--bad);
 }
 .tesla .verified {
-  color: #74d7b7;
+  color: var(--ok);
 }
 .tesla .suspicious {
-  color: #f5bb77;
+  color: var(--warn);
 }
 .tesla .outcome h3 {
   font-size: 14px;

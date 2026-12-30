@@ -1,23 +1,23 @@
 main[hidden] {
   display: none;
 }
-nav,
+header nav,
 .orbit .stages,
 .stages div,
-.search {
+.orbit .search {
   display: flex;
   align-items: center;
   gap: 7px;
 }
-nav button {
+header nav button {
   background: transparent;
   border-color: transparent;
 }
-nav button[aria-pressed="true"],
+header nav button[aria-pressed="true"],
 .archive button[aria-pressed="true"] {
-  background: #272239;
-  color: #cfbfff;
-  border-color: #615089;
+  background: var(--line);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .orbit aside h4 {
   margin: 30px 0 14px;
@@ -35,7 +35,7 @@ nav button[aria-pressed="true"],
 }
 .archive time,
 .terminal time {
-  color: #a1a4b7;
+  color: var(--muted);
   font-size: 11px;
 }
 .orbit section,
@@ -46,9 +46,9 @@ nav button[aria-pressed="true"],
 .verdict,
 .orbit .finding,
 .terminal {
-  background: #14151c;
-  border-radius: 14px;
-  border: 1px solid #292a35;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
   margin-top: 22px;
   padding: 22px;
 }
@@ -57,30 +57,30 @@ nav button[aria-pressed="true"],
   display: flex;
   flex-direction: column;
   padding: 32px 12px;
-  border: 1px dashed #635584;
-  background: #1b1928;
-  color: #d0beff;
+  border: 1px dashed var(--accent);
+  background: var(--raised);
+  color: var(--accent);
   margin-bottom: 20px;
   font-size: 15px;
 }
 .orbit .drop:hover,
 .orbit .over {
-  border-color: #c1a6ff;
-  background: #272239;
+  border-color: var(--accent);
+  background: var(--line);
 }
 .orbit :focus-visible,
-nav :focus-visible {
-  outline: 2px solid #c3aafa;
+header nav :focus-visible {
+  outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
 .orbit textarea,
 .orbit select {
-  color: #e0dfea;
-  background: #101117;
-  border: 1px solid #343440;
-  border-radius: 8px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--control);
   padding: 10px;
-  font: 13px system-ui;
+  font: 13px var(--ui);
 }
 .orbit textarea {
   display: block;
@@ -88,11 +88,11 @@ nav :focus-visible {
   resize: vertical;
   min-height: 178px;
   margin: 10px 0;
-  font: 13px/1.7 monospace;
+  font: 13px/1.7 var(--mono);
   padding: 14px;
 }
 .orbit p {
-  color: #b0b3c4;
+  color: var(--muted);
 }
 .orbit small {
   letter-spacing: 0.4px;
@@ -103,15 +103,15 @@ nav :focus-visible {
   margin-right: auto;
 }
 .orbit .failed {
-  color: #ffa397;
+  color: var(--bad);
 }
 .orbit .passed,
 .orbit .success {
-  color: #77dec3;
+  color: var(--ok);
 }
 .orbit .warning,
 .orbit .inconclusive {
-  color: #fbc175;
+  color: var(--warn);
 }
 .orbit .verdict {
   border-left: 3px solid currentColor;
@@ -121,7 +121,7 @@ nav :focus-visible {
 }
 .verdict h2 {
   font-size: 23px;
-  color: #f4f2ff;
+  color: var(--text);
   line-height: 1.25;
   margin-bottom: 8px;
 }
@@ -130,18 +130,18 @@ nav :focus-visible {
 }
 .stages {
   margin: 16px 0 24px;
-  color: #a4a8c0;
+  color: var(--muted);
 }
 .stages span {
   padding: 7px 10px;
-  border: 1px solid #32323f;
-  border-radius: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--control);
   font-size: 12px;
 }
 .orbit .finding {
   margin-top: 10px;
   padding: 0 18px;
-  border: 1px solid #292a35;
+  border: 1px solid var(--line);
 }
 .orbit summary svg {
   margin-left: auto;
@@ -151,7 +151,7 @@ nav :focus-visible {
   transform: rotate(90deg);
 }
 .orbit .body {
-  border-top: 1px solid #292a35;
+  border-top: 1px solid var(--line);
   padding: 16px 0;
 }
 .orbit .body p {
@@ -161,43 +161,43 @@ nav :focus-visible {
 .orbit code {
   overflow-wrap: anywhere;
   white-space: pre-wrap;
-  font: 12px/1.65 monospace;
+  font: 12px/1.65 var(--mono);
 }
 .orbit .proof {
-  background: #0c0d11;
-  border-radius: 8px;
+  background: var(--bg);
+  border-radius: var(--control);
   padding: 0 14px;
   margin: 15px 0;
 }
 .orbit .proof summary {
   font-size: 13px;
-  color: #c1b1fa;
+  color: var(--accent);
   padding: 12px 0;
 }
 .proof code {
   padding-bottom: 14px;
-  color: #e0dcea;
+  color: var(--text);
 }
 .orbit .solution {
   padding: 14px 18px;
-  background: #1d1b2b;
+  background: var(--raised);
   border-radius: 9px;
 }
 .orbit h3 {
   font-size: 14px;
-  color: #d0c0ff;
+  color: var(--accent);
   margin-block: 8px;
 }
 .viewer {
   margin-top: 25px;
 }
-.search {
+.orbit .search {
   padding: 0 12px;
-  background: #101117;
-  border-radius: 8px;
-  border: 1px solid #32323f;
+  background: var(--bg);
+  border-radius: var(--control);
+  border: 1px solid var(--line);
 }
-.search input {
+.orbit .search input {
   margin: 0;
   border: 0;
 }
@@ -206,28 +206,28 @@ nav :focus-visible {
   overflow: auto;
   padding: 12px;
   margin: 10px 0;
-  background: #090a0e;
+  background: var(--bg);
 }
 .terminal code {
   display: grid;
   grid-template-columns: 86px minmax(0, 1fr);
   margin: 0;
   padding: 3px;
-  color: #d4d5e4;
+  color: var(--text);
 }
 .terminal code span:first-child {
-  color: #aa99da;
+  color: var(--accent);
 }
 @media (max-width: 760px) {
   header {
     flex-wrap: wrap;
     gap: 14px;
   }
-  nav {
+  header nav {
     order: 3;
     width: 100%;
   }
-  nav button {
+  header nav button {
     flex: 1;
   }
   .archive {

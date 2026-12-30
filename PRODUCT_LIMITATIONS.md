@@ -1,3 +1,11 @@
+# Milestone 12 preview limitations
+
+The available branch includes static checks, ORBIT, SCOUT, TESLA, Nexus, PIXEL, BOLT, ATLAS, WATSON, Code Intelligence, FORGE and partial model management. Missing local milestones and bundles preclude the intended JUDGE, Docker, ECHO, Prompt vs Product and live GitHub workflows. The new npm, editor and MCP previews are deliberately limited. See [evaluation](FINAL_EVALUATION.md).
+
+The overview covers registered audits and their retained evidence. Unlinked targets remain in Report Centre. Notes and Git paths are manual review context. Use explicit approved assertions for executable expectations. Stop and replay controls vary by engine. Standalone visual and performance jobs have no per-run stop endpoint here. Use the integrated audit for cancellation. Model-generated proposals remain unverified. The browser demo exercises a supplied correction to one synthetic behavior. No field reliability or human usability claim follows.
+
+---
+
 # Product usability and limits · 5D
 
 ## Measured onboarding

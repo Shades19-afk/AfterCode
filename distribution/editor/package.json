@@ -1,0 +1,53 @@
+{
+  "name": "aftercode-local",
+  "displayName": "AfterCode Local",
+  "publisher": "aftercode-local",
+  "version": "0.12.0",
+  "private": true,
+  "files": [
+    "extension.cjs",
+    "README.md"
+  ],
+  "description": "Open the local AfterCode dashboard, audit planner or environment checks.",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.cjs",
+  "categories": [
+    "Testing"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "aftercode.overview",
+        "title": "AfterCode: Open Overview"
+      },
+      {
+        "command": "aftercode.audit",
+        "title": "AfterCode: Check My App"
+      },
+      {
+        "command": "aftercode.environment",
+        "title": "AfterCode: Check Environment"
+      }
+    ],
+    "configuration": {
+      "title": "AfterCode",
+      "properties": {
+        "aftercode.port": {
+          "type": "integer",
+          "scope": "machine",
+          "minimum": 1,
+          "maximum": 65535,
+          "default": 8765,
+          "description": "Local AfterCode server port."
+        }
+      }
+    }
+  }
+}

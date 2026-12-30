@@ -22,7 +22,7 @@ running: dict[int, dict] = {}
 def investigations(project: int):
     with store.database() as c:
         rows = c.execute(
-            "SELECT report FROM centre_runs WHERE status='completed' ORDER BY rowid DESC LIMIT 40"
+            "SELECT report FROM centre_runs WHERE status IN ('completed','complete') ORDER BY rowid DESC LIMIT 40"
         )
         for row in rows:
             report = json.loads(row[0])

@@ -117,3 +117,25 @@ The global 5–300 s deadline starts after queueing. The coordinator checks stop
 Findings carry module, phase, viewport, code, source reference and a location-based fingerprint. Correlation uses bounded pairs of explicit signal families. Both original findings survive. Confirmed observations remain distinct from probable log diagnoses, visual heuristics and performance warnings. Comparison matches project, target, selected modules, profiles, performance samples, reviewed steps, rule and saved limits. Missing findings without comparable tested coverage remain unverified. References lead to local native evidence under the original module's retention policy.
 
 The 5D evaluation uses a hash-verified temporary replay tree. [AI_BASELINE.md](AI_BASELINE.md) describes the exact measured coordinator and the later Windows cancellation cleanup. The 6A replay wrapper restores both original coordinator and route files before hash verification.
+
+## Milestone 12
+
+```mermaid
+flowchart TD
+  Browser[Next static export and hash routes] --> API[Loopback FastAPI]
+  Editor[VS Code links] --> Browser
+  NPM[Private npm launcher] --> CLI[Python product entry point]
+  CLI --> API
+  CLI --> Doctor[Read-only doctor and sample MCP]
+  API --> Audit[Audit Centre and ATLAS]
+  API --> View[Bounded overview projection]
+  View --> Store[(Existing SQLite)]
+  Audit --> Engines[Static, CI and browser engines]
+  Engines --> Store
+  Audit --> Watson[WATSON review]
+  Watson --> Index[Explicit local index]
+  API --> Forge[Separately approved FORGE]
+  Forge --> Copy[Isolated copy]
+```
+
+The dashboard router adds /api/audits/workspace/overview, /doctor and fixed /sample variants through the existing audit router. The view reads up to 48 stored reports and returns metadata counts only. No new schema version. Recovered interrupted work never counts as passed. Sample runs use normal SCOUT storage and consent. Browser storage contains only guide IDs for resumption, separate from actual evidence. The optional launch site has no API dependency.

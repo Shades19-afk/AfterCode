@@ -7,39 +7,39 @@
 }
 .mc-panel {
   font-size: 14px;
-  color: #dfdfed;
+  color: var(--text);
 }
 .mc-panel small,
 .mc-config small {
-  color: #b2b6ca;
+  color: var(--muted);
 }
 .mc-panel .ac-grid > div,
 .mc-ref {
   padding: 12px;
-  background: #0f1119;
+  background: var(--bg);
   border-radius: 10px;
 }
 .mc-ref {
   margin: 6px 0;
 }
 .mc-ref a {
-  color: #addefa;
+  color: var(--muted);
 }
 .mc-row {
   padding: 12px 0;
-  border-top: 1px solid #333443;
+  border-top: 1px solid var(--line);
   margin-top: 12px;
 }
 .mc-row summary {
-  color: #c9bfff;
+  color: var(--accent);
 }
 .mc-canvas {
   overflow: auto;
-  border: 1px solid #343445;
-  border-radius: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   background:
-    radial-gradient(#30323c 0.9px, transparent 1px) 0 0/16px 16px,
-    #0c0d14;
+    radial-gradient(var(--line) 0.9px, transparent 1px) 0 0/16px 16px,
+    var(--bg);
 }
 .mc-canvas > div {
   margin: auto;
@@ -50,24 +50,24 @@
   height: 76px;
   text-align: left;
   justify-content: start;
-  background: #1b1d29;
-  border-left: 3px solid #85899e;
+  background: var(--raised);
+  border-left: 3px solid var(--muted);
 }
 .mc-canvas button[data-state="completed"] {
-  border-left-color: #92e7c9;
+  border-left-color: var(--ok);
 }
 .mc-canvas button:is([data-state="running"], [data-state="approval"]) {
-  border-left-color: #ffd58c;
+  border-left-color: var(--warn);
 }
 .mc-canvas button:is([data-state="failed"], [data-state="interrupted"]) {
-  border-left-color: #fc9caa;
+  border-left-color: var(--bad);
 }
 .mc-canvas button[aria-pressed="true"] {
-  outline: 1px solid #bfafff;
-  background: #28223b;
+  outline: 1px solid var(--accent);
+  background: var(--line);
 }
 .mc-panel :focus-visible {
-  outline: 2px solid #acdeff;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 .mc-split {
@@ -88,18 +88,28 @@
   text-align: left;
   background: transparent;
   border: 0;
-  border-bottom: 1px solid #2c2f40;
+  border-bottom: 1px solid var(--line);
   border-radius: 0;
 }
 .mc-events button:hover {
-  background: #212233;
+  background: var(--line);
 }
 .mc-panel input[type="range"] {
-  accent-color: #bbacff;
+  accent-color: var(--accent);
   padding: 0;
 }
 @media (max-width: 760px) {
   .mc-split {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.mc-preview {
+  margin: 0;
+}
+.mc-preview img {
+  max-width: 100%;
+  max-height: 240px;
+  margin-top: 0.5rem;
+  border-radius: 7px;
 }

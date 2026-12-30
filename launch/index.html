@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AfterCode — Test the app you built with AI</title>
+    <meta
+      name="description"
+      content="Inspect local projects, run reviewed browser tests and trace failures to evidence. Start with a seeded defect. No AI key required."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="tour.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav aria-label="Main">
+        <a class="brand" href="#main"
+          ><img width="33" height="33" src="mark.svg" alt="" />AfterCode</a
+        >
+        <a href="#tour">Walkthrough</a><a href="#workflow">Workflow</a
+        ><a href="#privacy">Privacy</a><a href="#faq">FAQ</a
+        ><a class="solid" href="#install"
+          >Get started <span aria-hidden="true">→</span></a
+        >
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero">
+        <div class="label"><i></i> LOCAL DEVELOPER PREVIEW</div>
+        <h1>Built it with AI?<br />Now make sure it <em>works.</em></h1>
+        <p>
+          Inspect your project, test real browser interactions and see the
+          evidence behind each failure. Start locally without an API key.
+        </p>
+        <div class="actions">
+          <a class="solid" href="#install"
+            >Set up AfterCode <span aria-hidden="true">→</span></a
+          ><a href="#demo"
+            ><svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 2 14 8 3 14Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+              /></svg
+            >Watch the demo · 1:16</a
+          >
+        </div>
+      </div>
+      <section id="tour" aria-label="Product walkthrough">
+        <div class="switches" role="group" aria-label="Walkthrough step">
+          <button aria-pressed="true" data-step="0">01 &nbsp; Plan</button
+          ><button aria-pressed="false" data-step="1">02 &nbsp; Observe</button
+          ><button aria-pressed="false" data-step="2">03 &nbsp; Verify</button
+          ><button aria-pressed="false" data-step="3">
+            04 &nbsp; Investigate
+          </button>
+        </div>
+        <figure>
+          <a
+            id="zoom"
+            href="media/audit.png"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open full-size screenshot"
+            ><img
+              id="shot"
+              width="1440"
+              height="900"
+              src="media/audit.png"
+              alt="Audit Centre showing module choices and the execution preview"
+          /></a>
+          <figcaption aria-live="polite">
+            Choose a local target and review engines, missing inputs and
+            permissions before starting.
+          </figcaption>
+        </figure>
+      </section>
+      <section id="workflow">
+        <div class="label">01 / FROM CLICK TO EVIDENCE</div>
+        <h2>A click can succeed while the feature fails.</h2>
+        <div class="pair">
+          <div>
+            <span class="flag">ORIGINAL · FAILED</span>
+            <h3>“Add note” leaves the count at zero.</h3>
+            <p>
+              SCOUT clicks the button. The expected text “1 note” never appears.
+              The recorded screenshot and step result narrow the search to the
+              update after the click.
+            </p>
+          </div>
+          <div>
+            <span class="flag pass">CORRECTED · PASSED</span>
+            <h3>One click now shows one note.</h3>
+            <p>
+              The sample handler skipped the update in broken mode. A corrected
+              fixture performs it. The same assertion passes. Repeated clicks
+              and persistence still need tests.
+            </p>
+          </div>
+        </div>
+        <div id="demo">
+          <video
+            controls
+            playsinline
+            preload="none"
+            poster="media/verified.png"
+            aria-label="Silent browser demonstration of the Field notes test"
+            aria-describedby="transcript"
+          >
+            <source src="media/demo.webm" type="video/webm" />
+            <a href="media/demo.webm">Download recording</a>
+          </video>
+          <details id="transcript">
+            <summary>Demo transcript · synthetic local fixture</summary>
+            <p>
+              From Overview, choose Start walkthrough. Review the expected count
+              and approve one click. Start the inspection, open Step evidence
+              and inspect the failed assertion. Read the handler explanation,
+              approve the corrected fixture and verify again. Compare both
+              screenshots and the passing assertion. Reload the saved results
+              and open Check my app.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="process">
+        <div class="label">02 / THE WORKFLOW</div>
+        <h2>From the first check to a reviewed change.</h2>
+        <div class="thirds">
+          <div>
+            <span>01</span>
+            <h3>Inspect the build</h3>
+            <p>
+              Read setup and source markers. Bring a local app for visual,
+              accessibility and performance checks. Add explicit outcomes for
+              business rules.
+            </p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Trace a failure</h3>
+            <p>
+              Import a CI log or Actions archive. ORBIT links probable failures
+              to redacted lines. Use WATSON on audit evidence to review
+              competing explanations.
+            </p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Review a proposal</h3>
+            <p>
+              With a configured local model and your approval, FORGE prepares a
+              diff in isolation. Review it manually and rerun your tests.
+              Independent repair verification is unavailable.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="privacy">
+        <div class="label">03 / TRUST BOUNDARIES</div>
+        <h2>Local by default.</h2>
+        <div class="pair">
+          <div>
+            <h3>On this machine</h3>
+            <p>
+              A Python server listens on loopback. SQLite holds local history.
+              Tests run in isolated browser contexts. Review interactions and
+              approve repeats separately. Use disposable targets because even a
+              page visit can have side effects.
+            </p>
+          </div>
+          <div>
+            <h3>What can leave</h3>
+            <p>
+              Testing contacts your chosen target. Optional external models can
+              receive approved context. Review exports, logs and media for
+              secrets. Redaction is imperfect. No analytics or remote scripts
+              run on this page.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="install">
+        <div class="label">04 / INSTALL</div>
+        <h2>Start with a local copy.</h2>
+        <p>
+          Use the Milestone 12 preview ZIP from your maintainer. Extract it and
+          run these commands in its root with Python 3.12. The dashboard is
+          prebuilt. Windows users can run <code>Start-AfterCode.cmd</code>.
+        </p>
+        <pre
+          tabindex="0"
+          aria-label="macOS and Linux installation commands"
+        ><code>python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m aftercode.product doctor
+python -m aftercode.product serve</code></pre>
+        <p>
+          Visit <code>http://127.0.0.1:8765</code>. Select Start walkthrough
+          with Chrome or Playwright Chromium installed. For a browser-free first
+          result, choose Projects → Inspect sample.
+        </p>
+        <p>
+          The preview includes a local npm launcher and limited MCP tools. A
+          separate VSIX opens local dashboard views. These packages have not
+          been published.
+        </p>
+      </section>
+      <section id="faq">
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>Do I need a paid AI service?</summary>
+          <p>
+            No. Static inspection, CI diagnostics, reviewed browser checks and
+            deterministic investigation work without inference. Generating a
+            repair proposal requires an appropriate local model.
+          </p>
+        </details>
+        <details>
+          <summary>Can AfterCode certify a release?</summary>
+          <p>
+            No. Results cover observed behavior and selected assertions.
+            Warnings require review. Skipped, unsupported and inconclusive
+            checks leave gaps. Synthetic examples do not establish real-world
+            accuracy.
+          </p>
+        </details>
+        <details>
+          <summary>Does it run my repository?</summary>
+          <p>
+            Static checks do not launch project scripts. Start a disposable app
+            yourself for browser testing. A reviewed scenario can change app
+            data. Stop active jobs in their execution view.
+          </p>
+        </details>
+        <details>
+          <summary>What about GitHub and CI?</summary>
+          <p>
+            Import an exported log or a supported GitHub Actions ZIP. This build
+            has no live GitHub sync, hosted runner or automatic pull requests.
+          </p>
+        </details>
+        <details>
+          <summary>Where are the docs?</summary>
+          <p>
+            See INSTALLATION.md and USER_GUIDE.md in the preview. The public
+            repository documents earlier versions. See the
+            <a
+              href="https://github.com/Shades19-afk/AfterCode/blob/main/ARCHITECTURE.md"
+              >local architecture</a
+            >
+            and
+            <a
+              href="https://github.com/Shades19-afk/AfterCode/blob/main/LIMITATIONS.md"
+              >evaluation limits</a
+            >.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#main"
+        ><img width="28" height="28" alt="" src="mark.svg" />AfterCode</a
+      ><a href="#install">Installation</a
+      ><a href="https://github.com/Shades19-afk/AfterCode">GitHub →</a>
+    </footer>
+  </body>
+</html>
