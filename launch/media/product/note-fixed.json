@@ -1,0 +1,25 @@
+{
+  "scenario": "Add a note",
+  "variant": "fixed",
+  "status": "passed",
+  "steps": [
+    {
+      "action": "load",
+      "status": "passed",
+      "duration_ms": 579,
+      "expected": "Open http://127.0.0.1:54533/api/audits/workspace/sample/fixed/ successfully"
+    },
+    {
+      "action": "click",
+      "status": "passed",
+      "duration_ms": 41,
+      "expected": "click"
+    },
+    {
+      "action": "assert_text",
+      "status": "passed",
+      "duration_ms": 10,
+      "expected": "assert text 1 note"
+    }
+  ]
+}

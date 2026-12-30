@@ -1,0 +1,4 @@
+{
+  "note": "el(\"add\").onclick=()=>{if(fixed)el(\"count\").textContent=\"1 note\"}",
+  "profile": "el(\"saved\").textContent=localStorage.getItem(\"demo-name\")||\"No saved profile\"\ndocument.querySelector(\"form\").onsubmit=e=>{\n e.preventDefault()\n if(fixed)localStorage.setItem(\"demo-name\",el(\"name\").value)\n el(\"status\").textContent=\"Profile saved\"\n}"
+}

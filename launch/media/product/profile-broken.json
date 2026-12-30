@@ -1,0 +1,43 @@
+{
+  "scenario": "Profile survives reload",
+  "variant": "broken",
+  "status": "failed",
+  "steps": [
+    {
+      "action": "load",
+      "status": "passed",
+      "duration_ms": 527,
+      "expected": "Open http://127.0.0.1:54533/api/audits/workspace/sample/broken/ successfully"
+    },
+    {
+      "action": "fill",
+      "status": "passed",
+      "duration_ms": 21,
+      "expected": "fill Demo Robin"
+    },
+    {
+      "action": "click",
+      "status": "passed",
+      "duration_ms": 38,
+      "expected": "click"
+    },
+    {
+      "action": "assert_text",
+      "status": "passed",
+      "duration_ms": 3,
+      "expected": "assert text Profile saved"
+    },
+    {
+      "action": "refresh",
+      "status": "passed",
+      "duration_ms": 101,
+      "expected": "refresh"
+    },
+    {
+      "action": "assert_text",
+      "status": "failed",
+      "duration_ms": 2009,
+      "expected": "assert text Demo Robin"
+    }
+  ]
+}

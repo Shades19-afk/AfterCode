@@ -49,7 +49,7 @@ with sync_playwright() as pw:
             p.set_viewport_size({"width": w, "height": 900})
             p.evaluate("document.body.offsetWidth")
             overflow = p.evaluate(
-                """()=>[document.documentElement.scrollWidth,...Array.from(document.querySelectorAll('main button, main select, main input, main a, main textarea')).filter(e=>e.offsetWidth && !e.closest('.mc-canvas') && e.getBoundingClientRect().right>innerWidth+1).map(e=>e.outerHTML.slice(0,75))]"""
+                """()=>[document.documentElement.scrollWidth,...Array.from(document.querySelectorAll('main button, main select, main input, main a, main textarea')).filter(e=>e.offsetWidth && !e.closest('.mc-canvas, .scroller[aria-label="Product screenshots"]') && e.getBoundingClientRect().right>innerWidth+1).map(e=>e.outerHTML.slice(0,75))]"""
             )
             if overflow[0] > w or len(overflow) > 1:
                 issues.append([route, w, overflow[:4]])
@@ -61,10 +61,22 @@ with sync_playwright() as pw:
             issues.append([route, "200% zoom"])
         p.evaluate("document.body.style.zoom=''")
         if site:
-            for n in range(4):
-                p.locator("[data-step]").nth(n).click()
-                p.locator("#shot").evaluate("el=>el.decode()")
-                assert p.locator("[aria-pressed=true]").count() == 1
+            # Inspect every frame in the horizontally scrolling screenshot rail.
+            for link in p.locator(".scroller figure a").all():
+                link.scroll_into_view_if_needed()
+                link.locator("img").evaluate("el=>el.decode()")
+                assert link.evaluate(
+                    "el=>el.getBoundingClientRect().left>=0 && el.getBoundingClientRect().right<=innerWidth+1"
+                )
+            p.locator("#experiment").scroll_into_view_if_needed()
+            p.locator("#add").click()
+            assert p.locator("#feedback").inner_text().startswith("Failed")
+            for n in range(2, 6):
+                p.locator("#next").click()
+                assert p.locator("#phase").inner_text().startswith(f"0{n}")
+                assert p.locator("[data-case][aria-pressed=true]").count() == 1
+            p.locator("#add").click()
+            assert p.locator("#feedback").inner_text().startswith("Passed")
         for theme in ["dark", "light"] if not site else ["dark"]:
             p.evaluate("t=>document.documentElement.dataset.theme=t", theme)
             v = p.evaluate(

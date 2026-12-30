@@ -1,0 +1,663 @@
+{
+  "browser": {
+    "automatic": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 24,
+      "completed": 40,
+      "skipped": 20,
+      "inconclusive": 0,
+      "precision": 1.0,
+      "recall": 0.2
+    },
+    "assisted": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 6,
+      "completed": 58,
+      "skipped": 2,
+      "inconclusive": 0,
+      "precision": 1.0,
+      "recall": 0.8
+    }
+  },
+  "integrated": {
+    "A": {
+      "confirmed": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 35,
+        "tn": 25,
+        "tested": 51,
+        "skipped": 26,
+        "inconclusive": 3,
+        "precision": 1.0,
+        "recall": 0.125
+      },
+      "inclusive": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 14,
+        "tn": 25,
+        "tested": 51,
+        "skipped": 26,
+        "inconclusive": 3,
+        "precision": 1.0,
+        "recall": 0.65
+      }
+    },
+    "B": {
+      "confirmed": {
+        "tp": 13,
+        "fp": 2,
+        "fn": 27,
+        "tn": 11,
+        "tested": 26,
+        "skipped": 54,
+        "inconclusive": 0,
+        "precision": 0.8667,
+        "recall": 0.325
+      },
+      "inclusive": {
+        "tp": 13,
+        "fp": 2,
+        "fn": 27,
+        "tn": 11,
+        "tested": 26,
+        "skipped": 54,
+        "inconclusive": 0,
+        "precision": 0.8667,
+        "recall": 0.325
+      }
+    },
+    "C": {
+      "confirmed": {
+        "tp": 18,
+        "fp": 2,
+        "fn": 22,
+        "tn": 36,
+        "tested": 77,
+        "skipped": 0,
+        "inconclusive": 3,
+        "precision": 0.9,
+        "recall": 0.45
+      },
+      "inclusive": {
+        "tp": 39,
+        "fp": 2,
+        "fn": 1,
+        "tn": 36,
+        "tested": 77,
+        "skipped": 0,
+        "inconclusive": 3,
+        "precision": 0.9512,
+        "recall": 0.975
+      }
+    },
+    "Atlas": {
+      "confirmed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 4,
+        "tested": 8,
+        "skipped": 72,
+        "inconclusive": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "inclusive": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 36,
+        "tn": 4,
+        "tested": 8,
+        "skipped": 72,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.1
+      }
+    },
+    "Sherlock": {
+      "confirmed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 0,
+        "tested": 1,
+        "skipped": 78,
+        "inconclusive": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "inclusive": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 39,
+        "tn": 0,
+        "tested": 1,
+        "skipped": 78,
+        "inconclusive": 1,
+        "precision": 1.0,
+        "recall": 0.025
+      }
+    },
+    "Orbit": {
+      "confirmed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 4,
+        "tested": 8,
+        "skipped": 72,
+        "inconclusive": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "inclusive": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 36,
+        "tn": 4,
+        "tested": 8,
+        "skipped": 72,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.1
+      }
+    },
+    "SCOUT": {
+      "confirmed": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 35,
+        "tn": 7,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 0.7143,
+        "recall": 0.125
+      },
+      "inclusive": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 32,
+        "tn": 7,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 0.8,
+        "recall": 0.2
+      }
+    },
+    "TESLA": {
+      "confirmed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 1,
+        "tested": 2,
+        "skipped": 78,
+        "inconclusive": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "inclusive": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 39,
+        "tn": 1,
+        "tested": 2,
+        "skipped": 78,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.025
+      }
+    },
+    "Nexus": {
+      "confirmed": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 31,
+        "tn": 9,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.225
+      },
+      "inclusive": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 31,
+        "tn": 9,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.225
+      }
+    },
+    "PIXEL": {
+      "confirmed": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 36,
+        "tn": 9,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.1
+      },
+      "inclusive": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 32,
+        "tn": 9,
+        "tested": 18,
+        "skipped": 62,
+        "inconclusive": 0,
+        "precision": 1.0,
+        "recall": 0.2
+      }
+    },
+    "BOLT": {
+      "confirmed": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 7,
+        "tested": 14,
+        "skipped": 64,
+        "inconclusive": 2,
+        "precision": null,
+        "recall": 0.0
+      },
+      "inclusive": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 33,
+        "tn": 7,
+        "tested": 14,
+        "skipped": 64,
+        "inconclusive": 2,
+        "precision": 1.0,
+        "recall": 0.175
+      }
+    }
+  },
+  "bolt": {
+    "browser": "159.0.8154.113",
+    "pairs": 18,
+    "tp": 18,
+    "fp": 0,
+    "incomplete": 0,
+    "unsupported": 0,
+    "seconds": 176.02,
+    "peak_mib": 616.6,
+    "median_relative_load_mad_pct": 8.09,
+    "probe_overhead_ms": [
+      63.0,
+      14.0,
+      31.0,
+      -16.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "pixel": {
+    "cases": 54,
+    "confirmed": 22,
+    "warnings": 32
+  },
+  "ai": {
+    "A": {
+      "name": "Original rules",
+      "top1": [
+        12,
+        32,
+        0.375
+      ],
+      "top3": [
+        12,
+        32,
+        0.375
+      ],
+      "coverage": [
+        20,
+        32,
+        0.625
+      ],
+      "unsupported": [
+        8,
+        22,
+        0.36364
+      ],
+      "abstention": [
+        8,
+        8,
+        1.0
+      ]
+    },
+    "B": {
+      "name": "Qwen alone",
+      "top1": [
+        15,
+        32,
+        0.46875
+      ],
+      "top3": [
+        17,
+        32,
+        0.53125
+      ],
+      "coverage": [
+        22,
+        32,
+        0.6875
+      ],
+      "unsupported": [
+        41,
+        58,
+        0.7069
+      ],
+      "abstention": [
+        8,
+        8,
+        1.0
+      ]
+    },
+    "C": {
+      "name": "Original lexical",
+      "top1": [
+        18,
+        32,
+        0.5625
+      ],
+      "top3": [
+        22,
+        32,
+        0.6875
+      ],
+      "coverage": [
+        30,
+        32,
+        0.9375
+      ],
+      "unsupported": [
+        53,
+        69,
+        0.76812
+      ],
+      "abstention": [
+        5,
+        8,
+        0.625
+      ]
+    },
+    "D": {
+      "name": "Original hybrid",
+      "top1": [
+        19,
+        32,
+        0.59375
+      ],
+      "top3": [
+        23,
+        32,
+        0.71875
+      ],
+      "coverage": [
+        31,
+        32,
+        0.96875
+      ],
+      "unsupported": [
+        57,
+        76,
+        0.75
+      ],
+      "abstention": [
+        5,
+        8,
+        0.625
+      ]
+    },
+    "E": {
+      "name": "Original validation",
+      "top1": [
+        15,
+        32,
+        0.46875
+      ],
+      "top3": [
+        16,
+        32,
+        0.5
+      ],
+      "coverage": [
+        23,
+        32,
+        0.71875
+      ],
+      "unsupported": [
+        8,
+        26,
+        0.30769
+      ],
+      "abstention": [
+        8,
+        8,
+        1.0
+      ]
+    },
+    "F": {
+      "name": "Claim review",
+      "top1": [
+        11,
+        32,
+        0.34375
+      ],
+      "top3": [
+        11,
+        32,
+        0.34375
+      ],
+      "coverage": [
+        12,
+        32,
+        0.375
+      ],
+      "unsupported": [
+        0,
+        13,
+        0.0
+      ],
+      "abstention": [
+        8,
+        8,
+        1.0
+      ]
+    },
+    "G": {
+      "name": "Adaptive",
+      "top1": [
+        9,
+        32,
+        0.28125
+      ],
+      "top3": [
+        9,
+        32,
+        0.28125
+      ],
+      "coverage": [
+        10,
+        32,
+        0.3125
+      ],
+      "unsupported": [
+        0,
+        11,
+        0.0
+      ],
+      "abstention": [
+        8,
+        8,
+        1.0
+      ]
+    }
+  },
+  "retrieval": {
+    "A": {
+      "file_at_1_3_5": null,
+      "function_at_1_3_5": null,
+      "top1": [
+        6,
+        25,
+        0.24
+      ],
+      "top3": [
+        6,
+        25,
+        0.24
+      ],
+      "unsupported": [
+        7,
+        13,
+        0.5385
+      ],
+      "abstention": [
+        7,
+        7,
+        1.0
+      ]
+    },
+    "B": {
+      "file_at_1_3_5": null,
+      "function_at_1_3_5": null,
+      "top1": [
+        11,
+        25,
+        0.44
+      ],
+      "top3": [
+        12,
+        25,
+        0.48
+      ],
+      "unsupported": [
+        32,
+        44,
+        0.7273
+      ],
+      "abstention": [
+        6,
+        7,
+        0.8571
+      ]
+    },
+    "C": {
+      "file_at_1_3_5": [
+        22,
+        24,
+        25
+      ],
+      "function_at_1_3_5": [
+        21,
+        24,
+        25
+      ],
+      "top1": [
+        18,
+        25,
+        0.72
+      ],
+      "top3": [
+        21,
+        25,
+        0.84
+      ],
+      "unsupported": [
+        40,
+        54,
+        0.7407
+      ],
+      "abstention": [
+        6,
+        7,
+        0.8571
+      ]
+    },
+    "D": {
+      "file_at_1_3_5": [
+        20,
+        23,
+        25
+      ],
+      "function_at_1_3_5": [
+        19,
+        23,
+        25
+      ],
+      "top1": [
+        18,
+        25,
+        0.72
+      ],
+      "top3": [
+        22,
+        25,
+        0.88
+      ],
+      "unsupported": [
+        42,
+        55,
+        0.7636
+      ],
+      "abstention": [
+        6,
+        7,
+        0.8571
+      ]
+    },
+    "E": {
+      "file_at_1_3_5": [
+        20,
+        23,
+        25
+      ],
+      "function_at_1_3_5": [
+        19,
+        23,
+        25
+      ],
+      "top1": [
+        8,
+        25,
+        0.32
+      ],
+      "top3": [
+        8,
+        25,
+        0.32
+      ],
+      "unsupported": [
+        8,
+        16,
+        0.5
+      ],
+      "abstention": [
+        7,
+        7,
+        1.0
+      ]
+    }
+  },
+  "repair": {
+    "retained": 29,
+    "eligible": 32,
+    "attempts": 35
+  }
+}

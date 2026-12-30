@@ -1,5 +1,13 @@
 # Handoff
 
+## Milestone 12 · public website and download centre
+
+Built [the separate website](WEBSITE.md) from the 591e041 preview. It has 43 static pages, a custom 404, 21 tool profiles, two interactive fixture comparisons, a 76-second recording, searchable guides, recorded benchmarks and four checksum-verified local downloads. No app or benchmark files changed. No package publication or site deployment.
+
+Chromium passed 354 layout checks and 53 axe scans. The packaged dashboard opened all 21 destinations through 18 existing routes with GET-only requests. Browser downloads matched every digest. The clean source dashboard build and TypeScript check passed. Local mobile Lighthouse with production metadata scored 98 performance and 100 in the other three categories. Default preview indexing stays off. See WEBSITE.md for evidence, commands and release gates.
+
+Hold for owner review. No Milestone 11 release input or DISTRIBUTION.md was available. Keep existing preview limitations and validate licensing, host, platforms, native editor, real assistive technology and approved real projects before release. Revision work has not started.
+
 ## Milestone 12 · local preview
 
 Branched from 31ddcac, the newest available checkout. Preserved historical work and all frozen benchmark files. Added responsive themed navigation, real project reporting, guided SCOUT checks, ATLAS execution and evidence views, environment diagnostics, limited local clients, packaging, documentation and a separate launch site with a 76-second recording. See [final evaluation](FINAL_EVALUATION.md) for the full acceptance matrix and performance regressions.

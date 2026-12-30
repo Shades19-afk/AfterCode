@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "bundle",
+    "file": "aftercode-local-preview.zip",
+    "version": "0.12.0",
+    "bytes": 1041128,
+    "sha256": "fc144df999aeafc7f93f3a810479ea0a4003ba396717f0a7580db28d8af2cb6d"
+  },
+  {
+    "kind": "npm",
+    "file": "aftercode-local-preview-0.12.0.tgz",
+    "version": "0.12.0",
+    "bytes": 963170,
+    "sha256": "f9042519181a7e92f16afdb1f9deb044d734471156f562ee3fa4eb67863c75f7"
+  },
+  {
+    "kind": "editor",
+    "file": "aftercode-local-0.12.0.vsix",
+    "version": "0.12.0",
+    "bytes": 2468,
+    "sha256": "a3bcb89ed5170c1280a65dc801ce115596100f2be5f0c3f063a3f6bb64aebe37"
+  },
+  {
+    "kind": "source",
+    "file": "aftercode-source-0.12.0.zip",
+    "version": "0.12.0",
+    "bytes": 597128,
+    "sha256": "1e450c8b4150aed9f81f5519feefc4eee455d499bb3619d7e902c30ac8b99de3"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "agent": "Atlas",
+    "check": "Project discovery",
+    "status": "pass",
+    "detail": "Node.js \u00b7 Undeclared"
+  },
+  {
+    "agent": "Atlas",
+    "check": "Dependency lock",
+    "status": "warn",
+    "detail": "No supported lockfile here."
+  },
+  {
+    "agent": "Atlas",
+    "check": "Build script",
+    "status": "warn",
+    "detail": "Missing or placeholder script."
+  },
+  {
+    "agent": "Atlas",
+    "check": "Test script",
+    "status": "warn",
+    "detail": "Missing or placeholder script."
+  },
+  {
+    "agent": "Sherlock",
+    "check": "Possible unfinished work",
+    "status": "warn",
+    "detail": "A marker or unimplemented branch needs review."
+  },
+  {
+    "agent": "Sherlock",
+    "check": "Source inventory",
+    "status": "pass",
+    "detail": "1 source files read. Marker check only."
+  }
+]

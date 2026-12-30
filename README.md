@@ -6,7 +6,7 @@ Local-first inspection, browser testing and evidence review for developers build
 
 Open **Overview → Start walkthrough** for a seeded assertion failure and corrected control. Choose **Check my app** for an ATLAS audit. Use Ctrl/Cmd + K to find tools. Run `python -m aftercode.product doctor --json` to inspect local prerequisites. No model required.
 
-[What changed](CHANGELOG.md) · [Evaluation](FINAL_EVALUATION.md) · [Recorded demo](launch/media/demo.webm) · [Release gates](RELEASE_CHECKLIST.md)
+[What changed](CHANGELOG.md) · [Evaluation](FINAL_EVALUATION.md) · [Website and download centre](WEBSITE.md) · [Recorded demo](launch/media/demo.webm) · [Release gates](RELEASE_CHECKLIST.md)
 
 This branch builds on the newest available public work through 7A and partial 10. Independent repair execution, Docker execution, hosted GitHub sync, ECHO and Prompt vs Product are not included. The npm launcher, VS Code links and limited sample MCP server are private preview utilities.
 
